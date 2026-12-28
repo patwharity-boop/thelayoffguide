@@ -745,7 +745,7 @@ export const states: StateData[] = [
     lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 365,
     maxWeeks: 14,
-    waitingWeek: true,
+    waitingWeek: false,
     filingUrl: "https://dol.georgia.gov/file-unemployment-insurance-claim",
     filingPhone: "1-877-709-8185",
     handbookUrl: "https://dol.georgia.gov/document/unemployment-benefits/ui-claimant-handbook/download",
@@ -756,7 +756,6 @@ export const states: StateData[] = [
       "You earned at least $1,134 across your two highest base period quarters, with earnings in two or more quarters",
       "You are physically able to work and available for full-time Georgia employment",
       "You complete and report weekly work search activities through the MyUI Claimant Portal",
-      "You serve a one-week unpaid waiting period before paid benefits begin"
     ],
     howToFile: [
       "Visit the Georgia DOL website to file online",
@@ -805,7 +804,7 @@ export const states: StateData[] = [
       { headline: "Keep the MyUI Claimant Portal as your single source of truth.", body: "GDOL communicates almost exclusively through the portal, check it daily, not weekly, to avoid missing requests." },
       { headline: "File during off-peak hours.", body: "GDOL's online system has had outages during peak filing periods. Early morning or late evening filings are most reliable." }
     ],
-    metaDescription: "Georgia: $365/week max, 14 weeks, 1-week wait. File GDOL the week you're laid off. Register with WorkSource Georgia and log 3 work search activities a week."
+    metaDescription: "Georgia: $365/week max, 14 weeks, no waiting week. File GDOL the week you're laid off. Register with WorkSource Georgia and log 3 work search activities a week."
   },
   {
     name: "Hawaii",
@@ -1746,6 +1745,19 @@ export const states: StateData[] = [
     name: "Mississippi",
     slug: "mississippi",
     abbreviation: "MS",
+    serviceAlert: {
+      headline: "Mississippi's unemployment system is offline after a cyberattack: file by phone",
+      checkedAt: "2026-12-28",
+      summary: "The Mississippi Department of Employment Security took its unemployment system offline after a coordinated cyberattack that hit unemployment systems across the country. The MDES website and its online services, including MSWorks and ReEmployMS, are down, and MDES has no timeline for bringing them back. Payments may be delayed, but MDES says your benefits will not be penalized because of the outage.",
+      workarounds: [
+        "File a new claim or your weekly certification by phone with MDES Unemployment Insurance Support at 601-493-9427 during normal business hours. Expect longer waits, and note the line is closed January 1.",
+        "If the outage kept you from filing, you can ask to have your claim backdated. Call the same number, 601-493-9427.",
+        "If MDES asked you for information and you couldn't respond on time, MDES says you won't miss out on benefits because of it and will send instructions later.",
+        "You can still file an appeal by mail to MDES Appeals Department, 1235 Echelon Parkway, Jackson, MS 39213, or by email to appeals@mdes.ms.gov. Hearings already scheduled will still take place.",
+      ],
+      sourceUrl: "https://www.mdes.ms.gov/important-update",
+      sourceLabel: "MDES Unemployment System Incident update",
+    },
     lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 235,
     maxWeeks: 26,
@@ -2089,9 +2101,9 @@ export const states: StateData[] = [
         url: "https://www.nhes.nh.gov",
       },
     },
-    filingUrl: "https://www.nhes.nh.gov/services/claimants/index.htm",
+    filingUrl: "https://www.nhes.nh.gov/individuals/file-unemployment-benefits",
     filingPhone: "1-603-271-7700",
-    handbookUrl: "https://www.nhes.nh.gov/forms/documents/uc-r-and-o.pdf",
+    handbookUrl: "https://www.nhes.nh.gov/individuals/forms-publications-claimants",
     stateJobsUrl: "https://www.das.nh.gov/jobsearch/employment.aspx",
     minEarnings: "You must have earned at least $2,800 in your base period, with at least $1,400 in each of 2 calendar quarters.",
     eligibility: [
@@ -3406,9 +3418,9 @@ export const states: StateData[] = [
     maxWeeklyBenefit: 370,
     maxWeeks: 26,
     waitingWeek: true,
-    filingUrl: "https://dwd.wisconsin.gov/uiben/apply/",
+    filingUrl: "https://dwd.wisconsin.gov/ui/claimant/apply",
     filingPhone: "1-414-435-7069",
-    handbookUrl: "https://dwd.wisconsin.gov/uiben/handbook/pdf/ucb10print.pdf",
+    handbookUrl: "https://dwd.wisconsin.gov/ui/claimant/handbook",
     stateJobsUrl: "https://wj.wi.gov/",
     minEarnings: "You must have wages in at least two base period quarters, total base period wages of at least 35 times your weekly benefit rate, and enough high-quarter wages to set a weekly rate of at least $54.",
     eligibility: [
