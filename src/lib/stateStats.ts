@@ -21,6 +21,17 @@ export const maxWeeks = Math.max(...states.map((s) => s.maxWeeks));
 
 export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
+const joinNames = (names: string[]) =>
+  names.length < 2
+    ? names.join("")
+    : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+
+/** States with no unpaid waiting week, e.g. "Connecticut, Iowa and Nevada". */
+export const noWaitingWeekStates = states.filter((s) => !s.waitingWeek);
+export const noWaitingWeekList = joinNames(
+  noWaitingWeekStates.map((s) => s.name)
+);
+
 /** Plain-English list of states paying fewer than 26 weeks, grouped by
  *  duration, e.g. "12 in Arkansas and Florida; 16 in Iowa". */
 export function shorterDurationSummary(): string {
@@ -29,12 +40,8 @@ export function shorterDurationSummary(): string {
     if (s.maxWeeks >= 26) continue;
     groups.set(s.maxWeeks, [...(groups.get(s.maxWeeks) ?? []), s.name]);
   }
-  const join = (names: string[]) =>
-    names.length < 2
-      ? names.join("")
-      : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
   return [...groups.entries()]
     .sort(([a], [b]) => a - b)
-    .map(([weeks, names]) => `${weeks} in ${join(names)}`)
+    .map(([weeks, names]) => `${weeks} in ${joinNames(names)}`)
     .join("; ");
 }

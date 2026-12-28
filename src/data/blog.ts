@@ -1,3 +1,5 @@
+import { noWaitingWeekList } from "@/lib/stateStats";
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -118,7 +120,7 @@ Not all unemployment benefits are created equal. Depending on which state you li
 ## The Best States for Unemployment Benefits
 
 ### 1. Washington, $1,208/week, 26 weeks
-The highest maximum weekly benefit in the country. Washington's system is based on hours worked (680 hours minimum) rather than dollar amounts, which can make it easier to qualify.
+The highest base maximum weekly benefit of any state. Washington's system is based on hours worked (680 hours minimum) rather than dollar amounts, which can make it easier to qualify.
 
 ### 2. Massachusetts, $1,154/week, 30 weeks
 The highest on the East Coast, especially with the dependency allowance, and one of the longest durations in the country (Massachusetts pays up to 30 weeks when the state unemployment rate is high enough to trigger it). Massachusetts also has a relatively straightforward filing process.
@@ -153,7 +155,7 @@ The lowest maximum weekly benefit in the nation.
 
 - **Your state matters enormously.** The difference between Washington ($1,208/wk for 26 weeks = $31,408 max) and Mississippi ($235/wk for 26 weeks = $6,110 max) is more than $25,000.
 - **Duration matters as much as weekly amount.** Florida's $275/week for only 12 weeks means a max payout of just $3,300, the lowest total in the country.
-- **States without a waiting week** (Connecticut, Iowa, Maryland, Michigan, Nevada, New Jersey, Rhode Island) start paying you faster. Most states make you serve one unpaid week first.
+- **States without a waiting week** (${noWaitingWeekList}) start paying you faster. Most states make you serve one unpaid week first.
 - **These are maximums.** Your actual benefit depends on your earnings. Most people receive 40-60% of their previous weekly wage.
 
 Check your state's specific guide on our [homepage](/) for detailed filing instructions and current benefit amounts.
