@@ -40,6 +40,22 @@ export interface StateData {
   // When present, overrides the global LAST_REVIEWED on the AuthorBlock and
   // in JSON-LD dateModified. Leave undefined to fall back to the global date.
   lastReviewedAt?: string;
+  /**
+   * Temporary notice shown at the top of the state page when the state's own
+   * claims system is down or disrupted (e.g. the December 2026 cyberattacks).
+   * Everything in it must come from the agency's own outage page, and it must
+   * be removed as soon as the agency says normal service is back.
+   */
+  serviceAlert?: {
+    headline: string;
+    /** ISO date the alert was last checked against the agency's page. */
+    checkedAt: string;
+    summary: string;
+    /** What claimants can do right now, per the agency. */
+    workarounds: string[];
+    sourceUrl: string;
+    sourceLabel: string;
+  };
   // Optional override for the page meta description. When present, replaces
   // the auto-generated template in generateMetadata. Keep under 160 chars.
   metaDescription?: string;
@@ -491,6 +507,19 @@ export const states: StateData[] = [
     name: "Connecticut",
     slug: "connecticut",
     abbreviation: "CT",
+    serviceAlert: {
+      headline: "ReEmployCT is offline after a cyberattack",
+      checkedAt: "2026-12-28",
+      summary: "The Connecticut Department of Labor shut down ReEmployCT on December 13, 2026 during a cyberattack. It is not accepting new claims or weekly certifications online, and CTDOL has not announced a date for it to come back. CTDOL says eligible filers are receiving benefits for the days the system was down.",
+      workarounds: [
+        "If you already have a claim, you can file your weekly certification by phone through the CTDOL Consumer Contact Center. You can also file by phone if you paused a claim and did not work during the paused weeks.",
+        "New filers cannot file yet, online or by phone. CTDOL asks new filers not to call the contact center to file; watch its recovery page for the relaunch date.",
+        "CTDOL says payments for eligible phone filers began December 28 and take 3 to 4 days to reach your account.",
+        "Watch for scams. CTDOL only calls from (203) 941-6868, (860) 967-0493 or (800) 956-3294, and never does claims work by text or social media. If your information was exposed, CTDOL will mail you a letter about free credit monitoring.",
+      ],
+      sourceUrl: "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+      sourceLabel: "CTDOL ReEmployCT Cyberattack Recovery page",
+    },
     maxWeeklyBenefit: 721,
     maxWeeks: 26,
     waitingWeek: false,
@@ -1148,6 +1177,20 @@ export const states: StateData[] = [
     name: "Kansas",
     slug: "kansas",
     abbreviation: "KS",
+    serviceAlert: {
+      headline: "Kansas unemployment system is offline after a cyberattack",
+      checkedAt: "2026-12-28",
+      summary: "The Kansas Department of Labor disabled public access to its unemployment system on December 8, 2026 after an AI-driven cyberattack, and has no date yet for restoring the full website. KDOL resumed paying benefits on December 21 and says you will not lose benefits you are otherwise eligible for because the system was offline.",
+      workarounds: [
+        "If you were already claiming before December 8, file your weekly certifications through the alternative option on dol.ks.gov. It is for weekly certifications only, not new claims.",
+        "New claims: as of December 22, KDOL was working toward taking new claims by phone through the UI Contact Center starting December 23, and said that date could change. Check dol.ks.gov for the current status before you call.",
+        "When you file a new claim, ask for it to be backdated. Executive Order 26-08 lets KDOL accept backdated claims beyond the usual two-week limit.",
+        "Keep doing and recording your weekly work search. KDOL will accept late responses to information requests, and appeals can still be filed by mail or fax.",
+        "If you filed a Kansas claim between July 1, 2018 and December 9, 2026, your personal information may have been accessed. KDOL is mailing letters to people who may be affected.",
+      ],
+      sourceUrl: "https://content.govdelivery.com/accounts/KSOG/bulletins/4376347",
+      sourceLabel: "KDOL update, December 22, 2026",
+    },
     lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 663,
     maxWeeks: 16,
@@ -1344,6 +1387,19 @@ export const states: StateData[] = [
     name: "Maine",
     slug: "maine",
     abbreviation: "ME",
+    serviceAlert: {
+      headline: "ReEmployME is offline after a cyberattack: file by phone",
+      checkedAt: "2026-12-28",
+      summary: "The Maine Department of Labor took ReEmployME offline after a cybersecurity incident that was part of a nationwide attack on state unemployment systems. There is no timeline for it to come back. Until it does, you cannot use your account, file online, or use the automated phone line.",
+      workarounds: [
+        "File a new claim or your weekly certification by phone at 1-800-593-7660 (TTY: Maine Relay 711). Hours: Monday and Tuesday 8 a.m. to 3 p.m., Wednesday through Friday 8 a.m. to 12:30 p.m. Closed Friday, January 1.",
+        "Once you are waiting for a representative, stay on the line; MDOL says your call will be answered even after the phones close. Waits are shortest from 10 a.m. to noon and 1 to 3 p.m.",
+        "In-person help is available at the Augusta, Bangor, Lewiston, Portland and Presque Isle CareerCenters on Monday, December 28 and every Thursday, 9 a.m. to 1 p.m.",
+        "MDOL says you will not lose benefits for eligible weeks because of the outage, regardless of when you submit your claim.",
+      ],
+      sourceUrl: "https://www.maine.gov/labor/reemployme/",
+      sourceLabel: "Maine DOL ReEmployME System Outage page",
+    },
     maxWeeklyBenefit: 649,
     maxWeeks: 26,
     waitingWeek: true,
@@ -1414,6 +1470,20 @@ export const states: StateData[] = [
     name: "Maryland",
     slug: "maryland",
     abbreviation: "MD",
+    serviceAlert: {
+      headline: "BEACON is offline after a cyberattack: new claims are paused",
+      checkedAt: "2026-12-28",
+      summary: "Maryland took its BEACON unemployment portal offline in response to a cybersecurity incident. Staff cannot accept new claims right now. The Maryland Department of Labor says it is working on another way for new claimants to apply, will help people file backdated claims once new filing resumes, and that Marylanders will receive all the benefits they qualify for.",
+      workarounds: [
+        "If you already have a claim, file your weekly certification online at unemployment.maryland.gov, Monday through Friday, 7 a.m. to 7 p.m.",
+        "Or call a Claims Agent at 667-207-6520 (7 a.m. to 7 p.m., December 28 to 31). Wait times may be long.",
+        "For in-person help with a weekly certification, use the kiosk at 100 S. Charles Street in Baltimore (Monday through Friday, 8:30 a.m. to 3:30 p.m.) or the American Job Centers in Largo, Eastpoint and Wheaton.",
+        "New to unemployment? You cannot file yet. When filing reopens, ask for your claim to be backdated to when you lost your job.",
+        "Be ready to confirm your identity online, by phone or in person. Phone, web and in-person help are closed on January 1.",
+      ],
+      sourceUrl: "https://beacon.labor.maryland.gov/",
+      sourceLabel: "Maryland BEACON portal notice",
+    },
     lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 430,
     maxWeeks: 26,
