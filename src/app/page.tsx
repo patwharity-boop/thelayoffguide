@@ -2,9 +2,17 @@ import Link from "next/link";
 import TrackedLink from "@/components/TrackedLink";
 import { states } from "@/data/states";
 import { buildPageMetadata } from "@/lib/metadata";
+import {
+  DATA_YEAR,
+  highestWeekly,
+  lowestWeekly,
+  maxWeeks,
+  minWeeks,
+  usd,
+} from "@/lib/stateStats";
 
 export const metadata = buildPageMetadata({
-  title: "How to File for Unemployment in Your State (All 50, Free, 2026)",
+  title: `How to File for Unemployment in Your State (All 50, Free, ${DATA_YEAR})`,
   description:
     "Free unemployment filing guide for all 50 states. Plain-English instructions, interactive benefit estimator, personal claim tracker, and field notes from people who've been through it.",
   path: "/",
@@ -44,15 +52,19 @@ export default function HomePage() {
           <div className="text-sm text-gray-600">State Guides</div>
         </div>
         <div className="bg-blue-50 rounded-lg p-4 text-center">
-          <div className="text-2xl font-bold text-blue-700">$235–$1,208</div>
+          <div className="text-2xl font-bold text-blue-700">
+            {usd(lowestWeekly.maxWeeklyBenefit)}–{usd(highestWeekly.maxWeeklyBenefit)}
+          </div>
           <div className="text-sm text-gray-600">Max Weekly Range</div>
         </div>
         <div className="bg-blue-50 rounded-lg p-4 text-center">
-          <div className="text-2xl font-bold text-blue-700">12–28</div>
+          <div className="text-2xl font-bold text-blue-700">
+            {minWeeks}–{maxWeeks}
+          </div>
           <div className="text-sm text-gray-600">Weeks of Benefits</div>
         </div>
         <div className="bg-blue-50 rounded-lg p-4 text-center">
-          <div className="text-2xl font-bold text-blue-700">2026</div>
+          <div className="text-2xl font-bold text-blue-700">{DATA_YEAR}</div>
           <div className="text-sm text-gray-600">Updated Data</div>
         </div>
       </section>
@@ -108,11 +120,16 @@ export default function HomePage() {
         <div className="space-y-4 text-gray-700 leading-relaxed">
           <p>
             The state where you live can mean a difference of more than{" "}
-            <strong>$25,000</strong> in total benefits. Washington claimants
-            can collect $1,208/week for 26 weeks (a max of $31,408). Mississippi
-            claimants cap out at $235/week (a max of $6,110 over the same
-            period). Florida and North Carolina cut payment off after just 12
-            weeks regardless of your earnings.
+            <strong>$25,000</strong> in total benefits. {highestWeekly.name}{" "}
+            claimants can collect {usd(highestWeekly.maxWeeklyBenefit)}/week
+            for {highestWeekly.maxWeeks} weeks (a max of{" "}
+            {usd(highestWeekly.maxWeeklyBenefit * highestWeekly.maxWeeks)}).{" "}
+            {lowestWeekly.name} claimants cap out at{" "}
+            {usd(lowestWeekly.maxWeeklyBenefit)}/week (a max of{" "}
+            {usd(lowestWeekly.maxWeeklyBenefit * lowestWeekly.maxWeeks)} over{" "}
+            {lowestWeekly.maxWeeks} weeks). Several states, including Florida and
+            North Carolina, cut payment off after just 12 weeks at current
+            unemployment rates.
           </p>
           <p>
             Filing systems differ too. Some states pay from your first eligible
@@ -195,9 +212,10 @@ export default function HomePage() {
                 See all 50 states ranked by max weekly benefit
               </h3>
               <p className="text-sm text-gray-700">
-                From $235/wk in Mississippi to $1,208/wk in Washington. Sort
-                by weekly amount, weeks of duration, or total payout. Updated
-                for 2026.
+                From {usd(lowestWeekly.maxWeeklyBenefit)}/wk in{" "}
+                {lowestWeekly.name} to {usd(highestWeekly.maxWeeklyBenefit)}/wk
+                in {highestWeekly.name}. Sort by weekly amount, weeks of
+                duration, or total payout. Updated for {DATA_YEAR}.
               </p>
             </div>
             <span className="text-blue-700 group-hover:translate-x-1 transition-transform shrink-0 mt-2">

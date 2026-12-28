@@ -128,8 +128,8 @@ export default function StateBenefitIncreasesPage() {
           </li>
           <li>
             <strong>Minnesota:</strong> indexed to 66 and two-thirds percent of
-            the state average weekly wage. The maximum is $948, and it resets
-            for new claims starting October 25, 2026.
+            the state average weekly wage. The maximum rose from $948 to $983
+            for benefit accounts established on or after October 25, 2026.
           </li>
           <li>
             <strong>New Jersey:</strong> indexed to 56 and two-thirds percent of

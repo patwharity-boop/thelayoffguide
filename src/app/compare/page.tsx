@@ -2,6 +2,7 @@ import Link from "next/link";
 import { states } from "@/data/states";
 import { buildPageMetadata } from "@/lib/metadata";
 import ComparisonTable from "./ComparisonTable";
+import { DATA_YEAR, highestWeekly, lowestWeekly, usd } from "@/lib/stateStats";
 import AuthorBlock from "@/components/AuthorBlock";
 import {
   AUTHOR_ID,
@@ -13,9 +14,9 @@ import {
 
 export const metadata = buildPageMetadata({
   title:
-    "Unemployment Benefits by State 2026: Compare Max Weekly Benefit & Duration",
+    `Unemployment Benefits by State ${DATA_YEAR}: Compare Max Weekly Benefit & Duration`,
   description:
-    "All 50 states compared by maximum weekly unemployment benefit, weeks of duration, waiting week, and total payout. Sortable table updated for 2026. From $235/wk in Mississippi to $1,208/wk in Washington.",
+    `All 50 states compared by maximum weekly unemployment benefit, weeks of duration, waiting week, and total payout. Sortable table updated for ${DATA_YEAR}. From ${usd(lowestWeekly.maxWeeklyBenefit)}/wk in ${lowestWeekly.name} to ${usd(highestWeekly.maxWeeklyBenefit)}/wk in ${highestWeekly.name}.`,
   path: "/compare",
 });
 
@@ -59,7 +60,7 @@ export default function ComparePage() {
 
       <header className="mb-8">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
-          Unemployment Benefits by State, 2026
+          Unemployment Benefits by State, {DATA_YEAR}
         </h1>
         <p className="text-lg text-gray-600">
           Where you live decides how much unemployment pays. The gap between
@@ -270,7 +271,7 @@ export default function ComparePage() {
         <h2 className="text-lg font-bold text-gray-900 mb-2">Methodology</h2>
         <p className="text-sm text-gray-700 leading-relaxed mb-3">
           Maximum weekly benefit amounts reflect each state&apos;s posted
-          ceiling for 2026, sourced from each state&apos;s Department of Labor
+          ceiling for {DATA_YEAR}, sourced from each state&apos;s Department of Labor
           or workforce agency. Total potential benefits are calculated as the
           maximum weekly amount multiplied by the state&apos;s standard
           duration cap. Actual benefits received depend on the
@@ -304,7 +305,7 @@ export default function ComparePage() {
           For journalists and researchers
         </p>
         <p className="text-blue-900">
-          This data is updated for 2026 and free to cite. Please link back to
+          This data is updated for {DATA_YEAR} and free to cite. Please link back to
           this page (
           <code className="text-xs bg-white px-1 py-0.5 border border-blue-200 rounded">
             thelayoffguide.com/compare
@@ -322,9 +323,9 @@ export default function ComparePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Dataset",
-            name: "US Unemployment Benefits by State, 2026",
+            name: `US Unemployment Benefits by State, ${DATA_YEAR}`,
             description:
-              "Maximum weekly unemployment benefit amount, maximum weeks of duration, and waiting-week status for all 50 US states in 2026.",
+              `Maximum weekly unemployment benefit amount, maximum weeks of duration, and waiting-week status for all 50 US states in ${DATA_YEAR}.`,
             url: `${SITE_URL}/compare`,
             license: "https://creativecommons.org/licenses/by/4.0/",
             creator: {
@@ -344,7 +345,7 @@ export default function ComparePage() {
             keywords: [
               "unemployment benefits by state",
               "maximum weekly benefit",
-              "unemployment 2026",
+              `unemployment ${DATA_YEAR}`,
               "state unemployment comparison",
               "weeks of benefits by state",
             ],

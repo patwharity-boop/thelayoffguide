@@ -24,8 +24,10 @@ repo (Claude Code, the cloud weekly routine, CW/Cowork).
 6. **Verification ≠ sampling.** Do not "spot-check a few and assume the rest." When auditing,
    each claim stands on its own verified source.
 7. **"Verified" is not permanent — always be re-scrubbing.** A claim being correct today does
-   NOT mean it is still correct. Laws change (NY reinstated its waiting week in 2021; DE, GA,
-   and WY reinstated theirs; RI eliminated its in 2012), benefit amounts reindex (often
+   NOT mean it is still correct. Laws change (NY reinstated its waiting week in 2021; DE's
+   2014 waiting week sunset for benefit years from 2017; RI repealed its TDI waiting period in
+   2012 but its UI waiting week, R.I. Gen. Laws 28-44-14, is still in force, and that exact
+   mix-up shipped once; verified 2026-12-28), benefit amounts reindex (often
    yearly), and portal URLs move. NEVER mark a field "done forever." Every factual field
    (benefit amount, max weeks, waiting week, filing URL, phone, deadlines) carries an implicit
    expiry and must be periodically re-verified to the live primary source on a rolling cadence,

@@ -52,17 +52,18 @@ export const states: StateData[] = [
     name: "Alabama",
     slug: "alabama",
     abbreviation: "AL",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 275,
-    maxWeeks: 26,
+    maxWeeks: 14,
     waitingWeek: true,
     filingUrl: "https://adol.alabama.gov/claimants/",
     filingPhone: "1-866-234-5382",
     handbookUrl: "https://labor.alabama.gov/docs/guides/uc_brr_large_print.pdf",
-    stateJobsUrl: "https://personnel.alabama.gov/Jobs",
+    stateJobsUrl: "https://www.governmentjobs.com/careers/alabama",
     minEarnings: "You must have earned wages in at least two quarters of your base period, with your two highest quarters averaging at least $1,157.01 each.",
     eligibility: [
       "You separated from your Alabama job through no fault of your own, layoffs, closures, and reductions qualify under ADOL rules",
-      "You earned at least $1,157.01 in each of your two highest base period quarters",
+      "You earned at least $1,157.01 on average in your two highest base period quarters",
       "You are physically able to work and available for full-time employment",
       "You complete and document active work search contacts each week you claim benefits",
       "You serve Alabama's one-week unpaid waiting period before paid benefits begin"
@@ -95,7 +96,7 @@ export const states: StateData[] = [
       },
       {
         question: "How long can I receive unemployment benefits in Alabama?",
-        answer: "You can receive benefits for up to 26 weeks. Alabama also has a one-week unpaid waiting period before benefits begin."
+        answer: "Alabama pays a set number of weeks, from 14 to 20, depending on the state unemployment rate. At current rates that is 14 weeks. Up to 5 more weeks can be added if you are in approved training. Alabama also has a one-week unpaid waiting period before benefits begin."
       },
       {
         question: "Can I file for unemployment online in Alabama?",
@@ -116,12 +117,13 @@ export const states: StateData[] = [
       { headline: "Log every job contact in writing.", body: "ADOL audits work search activity, and a missing date, employer, or contact method can disqualify the entire week." },
       { headline: "Call ADOL early in the morning.", body: "Hold times stretch mid-day. Calls placed at 8 AM Central time typically reach a representative fastest." }
     ],
-    metaDescription: "Alabama: $275/week max, 26 weeks. 1-week unpaid wait before pay starts. File ADOL portal the week you're laid off. Your start date is your filing week."
+    metaDescription: "Alabama: $275/week max, 14 to 20 weeks. 1-week unpaid wait before pay starts. File ADOL portal the week you're laid off. Your start date is your filing week."
   },
   {
     name: "Alaska",
     slug: "alaska",
     abbreviation: "AK",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 370,
     maxWeeks: 26,
     waitingWeek: true,
@@ -161,7 +163,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in unemployment benefits in Alaska?",
-        answer: "Alaska pays up to $370 per week. Your benefit amount depends on your earnings during the base period."
+        answer: "Alaska pays up to $370 per week for claims filed before January 3, 2027. For new claims filed on or after Sunday, January 3, 2027, the maximum rises to $470 per week and the dependent allowance rises from $24 to $72 per child per week, for up to three children. Your benefit amount depends on your earnings during the base period."
       },
       {
         question: "How long can I receive unemployment benefits in Alaska?",
@@ -192,17 +194,18 @@ export const states: StateData[] = [
     name: "Arizona",
     slug: "arizona",
     abbreviation: "AZ",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 320,
-    maxWeeks: 26,
+    maxWeeks: 24,
     waitingWeek: true,
     filingUrl: "https://des.az.gov/services/employment/unemployment-individual",
     filingPhone: "1-877-600-2722",
     handbookUrl: "https://des.az.gov/sites/default/files/legacy/dl/UIB-1240A.pdf",
     stateJobsUrl: "https://www.azstatejobs.gov/",
-    minEarnings: "You must have earned at least 390 times the state minimum wage (approximately $5,909) in your highest quarter of your base period.",
+    minEarnings: "You must have earned at least 390 times the Arizona minimum wage in effect when you file in your highest quarter of your base period (about $5,909 at the 2026 minimum wage; the figure rises when the minimum wage does).",
     eligibility: [
       "You lost your Arizona job through no fault of your own, layoffs and reductions qualify, voluntary quits typically don't",
-      "You earned at least 390 times the Arizona minimum wage (about $5,909) in your highest base period quarter",
+      "You earned at least 390 times the Arizona minimum wage in effect when you file (about $5,909 at the 2026 rate) in your highest base period quarter",
       "You are physically able to work and immediately available for full-time Arizona employment",
       "You complete at least 4 work search activities each week and document them",
       "You serve Arizona's one-week unpaid waiting period before paid benefits begin"
@@ -235,7 +238,7 @@ export const states: StateData[] = [
       },
       {
         question: "How long can I receive unemployment benefits in Arizona?",
-        answer: "You can receive benefits for up to 26 weeks. Arizona has a one-week unpaid waiting period."
+        answer: "Arizona pays up to 24 weeks when the state unemployment rate in the prior calendar quarter is below 5 percent, which is the case now, and up to 26 weeks when it is 5 percent or higher. Arizona has a one-week unpaid waiting period."
       },
       {
         question: "Can I file for unemployment online in Arizona?",
@@ -243,7 +246,7 @@ export const states: StateData[] = [
       },
       {
         question: "Who qualifies for unemployment in Arizona?",
-        answer: "You qualify if you separated from your Arizona job through no fault of your own, earned at least 390 times the state minimum wage (approximately $5,909) in your highest quarter of your base period, and meet Arizona's job-search requirement of 4 contacts on 4 separate days each week."
+        answer: "You qualify if you separated from your Arizona job through no fault of your own, earned at least 390 times the Arizona minimum wage in effect when you file (about $5,909 at the 2026 rate) in your highest quarter of your base period, and meet Arizona's job-search requirement of 4 contacts on 4 separate days each week."
       },
       {
         question: "When should I apply for unemployment in Arizona?",
@@ -256,16 +259,17 @@ export const states: StateData[] = [
       { headline: "Keep USCIS documents ready.", body: "Non-citizens with valid work authorization still cannot complete Arizona's DES intake without their alien registration number on hand." },
       { headline: "Respond to DES requests within deadlines.", body: "Arizona mails or emails wage verification requests with short turnarounds, missing the window suspends your claim until you respond." }
     ],
-    metaDescription: "Arizona: up to $320/week, 26 weeks, 1-week wait. File DES online the week you're laid off. Benefits date from your filing week, not your last day of work."
+    metaDescription: "Arizona: up to $320/week, 24 weeks, 1-week wait. File DES online the week you're laid off. Benefits date from your filing week, not your last day of work."
   },
   {
     name: "Arkansas",
     slug: "arkansas",
     abbreviation: "AR",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 451,
     maxWeeks: 12,
     waitingWeek: true,
-    filingUrl: "https://www.dws.arkansas.gov/unemployment/",
+    filingUrl: "https://reemployment.arkansas.gov/unemployment-for-individuals/how-to/apply-for-unemployment-insurance/",
     filingPhone: "1-844-908-2178",
     handbookUrl: "https://dws.arkansas.gov/wp-content/uploads/UI-Handbook-2026-Final.pdf",
     stateJobsUrl: "https://arcareers.arkansas.gov/",
@@ -278,7 +282,7 @@ export const states: StateData[] = [
       "You serve a one-week unpaid waiting period before benefits begin"
     ],
     howToFile: [
-      "Visit the Arkansas Division of Workforce Services website",
+      "Visit the Arkansas Division of Reemployment website at reemployment.arkansas.gov",
       "Create an account and file your initial claim online",
       "Provide your employment history and reason for separation",
       "Submit your claim and wait for a determination",
@@ -324,7 +328,7 @@ export const states: StateData[] = [
       { headline: "Plan for only 12 weeks of benefits.", body: "Arkansas has one of the shortest durations in the country, start your job search aggressively from week one, not week six." },
       { headline: "File the day you're separated, if you can.", body: "Arkansas does not backdate claims. Even a 3-day delay can cost you a full week of benefits at $451/week." },
       { headline: "Track weekly job contacts on paper too.", body: "DWS audits work search records and the online portal occasionally loses entries, keep a backup log with date, employer, and method." },
-      { headline: "Read the 2026 UI Handbook on dws.arkansas.gov.", body: "Arkansas's monetary requirements changed for 2026, the handbook explains the new thresholds in plain language." }
+      { headline: "Read the Arkansas UI Handbook.", body: "The Division of Reemployment's claimant handbook explains the monetary requirements, the 12-week maximum, and weekly certification in plain language." }
     ],
     metaDescription: "Arkansas: $451/week max but only 12 weeks total. One of the shortest caps in the U.S. 1-week wait. File DWS the week you're laid off."
   },
@@ -381,7 +385,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in unemployment benefits in California?",
-        answer: "California pays between $40 and $450 per week. Your weekly benefit amount is about 60-70% of your weekly earnings, up to the maximum."
+        answer: "California pays between $40 and $450 per week. Your weekly benefit amount is based on the wages in the highest-earning quarter of your base period, up to the maximum."
       },
       {
         question: "How long can I receive unemployment benefits in California?",
@@ -416,7 +420,8 @@ export const states: StateData[] = [
     name: "Colorado",
     slug: "colorado",
     abbreviation: "CO",
-    maxWeeklyBenefit: 844,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 884,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://cdle.colorado.gov/unemployment",
@@ -428,7 +433,7 @@ export const states: StateData[] = [
       "You separated from a Colorado employer through no fault of your own",
       "You earned at least $2,500 in covered wages during your base period",
       "You are physically able and immediately available to work full-time",
-      "You document at least 5 employer contacts per week through MyUI+",
+      "You complete and report work search activities every week through MyUI+ (CDLE recommends at least 3 to 5)",
       "You register with your local Colorado Workforce Center"
     ],
     howToFile: [
@@ -448,14 +453,14 @@ export const states: StateData[] = [
     commonMistakes: [
       "Forgetting to 'request payment' weekly, Colorado uses this term, not 'certify'",
       "Skipping the local Colorado Workforce Center registration",
-      "Documenting fewer than 5 employer contacts per week",
+      "Not keeping records of your work search activities, CDLE can verify them for up to two years after your claim starts",
       "Failing to report any earnings, including 1099 work"
     ],
     processingTime: "Most claims are processed within 1-2 weeks.",
     faq: [
       {
         question: "How much will I receive in unemployment benefits in Colorado?",
-        answer: "Colorado pays up to $844 per week. Your benefit amount is 60% of your average weekly wage, up to the maximum."
+        answer: "Colorado pays up to $884 per week. Your benefit amount is 60% of your average weekly wage, up to the maximum."
       },
       {
         question: "How long can I receive unemployment benefits in Colorado?",
@@ -467,7 +472,7 @@ export const states: StateData[] = [
       },
       {
         question: "Who qualifies for unemployment in Colorado?",
-        answer: "You qualify if you separated from a Colorado employer through no fault of your own, earned at least $2,500 in covered wages during your base period, are physically able and immediately available to work full-time, document at least 5 employer contacts per week through MyUI+, and register with your local Colorado Workforce Center."
+        answer: "You qualify if you separated from a Colorado employer through no fault of your own, earned at least $2,500 in covered wages during your base period, are physically able and immediately available to work full-time, complete and report weekly work search activities through MyUI+ (CDLE recommends 3 to 5 a week)."
       },
       {
         question: "When should I apply for unemployment in Colorado?",
@@ -476,11 +481,11 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Use 'request payment', not 'certify'.", body: "Colorado's MyUI+ portal phrases the weekly action as 'request payment.' Looking for 'certify' will leave you confused on the dashboard." },
-      { headline: "Hit 5 employer contacts every week.", body: "Colorado requires more weekly contacts than most states. Falling below 5 disqualifies the entire week, not just reduces it." },
+      { headline: "Log 3 to 5 work search activities every week.", body: "CDLE recommends at least 3 to 5 work search activities a week and can verify what you report at any time up to two years after your claim starts. Keep a record of every one." },
       { headline: "Colorado's first week is an unpaid waiting week, so file the day you separate.", body: "By law, CDLE cannot pay benefits for the first week of your claim. You still must request payment for it. Filing the day you separate starts the waiting week sooner, so your first paid week comes sooner." },
       { headline: "Register at your local Workforce Center early.", body: "Colorado verifies your in-person or online workforce center registration before releasing benefits, do it the same week you file." }
     ],
-    metaDescription: "Colorado: $844/week max, 26 weeks, 1-week wait. File MyUI+ the week you separate. Must document 5 employer contacts per week through CDLE."
+    metaDescription: "Colorado: $884/week max, 26 weeks, 1-week wait. File MyUI+ the week you separate. Log your work search activities every week in MyUI+."
   },
   {
     name: "Connecticut",
@@ -498,7 +503,7 @@ export const states: StateData[] = [
       "You separated from your Connecticut job through no fault of your own",
       "You earned at least $1,760 across your base period (40 times the minimum weekly rate)",
       "You are physically able and available for full-time Connecticut work",
-      "You make at least 3 employer contacts per week and report them to CTDOL",
+      "You complete at least 3 work search activities every week, at least 1 of them an employer contact, and report them to CTDOL",
       "You register with American Job Centers (AJC) within Connecticut"
     ],
     howToFile: [
@@ -536,7 +541,7 @@ export const states: StateData[] = [
       },
       {
         question: "Who qualifies for unemployment in Connecticut?",
-        answer: "You qualify if you separated from your Connecticut job through no fault of your own, earned at least $1,760 across your base period, are physically able and available for full-time work, and make at least 3 employer contacts per week. Register with your local American Job Center."
+        answer: "You qualify if you separated from your Connecticut job through no fault of your own, earned at least $1,760 across your base period, are physically able and available for full-time work, and complete at least 3 work search activities every week, at least 1 of them an employer contact. Register with your local American Job Center."
       },
       {
         question: "When should I apply for unemployment in Connecticut?",
@@ -555,9 +560,10 @@ export const states: StateData[] = [
     name: "Delaware",
     slug: "delaware",
     abbreviation: "DE",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 450,
     maxWeeks: 26,
-    waitingWeek: true,
+    waitingWeek: false,
     beyondBaseline: {
       selfEmployment: {
         name: "Self-Employment Assistance Program",
@@ -626,7 +632,7 @@ export const states: StateData[] = [
       { headline: "Document every employer contact.", body: "Delaware requires written records of weekly work search activity. DUI audits randomly and a missing entry disqualifies the week." },
       { headline: "Watch the mail for monetary determinations.", body: "Delaware mails the determination of your weekly benefit amount, the appeal window starts the date of the letter, not the date you receive it." }
     ],
-    metaDescription: "Delaware: $450/week max, 26 weeks, 1-week wait. File uics.delawareworks.com the week you separate. Benefits date from Sunday of your filing week."
+    metaDescription: "Delaware: $450/week max, 26 weeks, no waiting week. File uics.delawareworks.com the week you separate. Benefits date from Sunday of your filing week."
   },
   {
     name: "Florida",
@@ -706,10 +712,11 @@ export const states: StateData[] = [
     name: "Georgia",
     slug: "georgia",
     abbreviation: "GA",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 365,
     maxWeeks: 14,
     waitingWeek: true,
-    filingUrl: "https://www.dol.state.ga.us/",
+    filingUrl: "https://dol.georgia.gov/file-unemployment-insurance-claim",
     filingPhone: "1-877-709-8185",
     handbookUrl: "https://dol.georgia.gov/document/unemployment-benefits/ui-claimant-handbook/download",
     stateJobsUrl: "https://careers.georgia.gov/",
@@ -738,7 +745,6 @@ export const states: StateData[] = [
     commonMistakes: [
       "Filing days after separation, Georgia does not backdate before the Sunday of your file week",
       "Missing weekly certifications through MyUI Claimant Portal",
-      "Skipping the GDOL-required online career workshops",
       "Forgetting to report any wages or 1099 income earned during the week"
     ],
     processingTime: "Claims are typically processed within 2-3 weeks.",
@@ -766,22 +772,22 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Plan finances around 14 weeks of benefits.", body: "Georgia's duration is shorter than most states. Stretch the runway by minimizing fixed costs immediately, not in week 10." },
-      { headline: "Complete the GDOL career workshops.", body: "Georgia requires online workshops as part of weekly eligibility. Skipping one disqualifies the week's payment." },
       { headline: "Keep the MyUI Claimant Portal as your single source of truth.", body: "GDOL communicates almost exclusively through the portal, check it daily, not weekly, to avoid missing requests." },
       { headline: "File during off-peak hours.", body: "GDOL's online system has had outages during peak filing periods. Early morning or late evening filings are most reliable." }
     ],
-    metaDescription: "Georgia: $365/week max, 14 weeks, 1-week wait. File GDOL the week you're laid off. Miss the required career workshops and you lose that week's payment."
+    metaDescription: "Georgia: $365/week max, 14 weeks, 1-week wait. File GDOL the week you're laid off. Register with WorkSource Georgia and log 3 work search activities a week."
   },
   {
     name: "Hawaii",
     slug: "hawaii",
     abbreviation: "HI",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 868,
     maxWeeks: 26,
     waitingWeek: true,
     metaDescription: "Hawaii: $868/week max, 26 weeks, 1-week wait. File huiclaims.hawaii.gov the week you separate. HireNet Hawaii registration required or payments are held.",
     filingUrl: "https://huiclaims.hawaii.gov/",
-    filingPhone: "1-808-762-5751",
+    filingPhone: "1-808-762-5752",
     handbookUrl: "https://labor.hawaii.gov/ui/files/2026/01/DLIR-UI-Claimant-Handbook-Rev1.26-with-BABEL.pdf",
     stateJobsUrl: "https://www.governmentjobs.com/careers/hawaii",
     minEarnings: "You must have wages in at least two quarters of your base period and total base period wages of at least 26 times your weekly benefit amount. Hawaii does not set a separate highest-quarter dollar minimum.",
@@ -816,7 +822,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in unemployment benefits in Hawaii?",
-        answer: "Hawaii pays up to $868 per week for 2026, one of the highest in the nation."
+        answer: "Hawaii pays up to $868 per week for claims filed in 2026 and up to $905 per week for claims filed in 2027, one of the highest in the nation."
       },
       {
         question: "How long can I receive unemployment benefits in Hawaii?",
@@ -824,7 +830,7 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file for unemployment online in Hawaii?",
-        answer: "Yes. File at huiclaims.hawaii.gov or call 1-808-762-5751."
+        answer: "Yes. File at huiclaims.hawaii.gov or call 1-808-762-5752."
       },
       {
         question: "Who qualifies for unemployment in Hawaii?",
@@ -930,7 +936,7 @@ export const states: StateData[] = [
     metaDescription: "Illinois: up to $628/week ($859 with dependents), 26 weeks, 1-week wait. File IDES and IllinoisJobLink.com the same day or payments won't start.",
     filingUrl: "https://ides.illinois.gov/unemployment/file-a-claim.html",
     filingPhone: "1-800-244-5631",
-    handbookUrl: "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/cli105l.pdf",
+    handbookUrl: "https://ides.illinois.gov/unemployment/resources/unemployment-insurance-benefit-handbook.html",
     stateJobsUrl: "https://careers.illinois.gov/",
     minEarnings: "You must have earned at least $1,600 during your base period with at least $440 outside your highest quarter.",
     eligibility: [
@@ -984,7 +990,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Claim your dependent allowance.", body: "Illinois adds $120-$231 per week if you have a non-working spouse or dependent children. Many claimants miss this and leave money on the table." },
+      { headline: "Claim your dependent allowance.", body: "Illinois adds a dependent allowance if you have a non-working spouse or dependent children, worth up to $120 a week for a spouse or $231 for a child at the maximum rate. Many claimants miss this and leave money on the table." },
       { headline: "Register at IllinoisJobLink.com on day one.", body: "IDES will not release benefits until your IllinoisJobLink profile is complete and active. Do it the same day you file your claim." },
       { headline: "Certify every two weeks, not every week.", body: "Illinois uses biweekly certification. First-time claimants who try to certify weekly often miss the actual deadline." },
       { headline: "Read the IDES handbook for dependent rules.", body: "The dependent allowance has specific definitions, Illinois doesn't accept just anyone you support. The handbook explains exactly who qualifies." }
@@ -1142,10 +1148,11 @@ export const states: StateData[] = [
     name: "Kansas",
     slug: "kansas",
     abbreviation: "KS",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 663,
     maxWeeks: 16,
     waitingWeek: true,
-    metaDescription: "Kansas unemployment: up to $663/week, 16 weeks at current state rates. The waiting week is paid back after 3 more weeks. File at kansasui.gov.",
+    metaDescription: "Kansas unemployment: up to $663/week, 16 weeks at current state rates. 1-week unpaid wait. File at kansasui.gov.",
     filingUrl: "https://kansasui.gov/cp/landing",
     filingPhone: "1-800-292-6333",
     handbookUrl: "https://www.dol.ks.gov/home/showpublisheddocument/1723/639209267075730000",
@@ -1212,12 +1219,13 @@ export const states: StateData[] = [
     name: "Kentucky",
     slug: "kentucky",
     abbreviation: "KY",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 746,
     maxWeeks: 16,
     waitingWeek: true,
     metaDescription: "Kentucky unemployment: up to $746/week as of July 5, 2026, 16 weeks, 1-week wait. File at uiclaimsportal.ky.gov and register separately or payments are held.",
     filingUrl: "https://uiclaimsportal.ky.gov/",
-    filingPhone: "1-502-875-0442",
+    filingPhone: "1-502-564-2900",
     handbookUrl: "https://kcc.ky.gov/career/Documents/PAM400.pdf",
     stateJobsUrl: "https://personnel.ky.gov/Pages/Careers.aspx",
     minEarnings: "You must have earned at least $1,500 in one quarter, plus $1,500 in the remaining three quarters combined, with total base period wages of at least 1.5 times your highest quarter.",
@@ -1260,7 +1268,7 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file for unemployment online in Kentucky?",
-        answer: "Yes. File at kcc.ky.gov or call 1-502-875-0442."
+        answer: "Yes. File at kcc.ky.gov or call 1-502-564-2900."
       }
     ],
     tips: [
@@ -1406,12 +1414,13 @@ export const states: StateData[] = [
     name: "Maryland",
     slug: "maryland",
     abbreviation: "MD",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 430,
     maxWeeks: 26,
     waitingWeek: false,
     metaDescription: "Maryland unemployment: $430/week max, 26 weeks, no waiting week. 3 work-search activities weekly, one a direct job contact. File BEACON at beacon.labor.maryland.gov.",
     filingUrl: "https://beacon.labor.maryland.gov/",
-    filingPhone: "1-410-949-0022",
+    filingPhone: "1-667-207-6520",
     handbookUrl: "https://labor.maryland.gov/employment/clmtguide/uiclmtpamphlet.pdf",
     stateJobsUrl: "https://dbm.maryland.gov/jobseekers/pages/jobseekershome.aspx",
     minEarnings: "You must have earned at least $1,176.01 in your highest quarter and at least $1,800 in total across at least two quarters of your base period.",
@@ -1454,7 +1463,7 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file for unemployment online in Maryland?",
-        answer: "Yes. File through the BEACON portal or call 1-410-949-0022."
+        answer: "Yes. File through the BEACON portal or call a claims agent at 667-207-6520. To certify or check payment status, the automated line is 410-949-0022, available 24/7."
       }
     ],
     tips: [
@@ -1468,6 +1477,7 @@ export const states: StateData[] = [
     name: "Massachusetts",
     slug: "massachusetts",
     abbreviation: "MA",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 1154,
     maxWeeks: 30,
     waitingWeek: true,
@@ -1484,10 +1494,10 @@ export const states: StateData[] = [
     filingPhone: "1-877-626-6800",
     handbookUrl: "https://www.mass.gov/doc/a-guide-to-benefits-and-employment-services/download",
     stateJobsUrl: "https://www.mass.gov/find-your-career-at-the-commonwealth",
-    minEarnings: "You must have earned at least $3,500 in your base period, plus total earnings of at least 30 times your calculated weekly benefit amount.",
+    minEarnings: "You must have earned at least $6,300 in your base period, plus total earnings of at least 30 times your calculated weekly benefit amount.",
     eligibility: [
       "You separated from your Massachusetts job through no fault of your own",
-      "You earned at least $3,500 in base period wages",
+      "You earned at least $6,300 in base period wages",
       "Your total base period earnings equal at least 30 times your weekly benefit amount",
       "You are able and immediately available for full-time work",
       "You complete weekly work search activities through UI Online"
@@ -1538,10 +1548,11 @@ export const states: StateData[] = [
     name: "Michigan",
     slug: "michigan",
     abbreviation: "MI",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 530,
     maxWeeks: 26,
     waitingWeek: false,
-    metaDescription: "Michigan: $530/week max, 26 weeks, no waiting week -- benefits start immediately. File Michigan.gov MiWAM the week you separate. Dependent allowance available.",
+    metaDescription: "Michigan: $530/week max, 26 weeks, no waiting week -- benefits start immediately. File in MiUI at Michigan.gov/UIA the week you separate. Dependent allowance available.",
     filingUrl: "https://www.michigan.gov/leo/bureaus-agencies/uia",
     filingPhone: "1-866-500-0017",
     handbookUrl: "https://www.michigan.gov/-/media/Project/Websites/leo/Documents/UIA/Claimant-Forms/UIA-1901.pdf",
@@ -1555,11 +1566,11 @@ export const states: StateData[] = [
       "You register with Michigan Works! and log at least three work search activities each week (required since July 19, 2026)"
     ],
     howToFile: [
-      "Visit Michigan.gov to file online through MiWAM",
+      "Visit Michigan.gov/UIA and log in to MiUI to file online",
       "Create an account",
       "Provide personal and employment information",
       "Submit your claim",
-      "Certify biweekly"
+      "Certify every week in MiUI"
     ],
     documentsNeeded: [
       "Social Security number",
@@ -1569,7 +1580,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Missing biweekly certifications, Michigan uses 2-week, not weekly, certification through MiWAM",
+      "Certifying on the old two-week schedule, MiUI moved Michigan to weekly certification in November 2026",
       "Skipping Michigan Works! registration, UIA blocks payments until you're registered",
       "Not reporting any earnings, including 1099 or partial work",
       "Filing late, Michigan does not backdate beyond your file week"
@@ -1586,25 +1597,26 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online in Michigan?",
-        answer: "Yes. File through MiWAM at michigan.gov or call 1-866-500-0017."
+        answer: "Yes. File through MiUI at michigan.gov/uia or call 1-866-500-0017."
       }
     ],
     tips: [
-      { headline: "Certify every two weeks.", body: "Michigan's MiWAM uses biweekly certification. First-time claimants who try to certify weekly often miss the actual deadline and lose payments." },
+      { headline: "Certify every week, not every two weeks.", body: "Michigan replaced MiWAM with MiUI on November 9, 2026, and MiUI uses a weekly certification schedule. If you were used to the old two-week cycle, certify for every available week so you do not get a late-certification notice." },
       { headline: "Register with Michigan Works! the same day you file.", body: "UIA blocks benefits until your Michigan Works! registration is complete. The two systems aren't automatically linked." },
       { headline: "Respond to UIA fact-finding requests.", body: "Michigan's UIA frequently mails fact-finding questionnaires with 10-day deadlines. Missing one suspends your claim." },
-      { headline: "Use MiWAM on desktop.", body: "Michigan's MiWAM has had reliability issues on mobile. Filing certifications from a laptop is more dependable." }
+      { headline: "Existing claims moved over to MiUI.", body: "Your claim history was transferred from MiWAM, so you do not need to file a new claim. Log in to MiUI from Michigan.gov/UIA with your MILogin account." }
     ]
   },
   {
     name: "Minnesota",
     slug: "minnesota",
     abbreviation: "MN",
-    maxWeeklyBenefit: 948,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 983,
     maxWeeks: 26,
     waitingWeek: true,
-    metaDescription: "Minnesota: $948/week max, 26 weeks, 1-week wait. File uimn.org the week you separate. Must also register on MinnesotaWorks.net or payments are held.",
-    filingUrl: "https://www.uimn.org/",
+    metaDescription: "Minnesota: $983/week max for accounts opened since Oct 25 2026, 26 weeks, 1-week wait. File at ui.mn.gov the week you separate.",
+    filingUrl: "https://ui.mn.gov/",
     filingPhone: "1-651-296-3644",
     handbookUrl: "https://www.uimn.org/assets/22c_tcm1068-193111.pdf",
     stateJobsUrl: "https://mn.gov/careers",
@@ -1613,11 +1625,11 @@ export const states: StateData[] = [
       "You separated from your Minnesota job through no fault of your own",
       "You earned at least $3,900 in base period wages (about 5.3% of the state average annual wage)",
       "You are able and immediately available for full-time work",
-      "You complete weekly work search activities and request payment through uimn.org",
-      "You register on MinnesotaWorks.net (separate from filing)"
+      "You complete weekly work search activities and request payment through ui.mn.gov",
+      "You look for work and keep a record of your work search each week"
     ],
     howToFile: [
-      "Visit uimn.org to file online",
+      "Visit ui.mn.gov to file online",
       "Create an account",
       "Provide personal and employment information",
       "Submit your claim",
@@ -1627,12 +1639,10 @@ export const states: StateData[] = [
       "Social Security number",
       "Minnesota driver's license or state ID",
       "Employer information for every job in the past 18 months",
-      "MinnesotaWorks.net account information",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
       "Forgetting to 'request payment' weekly, Minnesota uses this term, not 'certify'",
-      "Skipping MinnesotaWorks.net registration",
       "Not reporting partial-week earnings",
       "Not responding to MN UI requests for information"
     ],
@@ -1640,7 +1650,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in Minnesota?",
-        answer: "Minnesota pays up to $948 per week."
+        answer: "Minnesota pays up to $983 per week for benefit accounts established on or after October 25, 2026. Accounts opened before that date keep the old $948 maximum for their full benefit year. The maximum resets each year on the last Sunday in October."
       },
       {
         question: "How long can I receive benefits?",
@@ -1648,12 +1658,11 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. File at uimn.org or call 1-651-296-3644."
+        answer: "Yes. File at ui.mn.gov or call 1-651-296-3644."
       }
     ],
     tips: [
-      { headline: "Use 'request payment', not 'certify'.", body: "Minnesota's uimn.org portal phrases the weekly action as 'request payment.' Looking for 'certify' will leave you confused." },
-      { headline: "Register on MinnesotaWorks.net.", body: "MN UI holds payments until your MinnesotaWorks profile is complete. The two systems are linked but require separate registration." },
+      { headline: "Use 'request payment', not 'certify'.", body: "Minnesota's ui.mn.gov portal phrases the weekly action as 'request payment.' Looking for 'certify' will leave you confused." },
       { headline: "Hit your work search minimum every week.", body: "Minnesota requires documented work search activities. Falling short disqualifies the entire week, not just reduces it." },
       { headline: "Read the MN UI Handbook before filing.", body: "Minnesota's claimant handbook explains the partial-earnings deduction rules clearly, important if you're working part-time while claiming." }
     ]
@@ -1794,7 +1803,8 @@ export const states: StateData[] = [
     name: "Montana",
     slug: "montana",
     abbreviation: "MT",
-    maxWeeklyBenefit: 698,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 805,
     maxWeeks: 24,
     waitingWeek: true,
     beyondBaseline: {
@@ -1807,7 +1817,7 @@ export const states: StateData[] = [
     },
     filingUrl: "https://uid.dli.mt.gov/",
     filingPhone: "1-406-444-2545",
-    handbookUrl: "https://uid.dli.mt.gov/Portals/55/Documents/Claims-Processing/dli-uid-cl001.pdf",
+    handbookUrl: "https://uid.dli.mt.gov/_docs/claims-processing/claimant-handbook.pdf",
     stateJobsUrl: "https://statecareers.mt.gov/",
     minEarnings: "You must have base period wages of at least 1.5 times your highest quarter wages and at least 7% of the state average annual wage.",
     eligibility: [
@@ -1835,13 +1845,12 @@ export const states: StateData[] = [
       "Filing late, Montana doesn't backdate beyond your file week",
       "Missing weekly certifications on uid.dli.mt.gov",
       "Not reporting agricultural, ranch, or seasonal earnings",
-      "Skipping MontanaWorks registration, required for benefit payments"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
       {
         question: "How much will I receive in Montana?",
-        answer: "Montana pays up to $698 per week."
+        answer: "Montana pays up to $805 per week for benefit years starting July 1, 2026 through June 30, 2027."
       },
       {
         question: "How long can I receive benefits?",
@@ -1855,7 +1864,6 @@ export const states: StateData[] = [
     tips: [
       { headline: "Plan for 24 weeks max.", body: "Montana's duration is shorter than the national norm. Apply aggressively from week one and budget tightly." },
       { headline: "Report ranch and seasonal income.", body: "Montana's UI fund cross-references agricultural and ranch employer reports. Underreporting triggers fraud investigations." },
-      { headline: "Register on MontanaWorks.", body: "Montana DLI holds payments until your MontanaWorks profile is complete. Do it the same day you file your claim." },
       { headline: "Use the UI eServices portal on desktop.", body: "Montana's UI eServices works most reliably on a full browser. Mobile sessions have been known to drop mid-application." }
     ]
   },
@@ -1932,12 +1940,13 @@ export const states: StateData[] = [
     name: "Nevada",
     slug: "nevada",
     abbreviation: "NV",
-    maxWeeklyBenefit: 469,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 657,
     maxWeeks: 26,
     waitingWeek: false,
     filingUrl: "https://nui.nv.gov/CSS/",
     filingPhone: "1-702-486-0350",
-    handbookUrl: "https://detr.nv.gov/content/media/DETR_250032_001_Claimant_Handbook_EN_v2_F.pdf",
+    handbookUrl: "https://detr.nv.gov/content/media/DETR_250032_001_Claimant_Handbook_EN_v3_8_2026.pdf",
     stateJobsUrl: "https://nvjobs.nv.gov/",
     minEarnings: "You must have earned at least $400 in your highest quarter. Total base period wages must be at least 1.5 times your highest quarter.",
     eligibility: [
@@ -1971,7 +1980,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in Nevada?",
-        answer: "Nevada pays up to $469 per week."
+        answer: "Nevada pays up to $657 per week for claims effective on or after July 1, 2026."
       },
       {
         question: "How long can I receive benefits?",
@@ -2062,6 +2071,7 @@ export const states: StateData[] = [
     name: "New Jersey",
     slug: "new-jersey",
     abbreviation: "NJ",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 905,
     maxWeeks: 26,
     waitingWeek: false,
@@ -2075,7 +2085,7 @@ export const states: StateData[] = [
     },
     filingUrl: "https://myunemployment.nj.gov/",
     filingPhone: "North NJ: 1-201-601-4100 | Central NJ: 1-732-761-2020 | South NJ: 1-856-507-2340",
-    handbookUrl: "https://www.nj.gov/labor/forms_pdfs/ui/PR-94.pdf",
+    handbookUrl: "https://nj.gov/labor/myunemployment/assets/pdfs/PR-94.pdf",
     stateJobsUrl: "https://www.nj.gov/csc/jobs/",
     minEarnings: "You must have earned at least $310 per week for 20 or more weeks in covered employment during your base year, or a total of at least $15,500.",
     eligibility: [
@@ -2110,7 +2120,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in New Jersey?",
-        answer: "New Jersey pays up to $905 per week (with dependency allowance). Your actual amount depends on your earnings during the base period."
+        answer: "New Jersey pays up to $905 per week for claims filed in 2026 and up to $937 per week for claims filed on or after January 1, 2027. Dependency allowances cannot take you above that maximum. Your actual amount depends on your earnings during the base period."
       },
       {
         question: "How long can I receive benefits?",
@@ -2124,7 +2134,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "No waiting week, file the day you separate.", body: "New Jersey pays from your first eligible week. A delayed filing is pure money lost, no waiting period to absorb the gap." },
       { headline: "Use the right regional phone number.", body: "New Jersey routes UI calls by region: North 201-601-4100, Central 732-761-2020, South 856-507-2340. The wrong number bounces you and adds hold time." },
-      { headline: "Claim your dependency allowance.", body: "New Jersey adds 7% per dependent up to a max, easy to miss. The $905 max benefit reflects this allowance, not the base." },
+      { headline: "Claim your dependency allowance.", body: "New Jersey adds 7% of your weekly rate for the first dependent and 4% each for the next two, up to 15%, easy to miss. The allowance cannot push you above the state maximum." },
       { headline: "Watch the appeal deadline carefully.", body: "NJ's appeal window is short. If you miss it without a documented compelling reason, the case cannot be heard regardless of merits." }
     ]
   },
@@ -2132,6 +2142,7 @@ export const states: StateData[] = [
     name: "New Mexico",
     slug: "new-mexico",
     abbreviation: "NM",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 598,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2145,10 +2156,10 @@ export const states: StateData[] = [
       "You have wages in at least two quarters of your base period",
       "You are able and available for full-time New Mexico employment",
       "You complete weekly work search activities and report through NM DWS",
-      "You register on jobs.state.nm.us, required for benefits"
+      "You register on jobs.dws.nm.gov, required for benefits"
     ],
     howToFile: [
-      "Visit jobs.state.nm.us to file online",
+      "Visit jobs.dws.nm.gov to file online",
       "Create an account",
       "Provide personal and employment information",
       "Submit your claim",
@@ -2162,8 +2173,8 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, New Mexico doesn't backdate before your file week",
-      "Missing the weekly certification on jobs.state.nm.us",
+      "Filing late, file the week you separate; backdating requires a separate request and is not automatic",
+      "Missing the weekly certification on jobs.dws.nm.gov",
       "Not reporting partial earnings",
       "Skipping NM Workforce Connection registration"
     ],
@@ -2179,21 +2190,22 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. File at jobs.state.nm.us or call 1-877-664-6984."
+        answer: "Yes. File at jobs.dws.nm.gov or call 1-877-664-6984."
       }
     ],
     tips: [
-      { headline: "Use jobs.state.nm.us for everything.", body: "New Mexico consolidated UI and workforce services into a single portal. Bookmark it for filing, certifying, and tracking work search." },
+      { headline: "Use jobs.dws.nm.gov for everything.", body: "New Mexico consolidated UI and workforce services into a single portal. Bookmark it for filing, certifying, and tracking work search." },
       { headline: "Document weekly job contacts.", body: "NM DWS audits work search records randomly. Keep a written log with date, employer, position, and contact method for every week claimed." },
       { headline: "Apply for SNAP if you qualify.", body: "At $598/week max, many New Mexico claimants also qualify for HSD assistance programs. Filing both the same week maximizes your safety net." },
-      { headline: "Watch your jobs.state.nm.us inbox.", body: "New Mexico sends fact-finding requests through the portal, often with short deadlines. Check it weekly to avoid suspended payments." }
+      { headline: "Watch your jobs.dws.nm.gov inbox.", body: "New Mexico sends fact-finding requests through the portal, often with short deadlines. Check it weekly to avoid suspended payments." }
     ],
-    metaDescription: "New Mexico: $598/week max, 26 weeks. 1-week unpaid wait. File jobs.state.nm.us same week. Benefit calculated from your highest-quarter wages."
+    metaDescription: "New Mexico: $598/week max, 26 weeks. 1-week unpaid wait. File jobs.dws.nm.gov same week. Benefit calculated from your highest-quarter wages."
   },
   {
     name: "New York",
     slug: "new-york",
     abbreviation: "NY",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 869,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2211,9 +2223,9 @@ export const states: StateData[] = [
         url: "https://dol.ny.gov/SEAP",
       },
     },
-    filingUrl: "https://dol.ny.gov/how-do-i-file",
+    filingUrl: "https://dol.ny.gov/services/ui",
     filingPhone: "1-888-209-8124",
-    handbookUrl: "https://dol.ny.gov/system/files/documents/2026/01/ui-claimant-handbook_1-26.pdf",
+    handbookUrl: "https://dol.ny.gov/services/ui/P800-doc",
     stateJobsUrl: "https://statejobs.ny.gov/public/vacancytable.cfm",
     minEarnings: "You must have earned at least $3,400 in your highest quarter and total wages of at least 1.5 times your highest quarter.",
     eligibility: [
@@ -2238,7 +2250,6 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Not filing during your designated day (NY assigns days based on the last name)",
       "Missing the weekly certification on dol.ny.gov",
       "Not reporting freelance or gig work, NY requires reporting of all income",
       "Falling short of NY's required 3 work search activities per week"
@@ -2246,16 +2257,12 @@ export const states: StateData[] = [
     processingTime: "Claims are typically processed within 2-4 weeks.",
     faq: [
       {
-        question: "Why will my New York payments be delayed during the upgrade?",
-        answer: "Because certifying is what releases each payment, and certifying is exactly what the shutdown blocks. New York pays week by week. For every week you are unemployed you certify for that week, and that certification is what authorizes the payment. The window to certify for a week opens on the Sunday that ends it and runs through the following Saturday. The system stops accepting certifications at 5 PM on Monday November 2, so the weeks falling inside the blackout have no way to be certified while it is down, and nothing releases on the normal schedule. Your money is not withheld or at risk. The switch that releases it is unplugged. Once the upgraded system is live, around November 11 to 14, you certify for the weeks you missed and those payments go out then, landing in your account or on your debit card typically within 3 days. New York states you will receive all payments you are entitled to, but you have to go in and certify for them; nothing pays out automatically."
-      },
-      {
         question: "Is New York's maximum unemployment benefit going up?",
         answer: "Not right now. It has been $869 a week since October 6, 2025, when it rose from $504 after six years frozen. Labor Law section 590 does schedule a further increase, to 50 percent of the state average weekly wage, starting the first Monday of October 2026. That did not happen. The same section blocks any scheduled increase unless the labor commissioner determines, on some day between April 1 and June 30, that the unemployment trust fund has reached thirty percent of what is called the average high cost multiple, a federal measure of how many years of high unemployment a state could pay for out of reserves. The 2025 state budget waived that condition for the October 2025 increase only. New York is nowhere near the threshold: the US Department of Labor put the state's multiple at 0.06 as of January 1, 2026, and the last year New York reached 1.0 was 1974. Paying off the roughly $7 billion federal loan in 2025 cleared the debt but did not build the reserve the statute asks for. Expect $869 to hold until that changes or the legislature carves out another exception."
       },
       {
-        question: "What happens to my New York unemployment claim during the November 2026 system upgrade?",
-        answer: "New York takes its unemployment system offline starting Monday, November 2, 2026 at 5 PM for an expected 9 to 12 calendar days. During that window you cannot file a new claim, certify for weekly benefits, or access your account, and the phone claim center is down too. Payments will be delayed. The deadline to file or certify is 5 PM on November 2. If you miss it you can backdate your claim in the upgraded system, and the Department of Labor says you will receive all payments you are entitled to once you file or certify in the new system. Keep completing and recording 3 work search activities each week during the outage. Career Centers are available virtually by appointment from November 3 to November 27."
+        question: "What changed with New York's new unemployment system?",
+        answer: "New York has launched an upgraded unemployment insurance system called Unemployment Services. Log in with your existing username and password to file a claim or certify for payments due to you. You still certify every week, in a window that opens on the Sunday that ends the week and runs through the following Saturday. New claims are now sent through ID.me for identity verification because the federal Social Security identity check is temporarily unavailable, so have your email, Social Security number and photo ID ready. NY DOL says some customers are seeing delays or certification issues and posts known issues and fixes at dol.ny.gov/services/ui/help. The phone claims line is still 1-888-209-8124."
       },
       {
         question: "How much will I receive in unemployment benefits in New York?",
@@ -2271,19 +2278,20 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "File before 5 PM on Monday, November 2 2026 or you will wait: NY shuts its unemployment system down.", body: "New York is replacing its 50-year-old claims system. Starting Monday, November 2 2026 at 5 PM, every online and phone unemployment service goes offline, including the call center, for an expected 9 to 12 calendar days, which puts it back around November 11 to 14. You will not be able to file a new claim, certify for a week, or even look at your account. If you are already claiming, certify for the week ending Sunday November 1 before the 5 PM Monday cutoff. If you separate anywhere near that date, file before it too. If you miss it, you can backdate your claim once the new system is live, and NY says you will still receive every payment you are entitled to. Keep doing and recording your 3 work search activities every week through the outage, because that requirement does not pause. Career Centers are open virtually by appointment from November 3 to November 27." },
+      { headline: "New York moved to a new unemployment system: log in with your existing account.", body: "NY DOL has launched its upgraded Unemployment Services system. Log in with your existing username and password to file or certify for every payment due to you. NY DOL says some customers are seeing delays or certification issues; keep certifying each week, and if a week fails, certify it once NY posts a fix on its unemployment help page." },
       { headline: "New York has an unpaid waiting week, so file the day you separate.", body: "For claims filed since June 28, 2021, New York does not pay you for the first full week of your claim. You still have to claim that week and stay eligible. Filing immediately starts the waiting week sooner, so your first paid week comes sooner." },
       { headline: "Hit 3 work search activities each week.", body: "New York requires 3 documented work search activities. Falling short disqualifies the entire week, not just reduces it." },
       { headline: "Report all freelance and gig income.", body: "New York DOL cross-references 1099 records. Underreporting freelance income from platforms like Uber or Upwork triggers fraud investigations." },
-      { headline: "File on your assigned day to skip queues.", body: "NY DOL assigns claimants a designated filing day based on the last name to spread server load. Filing on your day means faster processing." }
+      { headline: "New claims now verify identity through ID.me.", body: "NY DOL says all new claims are directed to ID.me because the federal SSA identity check is temporarily unavailable. Have your email, Social Security number, and photo ID ready, and finish ID.me promptly to avoid delays." }
     ],
-    metaDescription: "New York: $869/week max, 26 weeks. 1-week unpaid wait. File dol.ny.gov the week you separate. NY assigns a filing day by last name to manage server load."
+    metaDescription: "New York: $869/week max, 26 weeks. 1-week unpaid wait. File dol.ny.gov the week you separate. Log in to the new Unemployment Services system with your existing username and password."
   },
   {
     name: "North Carolina",
     slug: "north-carolina",
     abbreviation: "NC",
-    maxWeeklyBenefit: 450,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 350,
     maxWeeks: 12,
     waitingWeek: true,
     filingUrl: "https://des.nc.gov/individuals/apply-unemployment",
@@ -2322,7 +2330,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in North Carolina?",
-        answer: "North Carolina pays up to $450 per week."
+        answer: "North Carolina pays up to $350 per week, the maximum set by G.S. 96-14.2."
       },
       {
         question: "How long can I receive benefits?",
@@ -2337,20 +2345,21 @@ export const states: StateData[] = [
       { headline: "Plan finances for 12 weeks max.", body: "North Carolina ties with Florida for the shortest duration in the country. Treat week one urgently, the runway is 12 weeks, period." },
       { headline: "Register on NCWorks the same day you file.", body: "DES blocks benefits until NCWorks.gov registration is complete. The two systems aren't automatically linked." },
       { headline: "Document weekly job search.", body: "NC DES audits work search records. Keep written records with date, employer, position, and method for every week claimed." },
-      { headline: "Read the NC UI Benefits Guide.", body: "North Carolina's claimant guide is one of the clearer state handbooks, it explains the partial-earnings deduction formula clearly." }
+      { headline: "Read the NC UI Benefits Guide.", body: "North Carolina's claimant guide is one of the clearer state handbooks, it covers filing, weekly certification, and work search requirements." }
     ],
-    metaDescription: "North Carolina: $450/week max, 12 weeks. 1-week wait. One of the shortest UI caps in the US. File DES same week. NCWorks registration required."
+    metaDescription: "North Carolina: $350/week max, 12 weeks. 1-week wait. One of the shortest UI caps in the US. File DES same week. NCWorks registration required."
   },
   {
     name: "North Dakota",
     slug: "north-dakota",
     abbreviation: "ND",
-    maxWeeklyBenefit: 786,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 800,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://www.jobsnd.com/unemployment-individuals/file-claim",
     filingPhone: "1-701-328-4995",
-    handbookUrl: "https://www.jobsnd.com/sites/www/files/documents/jsnd-documents/uiclaimantguidejsnd4003.pdf",
+    handbookUrl: "https://www.jobsnd.com/sites/default/files/documents/jsnd-documents/UI/uiclaimantguidejsnd4003_0824%202026%20%283%29.pdf",
     stateJobsUrl: "https://www.omb.nd.gov/team-nd-careers/career-openings",
     minEarnings: "You must have wages in at least two base period quarters and total base period wages of at least 1.5 times your highest quarter. North Dakota uses a formula rather than a fixed dollar minimum.",
     eligibility: [
@@ -2384,7 +2393,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in North Dakota?",
-        answer: "North Dakota pays up to $786 per week."
+        answer: "North Dakota pays up to $800 per week for claims on the July 5, 2026 to July 3, 2027 schedule."
       },
       {
         question: "How long can I receive benefits?",
@@ -2399,14 +2408,15 @@ export const states: StateData[] = [
       { headline: "Report oil-field and agricultural earnings.", body: "North Dakota's UI fund cross-references oil-industry and agricultural employer reports. Underreporting triggers fraud investigations." },
       { headline: "Register on jobsnd.com immediately.", body: "Job Service ND blocks benefits until your jobsnd.com profile is complete. Do it the same day you file your claim." },
       { headline: "File during off-peak hours.", body: "North Dakota's jobsnd.com has occasional outages during peak filing periods. Early morning filings complete most reliably." },
-      { headline: "Keep employer separation paperwork.", body: "If you worked seasonal oil-field jobs, North Dakota DLI may request specific shutdown or layoff paperwork, keep it from the start." }
+      { headline: "Keep employer separation paperwork.", body: "If you worked seasonal oil-field jobs, Job Service North Dakota may request specific shutdown or layoff paperwork, keep it from the start." }
     ],
-    metaDescription: "North Dakota: $786/week max, 26 weeks. 1-week unpaid wait. File jobsnd.com same week. Complete your profile first or benefits are held."
+    metaDescription: "North Dakota: $800/week max, 26 weeks. 1-week unpaid wait. File jobsnd.com same week. Complete your profile first or benefits are held."
   },
   {
     name: "Ohio",
     slug: "ohio",
     abbreviation: "OH",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 600,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2446,7 +2456,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in Ohio?",
-        answer: "Ohio pays up to $600 per week (up to $842 with dependents)."
+        answer: "Ohio pays up to $600 per week (up to $842 with dependents) for claims filed in 2026. For claims filed in 2027 the maximums are $648 with no dependents, $786 with one or two, and $874 with three or more, and the minimum average weekly wage to qualify rises to $365."
       },
       {
         question: "How long can I receive benefits?",
@@ -2469,24 +2479,24 @@ export const states: StateData[] = [
     name: "Oklahoma",
     slug: "oklahoma",
     abbreviation: "OK",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 649,
     maxWeeks: 16,
     waitingWeek: true,
-    metaDescription: "Oklahoma unemployment: up to $649/week, 16 weeks max, 1-week wait. File at unemployment.state.ok.us the week you're laid off.",
-    filingUrl: "https://unemployment.state.ok.us/",
+    metaDescription: "Oklahoma unemployment: up to $649/week, 16 weeks max, 1-week wait. File at claimantportal.oesc.ok.gov the week you're laid off.",
+    filingUrl: "https://claimantportal.oesc.ok.gov/",
     filingPhone: "1-405-525-1500",
     handbookUrl: "https://www.oklahoma.gov/content/dam/ok/en/oesc/documents/forms/OES-339.pdf",
-    stateJobsUrl: "https://www.jobs.ok.gov/",
     minEarnings: "You must have earned at least $1,500 in your base period.",
     eligibility: [
       "You separated from your Oklahoma job through no fault of your own",
       "You earned at least $1,500 in base period wages",
       "You are able and available for full-time Oklahoma work",
       "You complete weekly work search activities and report through OESC",
-      "You register on OKJobMatch.com, required for benefits"
+      "You register a job seeker account on EmployOklahoma and upload and publish your resume, required for benefits"
     ],
     howToFile: [
-      "Visit unemployment.state.ok.us to file online",
+      "Visit claimantportal.oesc.ok.gov to file online",
       "Create an account",
       "Provide personal and employment information",
       "Submit your claim",
@@ -2496,20 +2506,20 @@ export const states: StateData[] = [
       "Social Security number",
       "Oklahoma driver's license or state ID",
       "Employer information for every job in the past 18 months",
-      "OKJobMatch account credentials",
+      "An up-to-date resume to publish on EmployOklahoma",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping OKJobMatch registration, OESC blocks payments without it",
+      "Not publishing your resume on EmployOklahoma, failing to publish it stops benefits from being issued",
       "Filing late, Oklahoma doesn't backdate beyond your file week",
-      "Missing weekly certifications on unemployment.state.ok.us",
+      "Missing weekly certifications on claimantportal.oesc.ok.gov",
       "Not reporting oil-field or agricultural earnings"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
       {
         question: "How much will I receive in Oklahoma?",
-        answer: "Oklahoma pays up to $649 per week."
+        answer: "Oklahoma pays up to $649 per week in 2026. OESC has published a maximum of $703 per week for 2027."
       },
       {
         question: "How long can I receive benefits?",
@@ -2517,12 +2527,12 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. File at unemployment.state.ok.us or call 1-405-525-1500."
+        answer: "Yes. File at claimantportal.oesc.ok.gov or call 1-405-525-1500."
       }
     ],
     tips: [
       { headline: "Plan for 16 weeks max.", body: "Oklahoma's duration is shorter than the national norm. Treat week one with urgency, there's no extension if work doesn't materialize." },
-      { headline: "Register on OKJobMatch.com immediately.", body: "OESC blocks benefits until your OKJobMatch profile is active. Do it the same day you file." },
+      { headline: "Publish your resume on EmployOklahoma immediately.", body: "OESC requires a job seeker account on employoklahoma.gov with a published resume. Failing to publish it stops benefits from being issued, so do it the same day you file." },
       { headline: "Report oil-field and ag earnings.", body: "Oklahoma's UI fund cross-references oil-industry and agricultural employer reports. Underreporting triggers fraud reviews." },
       { headline: "Read OES-339 (the official handbook).", body: "Oklahoma's claimant handbook explains the partial-earnings deduction and base period rules in plain language." }
     ]
@@ -2607,6 +2617,7 @@ export const states: StateData[] = [
     name: "Pennsylvania",
     slug: "pennsylvania",
     abbreviation: "PA",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 605,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2628,7 +2639,7 @@ export const states: StateData[] = [
       "Create a Keystone ID account",
       "Provide personal and employment information",
       "Submit your claim",
-      "File biweekly certifications"
+      "File a weekly claim every week, Sunday through Saturday, for the week before"
     ],
     documentsNeeded: [
       "Social Security number",
@@ -2638,7 +2649,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Forgetting Pennsylvania uses biweekly certification, not weekly",
+      "Missing a weekly claim: Pennsylvania claims are filed every week and are due by 11:59 PM Saturday",
       "Skipping PA CareerLink registration, UC blocks payments until you're registered",
       "Not reporting any earnings, including 1099 or temp work",
       "Letting your Keystone ID password expire, locked accounts cost days at exactly the wrong time"
@@ -2659,7 +2670,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Certify every two weeks.", body: "Pennsylvania UC uses biweekly certification. First-time claimants who try to certify weekly often miss the actual deadline and lose payments." },
+      { headline: "File your weekly claim every week.", body: "Pennsylvania UC uses weekly claims. File during the week (Sunday through Saturday) right after the week you were unemployed, by 11:59 PM Saturday." },
       { headline: "Save your Keystone ID password.", body: "Pennsylvania uses Keystone ID across multiple state services. Account lockouts cost days, don't let your password expire mid-claim." },
       { headline: "Register on PA CareerLink immediately.", body: "PA UC blocks benefits until your CareerLink profile is active. Do it the same day you file your claim." },
       { headline: "Track 18 credit weeks.", body: "Pennsylvania's eligibility requires 18 credit weeks of qualifying wages. Have pay stubs or W-2s ready in case UC requests verification." }
@@ -2669,12 +2680,13 @@ export const states: StateData[] = [
     name: "Rhode Island",
     slug: "rhode-island",
     abbreviation: "RI",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 777,
     maxWeeks: 26,
-    waitingWeek: false,
-    metaDescription: "Rhode Island: $777/week max before dependents, up to $971 with five. 26 weeks, no waiting week. File at dlt.ri.gov the week you separate.",
+    waitingWeek: true,
+    metaDescription: "Rhode Island: $777/week max before dependents, up to $971 with five. 26 weeks, 1-week wait. File at dlt.ri.gov the week you separate.",
     filingUrl: "https://dlt.ri.gov/individuals/unemployment-insurance",
-    filingPhone: "1-401-243-9100",
+    filingPhone: "1-401-415-6772",
     handbookUrl: "https://dlt.ri.gov/sites/g/files/xkgbur571/files/documents/pdf/ui/UIGuide.pdf",
     stateJobsUrl: "https://www.ri.gov/employment/",
     minEarnings: "You must have earned at least $19,200 in your base period, or at least $3,200 in one quarter with total base period wages of at least 1.5 times your highest quarter and at least $6,400 overall.",
@@ -2700,7 +2712,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Rhode Island has no waiting week, so file the day you separate",
+      "Filing late, Rhode Island's seven-day waiting period starts on the Sunday of the week you file, so file the day you separate",
       "Not claiming the dependency allowance, RI adds significant amounts per dependent",
       "Missing weekly certifications on dlt.ri.gov",
       "Skipping EmployRI registration"
@@ -2717,11 +2729,11 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. File at dlt.ri.gov or call 1-401-243-9100."
+        answer: "Yes. File at dlt.ri.gov or call 1-401-415-6772."
       }
     ],
     tips: [
-      { headline: "No waiting week, file immediately.", body: "Rhode Island pays from your first eligible week. File the day you separate to maximize benefit weeks." },
+      { headline: "Serve the waiting week early: file immediately.", body: "Rhode Island has a seven-day waiting period that begins on the Sunday of the week you file. Filing the day you separate starts it sooner." },
       { headline: "Claim every dependent.", body: "Rhode Island's max with dependents is $971/week. Without them, you cap at $777. Don't skip listing every dependent at filing." },
       { headline: "Register on EmployRI the same day.", body: "DLT blocks benefits until your EmployRI profile is complete. The two systems aren't automatically linked." },
       { headline: "Read the RI UI Guide.", body: "Rhode Island's claimant handbook explains the dependency allowance rules and partial-earnings formulas, most first-time questions are covered." }
@@ -2793,12 +2805,13 @@ export const states: StateData[] = [
     name: "South Dakota",
     slug: "south-dakota",
     abbreviation: "SD",
-    maxWeeklyBenefit: 553,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 575,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://dlr.sd.gov/ra/individuals/file_claim.aspx",
-    filingPhone: "1-605-626-2452",
-    handbookUrl: "https://dlr.sd.gov/ra/publications/pam247.pdf",
+    filingPhone: "1-605-626-3179",
+    handbookUrl: "https://dlr.sd.gov/ra/publications/ra-claimant-handbook.pdf",
     stateJobsUrl: "https://bhr.sd.gov/job-seekers/",
     minEarnings: "You must have earned at least $728 in your highest quarter of your base period.",
     eligibility: [
@@ -2806,7 +2819,7 @@ export const states: StateData[] = [
       "You earned at least $728 in your highest base period quarter",
       "You are able and available for full-time South Dakota work",
       "You complete weekly work search activities and report to SD DLR",
-      "You register on SDWORKS, required for benefits"
+      "You are registered on SDWORKS automatically when you file, and you look for work each week"
     ],
     howToFile: [
       "Visit dlr.sd.gov to file online",
@@ -2819,11 +2832,9 @@ export const states: StateData[] = [
       "Social Security number",
       "South Dakota driver's license or state ID",
       "Employer information for every job in the past 18 months",
-      "SDWORKS account credentials",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping SDWORKS registration, SD DLR blocks payments until your profile is active",
       "Missing weekly certifications on dlr.sd.gov",
       "Not reporting agricultural or seasonal earnings",
       "Filing late, South Dakota doesn't backdate beyond your file week"
@@ -2832,7 +2843,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in South Dakota?",
-        answer: "South Dakota pays up to $553 per week."
+        answer: "South Dakota pays up to $575 per week for claims effective on or after July 5, 2026."
       },
       {
         question: "How long can I receive benefits?",
@@ -2840,14 +2851,14 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. File at dlr.sd.gov or call 1-605-626-2452."
+        answer: "Yes. File at dlr.sd.gov or call the Claims Call Center at 1-605-626-3179."
       }
     ],
     tips: [
-      { headline: "Register on SDWORKS the same day.", body: "South Dakota DLR blocks benefits until your SDWORKS profile is complete. Do it the same day you file your claim." },
+      { headline: "SDWORKS registration is automatic.", body: "South Dakota claimants are registered with SDWORKS, the state job database, when the claim is filed. Log in and keep your profile current so employers can find you." },
       { headline: "Report agricultural earnings.", body: "South Dakota's UI fund cross-references farm and ranch employer reports. Underreporting triggers fraud investigations." },
       { headline: "Use dlr.sd.gov on desktop.", body: "South Dakota's UI portal works most reliably on a full browser. Mobile sessions have been known to drop mid-application." },
-      { headline: "Read PAM247 (the official handbook).", body: "South Dakota's claimant handbook explains the partial-earnings deduction and base period rules clearly." }
+      { headline: "Read the official claimant handbook.", body: "South Dakota's claimant handbook explains the partial-earnings deduction and base period rules clearly." }
     ]
   },
   {
@@ -2915,7 +2926,8 @@ export const states: StateData[] = [
     name: "Texas",
     slug: "texas",
     abbreviation: "TX",
-    maxWeeklyBenefit: 605,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 619,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://www.twc.texas.gov/services/apply-benefits",
@@ -2955,7 +2967,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in unemployment benefits in Texas?",
-        answer: "Texas pays up to $605 per week for up to 26 weeks. Your benefit amount is based on your earnings during the base period."
+        answer: "Texas pays up to $619 per week for claims effective on or after October 4, 2026, for up to 26 weeks. Your benefit amount is based on your earnings during the base period."
       },
       {
         question: "How long can I receive unemployment benefits in Texas?",
@@ -2985,11 +2997,12 @@ export const states: StateData[] = [
     name: "Utah",
     slug: "utah",
     abbreviation: "UT",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 806,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://jobs.utah.gov/ui/home/",
-    filingPhone: "1-801-526-9235",
+    filingPhone: "1-801-526-4400",
     handbookUrl: "https://jobs.utah.gov/ui/jobseeker/ClaimantGuide.pdf",
     stateJobsUrl: "https://www.utah.gov/employment/",
     minEarnings: "You must have earned at least $5,500 in total base period wages, with wages in at least two quarters and total wages of at least 1.5 times your highest quarter.",
@@ -3032,7 +3045,7 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. File at jobs.utah.gov or call 1-801-526-9235."
+        answer: "Yes. File at jobs.utah.gov or call 1-801-526-4400."
       }
     ],
     tips: [
@@ -3046,9 +3059,10 @@ export const states: StateData[] = [
     name: "Vermont",
     slug: "vermont",
     abbreviation: "VT",
-    maxWeeklyBenefit: 705,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 751,
     maxWeeks: 26,
-    waitingWeek: true,
+    waitingWeek: false,
     beyondBaseline: {
       trainingExtension: {
         name: "Training benefit program",
@@ -3084,7 +3098,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Vermont's first eligible week is an unpaid waiting week, so file the day you separate to start it sooner",
+      "Filing late, a Vermont claim is effective the week you file and cannot be backdated to when you first became unemployed",
       "Missing weekly certifications on labor.vermont.gov",
       "Skipping Vermont JobLink registration",
       "Not reporting maple sugaring or seasonal earnings"
@@ -3093,7 +3107,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in Vermont?",
-        answer: "Vermont pays up to $705 per week. The first eligible week of your claim is an unpaid waiting week: you must file a weekly claim for it to get credit, but you are not paid for it. Payment for your second week is processed shortly after you claim it."
+        answer: "Vermont pays up to $751 per week, the current maximum. Vermont has no hold back week, so your first eligible week is payable."
       },
       {
         question: "How long can I receive benefits?",
@@ -3105,7 +3119,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Vermont has an unpaid waiting week, so file the day you separate.", body: "Your first eligible week is an unpaid waiting week. You must file a weekly claim for it to get credit, but you are not paid for it. Filing the day you separate starts the waiting week sooner." },
+      { headline: "No waiting week, so file the day you separate.", body: "Vermont has no hold back week. Your claim is effective the week you file, and if you wait you cannot go back to the date you first became unemployed." },
       { headline: "Register on Vermont JobLink the same day.", body: "VT DOL blocks benefits until your Vermont JobLink profile is active. The two systems aren't automatically linked." },
       { headline: "Report seasonal earnings.", body: "Vermont's UI fund cross-references maple, ski-industry, and tourism employer reports. Underreporting triggers fraud investigations." },
       { headline: "Use labor.vermont.gov on desktop.", body: "Vermont's UI portal works best on a full browser. Mobile sessions have been known to drop mid-application." }
@@ -3115,6 +3129,7 @@ export const states: StateData[] = [
     name: "Virginia",
     slug: "virginia",
     abbreviation: "VA",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 478,
     maxWeeks: 26,
     waitingWeek: true,
@@ -3122,10 +3137,10 @@ export const states: StateData[] = [
     filingPhone: "1-866-832-2363",
     handbookUrl: "https://www.vec.virginia.gov/unemployed/Claimant-Handbook",
     stateJobsUrl: "https://www.jobs.virginia.gov/",
-    minEarnings: "You must have earned at least $3,000 in your base period with wages in at least two quarters.",
+    minEarnings: "You must have earned a total of at least $3,000 in two quarters of your base period.",
     eligibility: [
       "You separated from your Virginia job through no fault of your own",
-      "You earned at least $3,000 in base period wages with earnings in two or more quarters",
+      "You earned a total of at least $3,000 in two quarters of your base period",
       "You are able and available for full-time Virginia work",
       "You complete weekly work search activities and report through VEC",
       "You register on Virginia Workforce Connection, required for benefits"
@@ -3367,7 +3382,8 @@ export const states: StateData[] = [
     name: "Wyoming",
     slug: "wyoming",
     abbreviation: "WY",
-    maxWeeklyBenefit: 651,
+    lastReviewedAt: "2026-12-28",
+    maxWeeklyBenefit: 671,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://dws.wyo.gov/dws-division/unemployment-insurance/claimants/filing-for-ui/",
@@ -3380,10 +3396,10 @@ export const states: StateData[] = [
       "You earned at least 8% of Wyoming's statewide average annual wage in the base period",
       "Your total base period wages equal at least 1.4 times your highest quarter, with earnings in two or more quarters",
       "You are able and available for full-time Wyoming work",
-      "You register with Wyoming at Work, required for benefits"
+      "You register for work on HireWYO (hire.wyo.gov)"
     ],
     howToFile: [
-      "Visit the Wyoming DOE website to file online",
+      "File online at wyui.wyo.gov, the Wyoming Department of Workforce Services claims portal",
       "Create an account",
       "Provide personal and employment information",
       "Submit your claim",
@@ -3393,11 +3409,11 @@ export const states: StateData[] = [
       "Social Security number",
       "Wyoming driver's license or state ID",
       "Employer information for every job in the past 18 months",
-      "Wyoming at Work account credentials",
+      "HireWYO (hire.wyo.gov) account credentials",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping Wyoming at Work registration, DWS blocks payments without it",
+      "Skipping HireWYO work registration",
       "Missing weekly certifications on dws.wyo.gov",
       "Not reporting oil-field, ranching, or seasonal earnings",
       "Filing late, DWS doesn't backdate beyond your file week"
@@ -3406,7 +3422,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in Wyoming?",
-        answer: "Wyoming pays up to $651 per week."
+        answer: "Wyoming pays up to $671 per week for claims filed on or after July 5, 2026."
       },
       {
         question: "How long can I receive benefits?",
@@ -3414,11 +3430,11 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. Visit the Wyoming DOE website or call 1-307-473-3789."
+        answer: "Yes. File online at wyui.wyo.gov or call 1-307-473-3789."
       }
     ],
     tips: [
-      { headline: "Register on Wyoming at Work.", body: "Wyoming DWS blocks benefits until your Wyoming at Work profile is active. Do it the same day you file your claim." },
+      { headline: "Register on HireWYO.", body: "HireWYO (hire.wyo.gov) is Wyoming's job matching system, and DWS uses it for your work registration. Set it up the same day you file your claim." },
       { headline: "Report oil-field and ranch earnings.", body: "Wyoming's UI fund cross-references oil-industry, mining, and ranching employer reports. Underreporting triggers fraud investigations." },
       { headline: "Read the Wyoming Claimant Guidebook.", body: "Wyoming's official handbook explains the base period rules and partial-earnings formulas in plain language, most first-time questions are answered there." },
       { headline: "Document weekly job search.", body: "Wyoming DWS audits work search records. Keep a written log with date, employer, position, and contact method for every week claimed." }

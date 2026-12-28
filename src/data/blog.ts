@@ -123,7 +123,7 @@ The highest maximum weekly benefit in the country. Washington's system is based 
 ### 2. Massachusetts, $1,154/week, 30 weeks
 The highest on the East Coast, especially with the dependency allowance, and one of the longest durations in the country (Massachusetts pays up to 30 weeks when the state unemployment rate is high enough to trigger it). Massachusetts also has a relatively straightforward filing process.
 
-### 3. Minnesota, $948/week, 26 weeks
+### 3. Minnesota, $983/week, 26 weeks
 Strong benefits, and Minnesota has good resources for job seekers through their workforce centers.
 
 ### 4. New Jersey, $905/week, 26 weeks
@@ -141,10 +141,10 @@ Low maximum and Louisiana caps current claims at 12 weeks under its sliding-scal
 Slightly higher weekly amount than Louisiana, but Tennessee caps at 12 weeks of benefits.
 
 ### 48. Florida, $275/week, 12 weeks
-Low benefits AND the shortest duration in the country (tied with NC). Florida's CONNECT system is also notoriously buggy.
+Low benefits AND tied for the shortest duration in the country at 12 weeks. Florida's CONNECT system is also notoriously buggy.
 
-### 49. North Carolina, $450/week, 12 weeks
-North Carolina raised its weekly amount in recent years, but still caps at only 12 weeks of benefits, tied with Florida for the shortest duration in the country.
+### 49. North Carolina, $350/week, 12 weeks
+North Carolina caps the weekly amount at $350 by statute (G.S. 96-14.2) and pays only 12 weeks at current unemployment rates, tied for the shortest duration in the country.
 
 ### 50. Mississippi, $235/week, 26 weeks
 The lowest maximum weekly benefit in the nation.

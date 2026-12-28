@@ -8,6 +8,7 @@ import {
   SITE_URL,
 } from "@/data/site";
 import { buildPageMetadata } from "@/lib/metadata";
+import { shorterDurationSummary } from "@/lib/stateStats";
 
 export const metadata = buildPageMetadata({
   title:
@@ -260,14 +261,14 @@ export default function TimelinePage() {
           body={
             <>
               <p>
-                Most state benefits cap at 26 weeks. A few are shorter (12 in
-                Florida and North Carolina; 14 in Kansas; 16 in Iowa,
-                Michigan, Arkansas). Once you near the cap, plan the
-                wind-down before the last week, not after.
+                Most state benefits cap at 26 weeks. Some are shorter at
+                current unemployment rates ({shorterDurationSummary()}), and
+                Massachusetts can pay up to 30. Once you near the cap, plan
+                the wind-down before the last week, not after.
               </p>
               <p>
                 Federal extension programs (PEUC, Extended Benefits) only
-                activate during specific economic conditions. As of 2026,
+                activate during specific economic conditions. As of late 2026,
                 most states are not in active extension territory; check your
                 state&apos;s current programs.
               </p>
