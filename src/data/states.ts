@@ -243,7 +243,7 @@ export const states: StateData[] = [
     commonMistakes: [
       "Filing late, your effective date is the Sunday of the week you file with DES",
       "Falling short of Arizona's required 4 weekly work search activities",
-      "Missing your weekly certification, DES holds payment after one missed week",
+      "Missing your weekly claim, DES pays only the weeks you claim on time",
       "Not reporting earnings from temp or part-time work, even small amounts"
     ],
     processingTime: "Most claims are processed within 2-3 weeks.",
@@ -273,7 +273,7 @@ export const states: StateData[] = [
       { headline: "File at des.az.gov within the first week.", body: "Arizona pays from the Sunday of the filing week, not your separation date, so a delayed filing means lost benefits you can't recover." },
       { headline: "Hit all four work search activities weekly.", body: "Arizona's minimum is higher than most states. Falling short on any week disqualifies that week's payment, not just reduces it." },
       { headline: "Keep USCIS documents ready.", body: "Non-citizens with valid work authorization still cannot complete Arizona's DES intake without their alien registration number on hand." },
-      { headline: "Respond to DES requests within deadlines.", body: "Arizona mails or emails wage verification requests with short turnarounds, missing the window suspends your claim until you respond." }
+      { headline: "Respond to DES requests within deadlines.", body: "DES may contact you by mail or online with questions about your claim. Answer by the deadline on the notice, since a late or missing answer can delay or stop your payments." }
     ],
     metaDescription: "Arizona: up to $320/week, 24 weeks, 1-week wait. File DES online the week you're laid off. Benefits date from your filing week, not your last day of work."
   },
@@ -337,12 +337,12 @@ export const states: StateData[] = [
       },
       {
         question: "When should I apply for unemployment in Arkansas?",
-        answer: "File the same week you separate. Arkansas pays only from your file date forward and does not backdate claims, and a one-week unpaid waiting period starts when you file, so even a few days of delay can cost you a full week of benefits."
+        answer: "File the same week you separate. Arkansas treats your claim as filed on the date the agency receives it, and a one-week unpaid waiting period starts from there. Arkansas can backdate a claim by up to 14 days only if it finds you had good cause for the delay, so don't count on it. Even a few days of delay can cost you a full week of benefits."
       }
     ],
     tips: [
       { headline: "Plan for only 12 weeks of benefits.", body: "Arkansas has one of the shortest durations in the country, start your job search aggressively from week one, not week six." },
-      { headline: "File the day you're separated, if you can.", body: "Arkansas does not backdate claims. Even a 3-day delay can cost you a full week of benefits at $451/week." },
+      { headline: "File the day you're separated, if you can.", body: "Arkansas counts your claim from the date it receives it. It backdates up to 14 days only when it finds good cause for the delay, so even a 3-day delay can cost you a full week of benefits at $451/week." },
       { headline: "Track weekly job contacts on paper too.", body: "DWS audits work search records and the online portal occasionally loses entries, keep a backup log with date, employer, and method." },
       { headline: "Read the Arkansas UI Handbook.", body: "The Division of Reemployment's claimant handbook explains the monetary requirements, the 12-week maximum, and weekly certification in plain language." }
     ],
@@ -507,6 +507,7 @@ export const states: StateData[] = [
     name: "Connecticut",
     slug: "connecticut",
     abbreviation: "CT",
+    lastReviewedAt: "2026-12-28",
     serviceAlert: {
       headline: "ReEmployCT is offline after a cyberattack",
       checkedAt: "2026-12-28",
@@ -533,7 +534,7 @@ export const states: StateData[] = [
       "You earned at least $1,760 across your base period (40 times the minimum weekly rate)",
       "You are physically able and available for full-time Connecticut work",
       "You complete at least 3 work search activities every week, at least 1 of them an employer contact, and report them to CTDOL",
-      "You register with American Job Centers (AJC) within Connecticut"
+      "You are registered on CTHires.com, CTDOL's job bank (this happens automatically when you file and agree to share your information)"
     ],
     howToFile: [
       "Visit the Connecticut DOL website to file online",
@@ -570,7 +571,7 @@ export const states: StateData[] = [
       },
       {
         question: "Who qualifies for unemployment in Connecticut?",
-        answer: "You qualify if you separated from your Connecticut job through no fault of your own, earned at least $1,760 across your base period, are physically able and available for full-time work, and complete at least 3 work search activities every week, at least 1 of them an employer contact. Register with your local American Job Center."
+        answer: "You qualify if you separated from your Connecticut job through no fault of your own, earned at least $1,760 across your base period, are physically able and available for full-time work, and complete at least 3 work search activities every week, at least 1 of them an employer contact. Make sure you are registered on CTHires.com, which normally happens automatically when you file."
       },
       {
         question: "When should I apply for unemployment in Connecticut?",
@@ -580,7 +581,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "Report severance honestly.", body: "Connecticut treats severance as disqualifying income for the weeks it covers. Reporting it correctly prevents an overpayment that you'll be forced to repay later." },
       { headline: "No waiting week, file immediately.", body: "Connecticut pays from your first eligible week, unlike most states. A delayed filing is pure money lost." },
-      { headline: "Register with the American Job Center.", body: "CTDOL holds benefits until you register at your local AJC. Do it the same week you file to avoid a payment gap." },
+      { headline: "Make sure you're registered on CTHires.", body: "When you file and agree to share your information, CTDOL registers you on CTHires.com automatically and sends a welcome email. If you don't get that email, register on CTHires.com yourself, since CTDOL can deny benefits until you are registered. Adding your resume there is strongly encouraged." },
       { headline: "Use a desktop browser for ReEmployCT.", body: "Connecticut files through ReEmployCT at reemployct.dol.ct.gov. Mobile sessions can time out mid-application, so a desktop browser is more reliable." }
     ],
     metaDescription: "Connecticut: $721/week max (frozen through Oct 2028), 26 weeks, no waiting week. File ReEmployCT at reemployct.dol.ct.gov the week you separate."
@@ -627,7 +628,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Delaware does not backdate claims before the Sunday of the file week",
+      "Filing late, Delaware dates your claim from the Sunday of the week you file and backdates only in limited cases where the delay was not your fault (request it by emailing uiclaims@delaware.gov)",
       "Missing a weekly certification, DUI pauses claims after one skipped week",
       "Failing to make required weekly job contacts",
       "Not reporting earnings from temp or part-time work"
@@ -667,11 +668,12 @@ export const states: StateData[] = [
     name: "Florida",
     slug: "florida",
     abbreviation: "FL",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 275,
     maxWeeks: 12,
     waitingWeek: true,
     filingUrl: "https://floridajobs.org/workforce-resources/reemployment-assistance/claimants",
-    filingPhone: "1-800-204-2418",
+    filingPhone: "1-833-352-7759",
     handbookUrl: "https://www.floridajobs.org/docs/default-source/reemployment-assistance-center/unemployment/bri/bri_english.pdf",
     stateJobsUrl: "https://jobs.myflorida.com/",
     minEarnings: "You must have earned at least $3,400 in your base period with wages in at least two quarters.",
@@ -679,15 +681,15 @@ export const states: StateData[] = [
       "You separated from your Florida job through no fault of your own, Florida calls UI 'Reemployment Assistance'",
       "You earned at least $3,400 in your base period with wages in two or more quarters",
       "You are able and immediately available for full-time Florida work",
-      "You make 5 employer contacts each week and document them",
-      "You register on Employ Florida, this is mandatory and separate from filing"
+      "You contact at least 5 prospective employers each week (3 if your county has 75,000 people or fewer), or meet with a CareerSource Florida representative, and report them",
+      "You complete your full work registration on Employ Florida unless you are exempt"
     ],
     howToFile: [
-      "Visit connect.myflorida.com to file your claim",
+      "Go to floridajobs.org and file your claim in Reconnect, Florida's claims system",
       "Create an account and provide personal information",
       "Enter your employment history for the past 18 months",
-      "Register on Employ Florida (employflorida.com), this is required",
-      "Submit your claim and file biweekly certifications"
+      "Complete your work registration on Employ Florida (employflorida.com), which most claimants must do",
+      "Submit your claim and request benefit payments in Reconnect every two weeks"
     ],
     documentsNeeded: [
       "Social Security number",
@@ -697,12 +699,11 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping Employ Florida registration, DEO blocks payments without it, and it's separate from filing",
-      "Missing the biweekly certification deadline, Florida uses 2-week, not weekly, certification",
-      "Falling short of the 5 weekly employer contacts Florida requires",
-      "Filing during peak hours, Florida's CONNECT system is glitchy; off-peak hours have better luck"
+      "Skipping Employ Florida registration, FloridaCommerce can delay or deny your benefits until you finish your full work registration, unless you are exempt",
+      "Requesting payment late, Florida won't pay weeks you don't request within seven days of your scheduled report date",
+      "Falling short of Florida's weekly employer contacts, 5 a week in most counties and 3 in counties of 75,000 people or fewer"
     ],
-    processingTime: "Processing can take 2-4 weeks. Florida's system is known for delays.",
+    processingTime: "Processing can take 2-4 weeks.",
     faq: [
       {
         question: "How much will I receive in unemployment benefits in Florida?",
@@ -710,32 +711,32 @@ export const states: StateData[] = [
       },
       {
         question: "How long can I receive unemployment benefits in Florida?",
-        answer: "Florida provides benefits for only 12 weeks, the shortest duration of any state."
+        answer: "Florida provides benefits for only 12 weeks, tied for the shortest duration of any state."
       },
       {
-        question: "Why is Florida's unemployment system so difficult?",
-        answer: "Florida's CONNECT system has been widely criticized for technical issues and long wait times. Filing online during off-peak hours (early morning) and having all documents ready before starting can help."
+        question: "What do I need to file for unemployment in Florida?",
+        answer: "Florida moved its claims system to Reconnect, which needs a multi-factor identity check to create a login. Have your Social Security number, ID and 18 months of employer details ready before you start, and call 1-833-FL-APPLY (1-833-352-7759), Monday through Friday 8 a.m. to 5 p.m., if you get stuck."
       },
       {
         question: "Can I file for unemployment online in Florida?",
-        answer: "Yes. File at connect.myflorida.com or call 1-800-204-2418. The online system is available 24/7 but can be slow."
+        answer: "Yes. File online in Reconnect through floridajobs.org, or call 1-833-FL-APPLY (1-833-352-7759), Monday through Friday from 8 a.m. to 5 p.m."
       },
       {
         question: "Who qualifies for unemployment in Florida?",
-        answer: "You qualify if you separated from your Florida job through no fault of your own, earned at least $3,400 in your base period across at least two quarters, are able and immediately available for full-time work, make 5 employer contacts each week, and register on Employ Florida."
+        answer: "You qualify if you separated from your Florida job through no fault of your own, earned at least $3,400 in your base period across at least two quarters, are able and immediately available for full-time work, contact at least 5 employers a week (3 in counties of 75,000 people or fewer), and complete your Employ Florida work registration unless you are exempt."
       },
       {
         question: "When should I apply for unemployment in Florida?",
-        answer: "File the week you separate. Benefits date from your filing week, not your last day of work. Also register on employflorida.com the same day since DEO will not release payment without that step completed."
+        answer: "File the week you separate. Florida claims start the Sunday of the week you file, not your last day of work. Then finish your full work registration on Employ Florida before your first payment request, since FloridaCommerce says benefits may be delayed or denied without it."
       }
     ],
     tips: [
-      { headline: "Register on Employ Florida the same day you file.", body: "DEO will not pay until you've registered separately on employflorida.com. The two systems don't talk to each other automatically." },
-      { headline: "Try CONNECT at 5-7 AM Eastern.", body: "Florida's CONNECT portal slows to a crawl during business hours. Early morning filings complete in minutes instead of hours." },
-      { headline: "Plan your finances for 12 weeks max.", body: "Florida ties with North Carolina for the shortest duration in the country, start your job search aggressively from week one." },
-      { headline: "Keep all 5 weekly employer contacts in writing.", body: "DEO audits work search and the CONNECT system has been known to lose records. A paper backup protects your weekly payments." }
+      { headline: "Finish your Employ Florida registration right away.", body: "Filing in Reconnect only creates a partial Employ Florida registration. Complete it at EmployFlorida.com with a valid email, your background history and a current resume, or FloridaCommerce may delay or deny your benefits." },
+      { headline: "Watch your Reconnect Dashboard.", body: "FloridaCommerce posts fact-finding requests and your scheduled payment request date on your Reconnect Dashboard. Check it often, since a late fact-finding answer can delay your claim." },
+      { headline: "Plan your finances for 12 weeks max.", body: "Florida is tied for the shortest duration in the country, so start your job search aggressively from week one." },
+      { headline: "Keep a written record of your weekly job contacts.", body: "Florida requires 5 employer contacts a week, or 3 if your county has 75,000 people or fewer, and you must report the date, employer, method, contact details, type of work and result of each. Keeping your own copy makes reporting easy if FloridaCommerce reviews your work search." }
     ],
-    metaDescription: "Florida Reemployment Assistance: $275/week, 12 weeks max. Register Employ Florida AND file CONNECT the week you separate. 5 weekly job contacts required."
+    metaDescription: "Florida Reemployment Assistance: $275/week, 12 weeks max. File in Reconnect the week you separate and finish Employ Florida registration. 5 weekly job contacts in most counties."
   },
   {
     name: "Georgia",
@@ -814,7 +815,7 @@ export const states: StateData[] = [
     maxWeeklyBenefit: 905,
     maxWeeks: 26,
     waitingWeek: true,
-    metaDescription: "Hawaii: $905/week max, 26 weeks, 1-week wait. File huiclaims.hawaii.gov the week you separate. HireNet Hawaii registration required or payments are held.",
+    metaDescription: "Hawaii: $905/week max, 26 weeks, 1-week wait. File huiclaims.hawaii.gov the week you separate. Hawaii residents are registered with HireNet Hawaii automatically.",
     filingUrl: "https://huiclaims.hawaii.gov/",
     filingPhone: "1-808-762-5752",
     handbookUrl: "https://labor.hawaii.gov/ui/files/2026/01/DLIR-UI-Claimant-Handbook-Rev1.26-with-BABEL.pdf",
@@ -832,19 +833,18 @@ export const states: StateData[] = [
       "Create an account and enter your personal information",
       "Provide employment history details",
       "Submit your initial claim",
-      "File weekly certifications"
+      "File biweekly claims, answering for each week separately"
     ],
     documentsNeeded: [
       "Social Security number",
       "Hawaii driver's license or state ID",
       "Employer details for every job in the last 18 months",
-      "Hawaii unemployment registration with HireNet Hawaii",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
       "Filing late, Hawaii pays from the Sunday of your file week, not your separation date",
-      "Missing weekly certifications on huiclaims.hawaii.gov",
-      "Skipping HireNet Hawaii registration, required for active claimants",
+      "Missing your biweekly claim on huiclaims.hawaii.gov",
+      "Ignoring your work search, Hawaii requires an active job search every week you claim, and automatic HireNet Hawaii registration does not count as a search",
       "Underreporting earnings from Hawaii's high-tip industries (hospitality, restaurants)"
     ],
     processingTime: "Claims are typically processed within 2-3 weeks.",
@@ -871,7 +871,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Register on HireNet Hawaii right after filing.", body: "DLIR holds benefit payments until your HireNet Hawaii profile is complete, it's required and separate from filing." },
+      { headline: "Use HireNet Hawaii for your job search.", body: "DLIR registers Hawaii residents with HireNet Hawaii automatically when you file. If you live in another state, you must register with the job service where you live, and union members need their union to send Form UC-226 within 7 days of filing." },
       { headline: "Report all tips and gratuities.", body: "Hawaii's UI fund cross-references restaurant and hotel earnings. Underreporting tip income triggers fraud investigations." },
       { headline: "Use a strong internet connection for huiclaims.hawaii.gov.", body: "Hawaii's UI portal can time out on slow connections, and the session won't save your work, wifi or wired is safer than mobile data." },
       { headline: "Watch for DLIR mailings.", body: "Hawaii sends critical determinations and appeal notices by mail. Missing one can mean missing a 10-day appeal window." }
@@ -881,6 +881,7 @@ export const states: StateData[] = [
     name: "Idaho",
     slug: "idaho",
     abbreviation: "ID",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 624,
     maxWeeks: 26,
     waitingWeek: true,
@@ -945,7 +946,7 @@ export const states: StateData[] = [
       },
       {
         question: "When should I apply for unemployment in Idaho?",
-        answer: "File the same week you separate from your employer. Idaho does not backdate claims before the Sunday of your filing week, so waiting even a few days after separation can cost you a week of benefits."
+        answer: "File the same week you separate from your employer. Your claim starts on the Sunday of the week you file, and Idaho does not backdate claims, so waiting even a few days can cost you a week of benefits. The only exception is if Idaho Labor's own filing system kept you from filing and you reported the problem within 7 days."
       }
     ],
     tips: [
@@ -959,6 +960,7 @@ export const states: StateData[] = [
     name: "Illinois",
     slug: "illinois",
     abbreviation: "IL",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 628,
     maxWeeks: 26,
     waitingWeek: true,
@@ -990,7 +992,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping IllinoisJobLink.com registration, IDES blocks payment until your account is active",
+      "Skipping IllinoisJobLink.com registration, IDES won't pay benefits until you upload a resume there, and weeks before you finish can be lost if you miss the due date",
       "Forgetting to certify biweekly, Illinois uses 2-week, not weekly, certification",
       "Not reporting part-time or freelance income on your certification",
       "Not keeping a written log of weekly job search activities"
@@ -1020,7 +1022,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Claim your dependent allowance.", body: "Illinois adds a dependent allowance if you have a non-working spouse or dependent children, worth up to $120 a week for a spouse or $231 for a child at the maximum rate. Many claimants miss this and leave money on the table." },
-      { headline: "Register at IllinoisJobLink.com on day one.", body: "IDES will not release benefits until your IllinoisJobLink profile is complete and active. Do it the same day you file your claim." },
+      { headline: "Register at IllinoisJobLink.com on day one.", body: "Unless IDES tells you that you are exempt, it will not pay benefits until your IllinoisJobLink.com registration is complete, which means at least one resume uploaded. Do it the same day you file your claim." },
       { headline: "Certify every two weeks, not every week.", body: "Illinois uses biweekly certification. First-time claimants who try to certify weekly often miss the actual deadline." },
       { headline: "Read the IDES handbook for dependent rules.", body: "The dependent allowance has specific definitions, Illinois doesn't accept just anyone you support. The handbook explains exactly who qualifies." }
     ]
@@ -1029,6 +1031,7 @@ export const states: StateData[] = [
     name: "Indiana",
     slug: "indiana",
     abbreviation: "IN",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 390,
     maxWeeks: 26,
     waitingWeek: true,
@@ -1037,10 +1040,10 @@ export const states: StateData[] = [
     filingPhone: "1-800-891-6499",
     handbookUrl: "https://www.in.gov/dwd/files/Claimant_Handbook.pdf",
     stateJobsUrl: "https://workforindiana.in.gov/",
-    minEarnings: "You must have earned at least $4,200 in your base period with wages in the last two quarters.",
+    minEarnings: "You must have earned at least $4,200 in your base period, with at least $2,500 of it in the last two quarters (the last six months) of the base period, and your total base period wages must be at least 1.5 times your highest quarter.",
     eligibility: [
       "You separated from your Indiana job through no fault of your own",
-      "You earned at least $4,200 in base period wages with earnings in the last two quarters",
+      "You earned at least $4,200 in base period wages, at least $2,500 of it in the last two quarters, with total wages at least 1.5 times your highest quarter",
       "You are able and available for full-time Indiana employment",
       "You complete weekly work search activities and report them through Uplink",
       "You serve a one-week unpaid waiting period before paid benefits begin"
@@ -1099,6 +1102,7 @@ export const states: StateData[] = [
     name: "Iowa",
     slug: "iowa",
     abbreviation: "IA",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 790,
     maxWeeks: 16,
     waitingWeek: false,
@@ -1138,7 +1142,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Leaving your IowaWORKS profile without a Social Security number and an active resume, IWD can deny the claim until both are in",
+      "Leaving your IowaWORKS registration incomplete, IWD only counts it once your Social Security number is entered and an active resume is visible to employers, and failing to register can mean a denial of benefits",
       "Missing the weekly claim window on iowaworks.gov (12:01 a.m. Sunday to 11:59 p.m. Friday, no Saturday filing)",
       "Adding dependents late, they can only be added within 10 days of filing your initial claim",
       "Forgetting that Iowa's max duration is just 16 weeks, plan for a shorter runway"
@@ -1184,7 +1188,7 @@ export const states: StateData[] = [
       workarounds: [
         "If you were already claiming before December 8, file your weekly certifications through the alternative option on dol.ks.gov. It is for weekly certifications only, not new claims.",
         "New claims: as of December 22, KDOL was working toward taking new claims by phone through the UI Contact Center starting December 23, and said that date could change. Check dol.ks.gov for the current status before you call.",
-        "When you file a new claim, ask for it to be backdated. Executive Order 26-08 lets KDOL accept backdated claims beyond the usual two-week limit.",
+        "When you file a new claim, ask for it to be backdated. The governor's December 21 executive order lets KDOL accept backdated claims beyond the usual two-week limit.",
         "Keep doing and recording your weekly work search. KDOL will accept late responses to information requests, and appeals can still be filed by mail or fax.",
         "If you filed a Kansas claim between July 1, 2018 and December 9, 2026, your personal information may have been accessed. KDOL is mailing letters to people who may be affected.",
       ],
@@ -1223,7 +1227,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Kansas does not backdate before the Sunday of your file week",
+      "Filing late, a Kansas claim starts the Sunday of the week you file, and KDOL backdates it to the week you lost your job only if you show good cause and file by your second week of unemployment",
       "Missing the weekly certification on KansasUI.gov, it is due by 11:59 p.m. Saturday and 14 days of inactivity makes your claim inactive",
       "Trying to certify before the Work Search Journal shows three activities, the portal will not let you submit",
       "Not reporting severance, Kansas says separation pay may reduce or delay benefits"
@@ -1248,7 +1252,7 @@ export const states: StateData[] = [
       },
       {
         question: "When should I apply for unemployment in Kansas?",
-        answer: "File the same week you separate. Kansas does not backdate claims before the Sunday of your filing week. Waiting even a few days after separation can cost you a week of benefits."
+        answer: "File the same week you separate. A Kansas claim normally starts on the Sunday of the week you file. KDOL can move the start back to the week you became unemployed only if you show good cause for the delay, such as illness or wrong instructions from KDOL, and you file during your second week of unemployment. During the December 2026 system outage, the governor's executive order lets KDOL accept backdated claims beyond that usual limit, so ask for backdating when you file."
       }
     ],
     tips: [
@@ -1266,12 +1270,12 @@ export const states: StateData[] = [
     maxWeeklyBenefit: 746,
     maxWeeks: 16,
     waitingWeek: true,
-    metaDescription: "Kentucky unemployment: up to $746/week as of July 5, 2026, 16 weeks, 1-week wait. File at uiclaimsportal.ky.gov and register separately or payments are held.",
+    metaDescription: "Kentucky unemployment: up to $746/week as of July 5, 2026, 16 weeks, 1-week wait. File at uiclaimsportal.ky.gov, then register on Citizen Connect and upload proof within 10 days.",
     filingUrl: "https://uiclaimsportal.ky.gov/",
     filingPhone: "1-502-564-2900",
     handbookUrl: "https://kcc.ky.gov/career/Documents/PAM400.pdf",
     stateJobsUrl: "https://personnel.ky.gov/Pages/Careers.aspx",
-    minEarnings: "You must have earned at least $1,500 in one quarter, plus $1,500 in the remaining three quarters combined, with total base period wages of at least 1.5 times your highest quarter.",
+    minEarnings: "You must have earned at least $1,500 in one quarter, plus $1,500 in the remaining three quarters combined, with total base period wages of at least 1.5 times your highest quarter. Your wages in the last two quarters of the base period must also total at least 8 times your weekly benefit rate.",
     eligibility: [
       "You separated from your Kentucky job through no fault of your own",
       "You earned at least $1,500 in one base period quarter and another $1,500 across the remaining three",
@@ -1296,8 +1300,8 @@ export const states: StateData[] = [
     commonMistakes: [
       "Forgetting that Kentucky uses biweekly certification, not weekly",
       "Not reporting part-time income on the biweekly certification",
-      "Failing to register with the Kentucky Career Center as required",
-      "Letting your claimant portal password expire, you'll be locked out at the worst time"
+      "Not registering on Citizen Connect and uploading proof within 10 days of filing, Kentucky can delay or deny benefits",
+      "Forgetting your 8-digit PIN, Kentucky requires it to request benefits by phone"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -1316,8 +1320,8 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Certify every two weeks.", body: "Kentucky certifies through the claimant portal at uiclaimsportal.ky.gov. New claimants who try to certify weekly often miss the actual deadline." },
-      { headline: "Save your claimant portal password somewhere accessible.", body: "Kentucky's portal locks accounts after a handful of failed login attempts. A locked account costs days at exactly the wrong time." },
-      { headline: "Register with the Kentucky Career Center.", body: "Kentucky holds payments until your Career Center registration is on file. It's a separate step from filing." },
+      { headline: "Keep your ID.me login and 8-digit PIN handy.", body: "You sign in to Kentucky's claims portal with ID.me, and you need the 8-digit PIN you created at registration to request benefits by phone. If you forget your ID.me password, reset it on the ID.me website." },
+      { headline: "Register on Citizen Connect within 10 days.", body: "Kentucky requires you to create an account at citizenconnect.ky.gov, complete your registration, and upload proof through Document Upload in your claims portal within 10 days of filing. Missing that deadline can delay or deny your benefits. It's a separate step from filing your claim." },
       { headline: "Read PAM400 (the official handbook).", body: "Kentucky's claimant handbook explains the biweekly certification calendar and partial-earnings formulas in plain language, most first-time questions are answered there." }
     ]
   },
@@ -1387,6 +1391,7 @@ export const states: StateData[] = [
     name: "Maine",
     slug: "maine",
     abbreviation: "ME",
+    lastReviewedAt: "2026-12-28",
     serviceAlert: {
       headline: "ReEmployME is offline after a cyberattack: file by phone",
       checkedAt: "2026-12-28",
@@ -1429,7 +1434,7 @@ export const states: StateData[] = [
       "File your initial claim the same week you lose your job; Maine cannot backdate a claim, and weeks before your filing date are not payable",
       "Enter your Social Security number, every employer from the past 18 months with dates, and your bank routing and account numbers for direct deposit",
       "Log into Maine JobLink at joblink.maine.gov with the temporary login ReEmployME creates for you and set a new password (an active JobLink account is required)",
-      "File a weekly certification for every week, starting with your unpaid waiting week, any time after 12:01 a.m. Sunday and within 14 days of the Saturday that ends the week"
+      "File a weekly certification for every week, starting with your unpaid waiting week, any time after 12:01 a.m. Sunday for the week that just ended, and enter your work search within 14 days or that week will be denied"
     ],
     documentsNeeded: [
       "Social Security number",
@@ -1442,7 +1447,7 @@ export const states: StateData[] = [
       "Never logging into Maine JobLink to activate the account ReEmployME creates for you, an active JobLink account is required",
       "Missing weekly certifications on ReEmployME",
       "Reporting earnings for the week you got paid instead of the Sunday-through-Saturday week you actually worked",
-      "Filing a weekly certification more than 14 days after the Saturday that ends the week, it may not be paid"
+      "Letting weekly certifications pile up, Maine denies the week if work search information is not provided within 14 days"
     ],
     processingTime: "Maine says it takes approximately two to three weeks from the date you first file to receive your first payment. Your first eligible week is an unpaid waiting week, and direct deposit is the fastest way to get paid.",
     faq: [
@@ -1461,7 +1466,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Log into Maine JobLink right after you file.", body: "When you file, ReEmployME creates a partial Maine JobLink account for you and gives you a temporary login. Sign in at joblink.maine.gov, set a new password, and keep the account active. Every claimant must have an active JobLink account, and browsing JobLink does not count as a work search activity." },
-      { headline: "File each weekly claim within 14 days.", body: "Each weekly certification must be filed within 14 days of the Saturday that ends the week you are claiming, or it may not be paid. Your work search entry has the same 14-day deadline. You can file any day starting 12:01 a.m. Sunday. Skip two weeks in a row and you have to reopen your claim." },
+      { headline: "File every weekly claim on time.", body: "You can file each weekly certification any time starting 12:01 a.m. Sunday for the week that just ended. Maine says that if your work search information is not provided within 14 days of the week being filed, benefits will be denied for that week. Do not let weeks pile up: once three or more weekly certifications go unfiled, ReEmployME freezes your ability to file them and you may have to reopen your claim." },
       { headline: "Watch the 10-minute timeout in ReEmployME.", body: "ReEmployME logs you out after 10 minutes of no activity. Anything already saved is kept for when you log back in, so save as you go and finish each screen before stepping away." },
       { headline: "Open your mail: appeal clocks run from the mailing date.", body: "You can view outgoing correspondence in ReEmployME, but written determinations come by mail. You have 30 calendar days from the mailing date of a deputy's decision to appeal, so do not let the envelope sit." }
     ]
@@ -1478,7 +1483,7 @@ export const states: StateData[] = [
         "If you already have a claim, file your weekly certification online at unemployment.maryland.gov, Monday through Friday, 7 a.m. to 7 p.m.",
         "Or call a Claims Agent at 667-207-6520 (7 a.m. to 7 p.m., December 28 to 31). Wait times may be long.",
         "For in-person help with a weekly certification, use the kiosk at 100 S. Charles Street in Baltimore (Monday through Friday, 8:30 a.m. to 3:30 p.m.) or the American Job Centers in Largo, Eastpoint and Wheaton.",
-        "New to unemployment? You cannot file yet. When filing reopens, ask for your claim to be backdated to when you lost your job.",
+        "New to unemployment? You cannot file yet. When new filing resumes, the Maryland Department of Labor says it will help you file a backdated claim, so apply as soon as it reopens and ask about backdating.",
         "Be ready to confirm your identity online, by phone or in person. Phone, web and in-person help are closed on January 1.",
       ],
       sourceUrl: "https://beacon.labor.maryland.gov/",
@@ -1538,7 +1543,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Use BEACON for everything.", body: "Maryland consolidated UI into the BEACON portal, claims, certifications, work search, messages. Bookmark it as your single source of truth." },
-      { headline: "Register on Maryland Workforce Exchange.", body: "BEACON holds payments until your Maryland Workforce Exchange profile is complete. Do it the same day you file." },
+      { headline: "Register on Maryland Workforce Exchange.", body: "Maryland requires you to register on the Maryland Workforce Exchange, upload or create a resume, and document your job search there every week before you complete your weekly certification. Your MWE login is separate from your BEACON login." },
       { headline: "Use BEACON on desktop, not mobile.", body: "BEACON's mobile experience drops sessions occasionally. Filing weekly claims on a desktop browser is more reliable." },
       { headline: "Watch your BEACON inbox daily.", body: "Maryland sends critical questionnaires and determinations through BEACON, not always by mail. Missing one delays your payments." }
     ]
@@ -1590,7 +1595,7 @@ export const states: StateData[] = [
       "Missing the weekly certification window in UI Online",
       "Not claiming the dependency allowance, Massachusetts adds up to $25 per dependent per week",
       "Not reporting freelance or 1099 income on weekly certifications",
-      "Filing late, Massachusetts doesn't backdate beyond your file week"
+      "Filing late, a Massachusetts claim normally starts the Sunday of the week you file, and DUA allows an earlier start date only if you show good cause for the delay"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -1600,7 +1605,7 @@ export const states: StateData[] = [
       },
       {
         question: "How long can I receive unemployment benefits in Massachusetts?",
-        answer: "You can receive benefits for up to 30 weeks. Massachusetts extended its maximum from 26 to 30 weeks effective April 20, 2025, triggered by the Springfield metro area's 12-month unemployment rate exceeding 5.1 percent. The 30-week maximum continues as long as that trigger remains active; it reverts to 26 weeks when all measured metro areas fall to 5.1 percent or below."
+        answer: "You can receive benefits for up to 30 weeks under current conditions. Massachusetts law sets total benefits at 30 times your weekly benefit rate or 36 percent of your base period wages, whichever is less. The maximum drops to 26 weeks for new claims only when the 12-month average unemployment rate is 5.1 percent or below in every one of the state's 10 metro areas."
       },
       {
         question: "Can I file for unemployment online in Massachusetts?",
@@ -1609,7 +1614,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Claim every dependent.", body: "Massachusetts adds $25 per week for each dependent child, paid on top of your weekly benefit. Spouses don't count. With several children this is real money, so don't skip it." },
-      { headline: "Massachusetts has the highest max in the nation.", body: "$1,154/week for up to 30 weeks, which is up to $34,620. The maximum resets every year for benefit years starting on or after the first Sunday in October. Get every weekly payment by certifying on time and reporting accurately." },
+      { headline: "Massachusetts pays one of the highest maximums in the nation.", body: "$1,154/week for up to 30 weeks, which is up to $34,620. The maximum resets every year for benefit years starting on or after the first Sunday in October. Get every weekly payment by certifying on time and reporting accurately." },
       { headline: "Use UI Online on a desktop browser.", body: "Massachusetts's UI Online has had mobile reliability issues. Desktop is more stable for filing weekly certifications." },
       { headline: "Read the 'Guide to Benefits' before filing.", body: "Massachusetts publishes a thorough claimant guide that explains the dependency allowance and partial-earnings rules in plain language." }
     ]
@@ -1651,9 +1656,9 @@ export const states: StateData[] = [
     ],
     commonMistakes: [
       "Certifying on the old two-week schedule, MiUI moved Michigan to weekly certification in November 2026",
-      "Skipping Michigan Works! registration, UIA blocks payments until you're registered",
+      "Skipping Michigan Works! registration, your profile has to be verified by Michigan Works! staff at least one business day before your first certification or it could keep you from being paid",
       "Not reporting any earnings, including 1099 or partial work",
-      "Filing late, Michigan does not backdate beyond your file week"
+      "Filing late, a Michigan claim only reaches back to your first week of unemployment if UIA receives it by the Friday after the week your job ended, or within 14 more days with good cause, otherwise it starts the week you file"
     ],
     processingTime: "Claims typically take 2-4 weeks to process.",
     faq: [
@@ -1672,7 +1677,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Certify every week, not every two weeks.", body: "Michigan replaced MiWAM with MiUI on November 9, 2026, and MiUI uses a weekly certification schedule. If you were used to the old two-week cycle, certify for every available week so you do not get a late-certification notice." },
-      { headline: "Register with Michigan Works! the same day you file.", body: "UIA blocks benefits until your Michigan Works! registration is complete. The two systems aren't automatically linked." },
+      { headline: "Register with Michigan Works! the same day you file.", body: "Create your job seeker profile on Pure Michigan Talent Connect with your MILogin account, then meet with Michigan Works! staff, in person or virtually, so they can verify it and send the verification to UIA. Both steps must be done at least one business day before you certify for the first time, and skipping the meeting could keep you from being paid." },
       { headline: "Respond to UIA fact-finding requests.", body: "Michigan's UIA frequently mails fact-finding questionnaires with 10-day deadlines. Missing one suspends your claim." },
       { headline: "Existing claims moved over to MiUI.", body: "Your claim history was transferred from MiWAM, so you do not need to file a new claim. Log in to MiUI from Michigan.gov/UIA with your MILogin account." }
     ]
@@ -1741,6 +1746,7 @@ export const states: StateData[] = [
     name: "Mississippi",
     slug: "mississippi",
     abbreviation: "MS",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 235,
     maxWeeks: 26,
     waitingWeek: true,
@@ -1776,14 +1782,14 @@ export const states: StateData[] = [
       "Social Security number",
       "Mississippi driver's license or state ID",
       "Employer name, address, and dates for every job in the last 18 months",
-      "MDES Re-Employ MS account credentials",
+      "Your MDES online account login",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Mississippi doesn't backdate before the Sunday of your file week",
+      "Filing late, Mississippi only backdates a claim to the week you lost your job if you file at your first opportunity or show good cause within 7 days, otherwise it starts the week you file",
       "Missing the weekly certification on mdes.ms.gov",
       "Not reporting any wages or 1099 earnings",
-      "Skipping Re-Employ MS registration, required for active claimants"
+      "Skipping MDES work registration, Mississippi regulations require it to receive benefits unless you qualify for an exception"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -1803,7 +1809,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "Plan finances around $235/week.", body: "Mississippi has the lowest maximum weekly benefit in the country. Reduce fixed costs aggressively from week one, there's almost no margin." },
       { headline: "Apply for SNAP and Medicaid right away.", body: "At $235/week, most claimants qualify for additional Mississippi benefit programs. Filing the same week you file UI maximizes the safety net." },
-      { headline: "Register on Re-Employ MS the same day.", body: "MDES blocks payments until Re-Employ MS registration is complete. It's a separate step from filing." },
+      { headline: "Register for work with MDES the same day.", body: "Mississippi regulations say you must be registered for work through MDES to receive unemployment benefits, unless you are on a temporary layoff of less than four weeks, in approved training, out because of a labor dispute, or have a specific return-to-work date. Complete the work registration steps MDES gives you when you file." },
       { headline: "Watch the mail for MDES notices.", body: "Mississippi sends critical monetary determinations and appeal notices by mail. Appeal windows start the date of the letter." }
     ]
   },
@@ -1811,6 +1817,7 @@ export const states: StateData[] = [
     name: "Missouri",
     slug: "missouri",
     abbreviation: "MO",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 320,
     maxWeeks: 20,
     waitingWeek: true,
@@ -1838,13 +1845,12 @@ export const states: StateData[] = [
       "Social Security number",
       "Missouri driver's license or state ID",
       "Employer information for every job in the past 18 months",
-      "MO Job Seeker account on jobs.mo.gov (registration required)",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Missouri doesn't backdate beyond your file week",
+      "Filing late, a Missouri claim is effective the week you file it, not your last day worked, and an earlier start date is allowed only for good cause beyond your control",
       "Missing weekly certifications in UInteract",
-      "Skipping jobs.mo.gov registration, Missouri requires it before paying benefits",
+      "Not visiting jobs.mo.gov at least once a month, Missouri lists it as a claimant requirement and failing to meet requirements may result in denial of benefits",
       "Not reporting partial-week earnings on UInteract"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
@@ -1865,7 +1871,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "Plan for 20 weeks max.", body: "Missouri's maximum duration is shorter than the national norm. Treat week one urgently, there's no extension if work doesn't materialize." },
       { headline: "Use UInteract for everything.", body: "Missouri consolidated UI into the UInteract portal, claims, certifications, messages. Bookmark it as your single source of truth." },
-      { headline: "Register on jobs.mo.gov the same day.", body: "Missouri blocks payments until your jobs.mo.gov profile is active. It's a separate step from filing your claim." },
+      { headline: "Visit jobs.mo.gov at least once a month.", body: "Missouri's claimant handbook lists visiting jobs.mo.gov at least once a month as a requirement, and failing to meet the listed requirements may result in denial of benefits. Setting up your MoJobs profile early also saves time if you are called to a Reemployment Services and Eligibility Assessment." },
       { headline: "Respond to UInteract messages quickly.", body: "Missouri sends fact-finding requests through UInteract, often with short deadlines. Check the portal weekly to avoid suspended payments." }
     ]
   },
@@ -1895,10 +1901,10 @@ export const states: StateData[] = [
       "Your total base period wages equal at least 1.5 times your highest quarter",
       "Your earnings reach at least 7% of Montana's state average annual wage",
       "You are able and available for full-time Montana work",
-      "You complete weekly work search and report it through UI eServices"
+      "You make work search contacts every week and report them when you request payment at uiclaimant.mt.gov"
     ],
     howToFile: [
-      "Visit uid.dli.mt.gov to file online",
+      "Visit uiclaimant.mt.gov to file online",
       "Create an account",
       "Provide personal and employment information",
       "Submit your claim",
@@ -1908,12 +1914,11 @@ export const states: StateData[] = [
       "Social Security number",
       "Montana driver's license or state ID",
       "Employer details for every job in the last 18 months",
-      "MontanaWorks (jobs.mt.gov) registration information",
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Montana doesn't backdate beyond your file week",
-      "Missing weekly certifications on uid.dli.mt.gov",
+      "Filing late, a Montana claim is effective the Sunday of the week you file, and the department backdates only if you show good cause for the delay",
+      "Missing weekly payment requests at uiclaimant.mt.gov",
       "Not reporting agricultural, ranch, or seasonal earnings",
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
@@ -1934,13 +1939,14 @@ export const states: StateData[] = [
     tips: [
       { headline: "Plan for 24 weeks max.", body: "Montana's duration is shorter than the national norm. Apply aggressively from week one and budget tightly." },
       { headline: "Report ranch and seasonal income.", body: "Montana's UI fund cross-references agricultural and ranch employer reports. Underreporting triggers fraud investigations." },
-      { headline: "Use the UI eServices portal on desktop.", body: "Montana's UI eServices works most reliably on a full browser. Mobile sessions have been known to drop mid-application." }
+      { headline: "Request payment every week in the Claimant Center.", body: "Filing a claim is not the same as requesting payment. Each Sunday through Saturday, request payment for the prior week in the UI Claimant Center at uiclaimant.mt.gov. If you file a week late, you will be asked what prevented you from filing on time." }
     ]
   },
   {
     name: "Nebraska",
     slug: "nebraska",
     abbreviation: "NE",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 582,
     maxWeeks: 26,
     waitingWeek: true,
@@ -1962,7 +1968,7 @@ export const states: StateData[] = [
       "You earned at least $5,440 in base period wages, with $1,850 in one quarter and $800 in another",
       "You are able and available for full-time Nebraska work",
       "You complete weekly work search and report through NEworks",
-      "You register on NEworks.nebraska.gov, required for benefits"
+      "You keep an online, searchable resume in NEworks.nebraska.gov, required to stay eligible"
     ],
     howToFile: [
       "Visit NEworks.nebraska.gov to file online",
@@ -1979,8 +1985,8 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping NEworks registration, Nebraska blocks payments until your NEworks profile is active",
-      "Filing late, Nebraska doesn't backdate before your file week",
+      "Leaving your NEworks resume offline, Nebraska requires an online, searchable resume in NEworks to stay eligible for benefits",
+      "Filing late, Nebraska doesn't pay for weeks before the week you apply",
       "Missing weekly certifications on NEworks",
       "Not reporting partial earnings"
     ],
@@ -2001,7 +2007,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Use NEworks for everything.", body: "Nebraska consolidated UI and workforce services into NEworks. Filing, certification, work search, it all happens there." },
-      { headline: "Complete NEworks profile fully.", body: "Nebraska blocks benefits until your NEworks profile is 100% complete. Skipping optional fields can hold up payments." },
+      { headline: "Put your NEworks resume online.", body: "Nebraska requires an online, searchable resume in NEworks to stay eligible for benefits. In Resume Builder, check that your resume shows as online, not offline." },
       { headline: "Document weekly job search activity.", body: "Nebraska DOL audits work search records. Keep a written log with date, employer, and contact method for every week claimed." },
       { headline: "Read the Nebraska Claimant Guide.", body: "Nebraska's official handbook explains the partial-earnings deduction formula clearly, important if you're working part-time while claiming." }
     ]
@@ -2030,7 +2036,7 @@ export const states: StateData[] = [
       "Visit nui.nv.gov and create a Claimant Self-Service (CSS) account",
       "Start a new claim; your claim takes effect the Sunday of the week you file",
       "Provide personal and employment information",
-      "Register for work with EmployNV at employnv.gov (required)",
+      "Filing registers Nevada residents with EmployNV automatically; out-of-state residents register with their local job service",
       "Submit a Weekly Certification each week to get paid"
     ],
     documentsNeeded: [
@@ -2041,10 +2047,9 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping EmployNV registration, DETR blocks payments until you're registered",
       "Missing your Weekly Certification on nui.nv.gov, no certification means no payment",
       "Not reporting tip income from Las Vegas hospitality jobs",
-      "Filing late, Nevada doesn't backdate beyond your file week"
+      "Filing late, Nevada claims start the Sunday of the week you file, and a claim can be predated no more than 2 weeks, only with good cause"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -2058,13 +2063,13 @@ export const states: StateData[] = [
       },
       {
         question: "Can I file online?",
-        answer: "Yes. File at nui.nv.gov through your Claimant Self-Service (CSS) account, or call 1-702-486-0350."
+        answer: "Yes. File at nui.nv.gov through your Claimant Self-Service (CSS) account, or call 702-486-0350 (Southern Nevada), 775-684-0350 (Northern Nevada), or 888-890-8211 (rural and out of state)."
       }
     ],
     tips: [
       { headline: "No waiting week, file immediately.", body: "Nevada pays from your first eligible week, unlike most states. Your claim takes effect the Sunday of the week you file, so filing sooner starts your benefits sooner." },
       { headline: "Report all tip and gratuity income.", body: "Nevada's UI fund cross-references hospitality industry wage records. Underreporting tip income triggers overpayment investigations." },
-      { headline: "Register on EmployNV.", body: "DETR blocks benefits until your EmployNV profile is active. The two systems aren't automatically linked, register the same day you file." },
+      { headline: "Build out your EmployNV profile.", body: "Filing a Nevada claim registers you with EmployNV automatically if you live in Nevada. Posting a resume there is optional but helps employers find you. If you live out of state, register with your local job service." },
       { headline: "Use Benny and the how-to videos if you get stuck.", body: "The nui.nv.gov Claimant Self-Service portal has a built-in virtual assistant (Benny) and step-by-step how-to videos for filing, certifying, and appeals, available 24/7." }
     ]
   },
@@ -2072,6 +2077,7 @@ export const states: StateData[] = [
     name: "New Hampshire",
     slug: "new-hampshire",
     abbreviation: "NH",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 427,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2087,10 +2093,10 @@ export const states: StateData[] = [
     filingPhone: "1-603-271-7700",
     handbookUrl: "https://www.nhes.nh.gov/forms/documents/uc-r-and-o.pdf",
     stateJobsUrl: "https://www.das.nh.gov/jobsearch/employment.aspx",
-    minEarnings: "You must have earned at least $2,800 in your base period.",
+    minEarnings: "You must have earned at least $2,800 in your base period, with at least $1,400 in each of 2 calendar quarters.",
     eligibility: [
       "You separated from your New Hampshire job through no fault of your own",
-      "You earned at least $2,800 in base period wages",
+      "You earned at least $2,800 in base period wages, with at least $1,400 in each of 2 quarters",
       "You are able and available for full-time New Hampshire work",
       "You complete weekly work search and report through NHES",
       "You serve a one-week unpaid waiting period before paid benefits begin"
@@ -2110,7 +2116,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping NH JobMatch registration, NHES blocks payments without it",
+      "Skipping NH JobMatch registration, from your third week NHES pays no benefits without an active job match registration",
       "Missing weekly certifications on nhes.nh.gov",
       "Not reporting partial earnings",
       "Filing late, New Hampshire doesn't backdate beyond your file week"
@@ -2131,7 +2137,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Register on NH JobMatch the same day you file.", body: "NHES blocks benefits until your NH JobMatch profile is complete. The two systems aren't automatically linked." },
+      { headline: "Register on NH JobMatch in your first two weeks.", body: "Your initial claim counts as your work registration for the first 2 weeks only. From the third week, NHES pays no benefits unless you have an active registration on the NH job match system, so set it up right after you file." },
       { headline: "Document weekly job search.", body: "NHES audits work search records. Keep a written log with date, employer, position, and method of contact for every week claimed." },
       { headline: "Read the NH UC Rights and Obligations book.", body: "New Hampshire's claimant handbook explains state-specific rules around partial earnings and severance, most first-time questions are answered there." },
       { headline: "Use nhes.nh.gov on desktop.", body: "New Hampshire's UI portal works best on a full browser. Mobile users have reported lost work mid-application." }
@@ -2226,7 +2232,7 @@ export const states: StateData[] = [
       "You have wages in at least two quarters of your base period",
       "You are able and available for full-time New Mexico employment",
       "You complete weekly work search activities and report through NM DWS",
-      "You register on jobs.dws.nm.gov, required for benefits"
+      "You register for work separately on jobs.dws.nm.gov within 14 days of filing, or benefits are withheld until you do"
     ],
     howToFile: [
       "Visit jobs.dws.nm.gov to file online",
@@ -2243,10 +2249,10 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, file the week you separate; backdating requires a separate request and is not automatic",
+      "Filing late, your claim starts the Sunday of the week you file; you can request a backdate when you file, but it needs good cause, meaning circumstances beyond your control, and a fact-finding questionnaire",
       "Missing the weekly certification on jobs.dws.nm.gov",
       "Not reporting partial earnings",
-      "Skipping NM Workforce Connection registration"
+      "Skipping NM Workforce Connection registration, you must register within 14 days or benefits are withheld"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -2373,7 +2379,7 @@ export const states: StateData[] = [
       "You separated from your North Carolina job through no fault of your own",
       "You have wages in at least two base period quarters totaling at least 6 times the state average weekly insured wage",
       "You are able and available for full-time North Carolina work",
-      "You complete weekly work search activities through NCWorks",
+      "You complete weekly work search activities and record them in your MyNCUIBenefits account",
       "You serve a one-week unpaid waiting period before paid benefits begin"
     ],
     howToFile: [
@@ -2394,7 +2400,7 @@ export const states: StateData[] = [
       "Plan for only 12 weeks, North Carolina ties Florida for the shortest duration in the nation",
       "Missing the weekly certification on des.nc.gov",
       "Skipping NCWorks.gov registration",
-      "Filing late, DES doesn't backdate beyond your file week"
+      "Filing late, DES only backdates a claim in narrow cases such as a natural disaster or an employer pressuring you not to file, so apply the same week you become unemployed"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -2413,7 +2419,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Plan finances for 12 weeks max.", body: "North Carolina ties with Florida for the shortest duration in the country. Treat week one urgently, the runway is 12 weeks, period." },
-      { headline: "Register on NCWorks the same day you file.", body: "DES blocks benefits until NCWorks.gov registration is complete. The two systems aren't automatically linked." },
+      { headline: "Register on NCWorks the same day you file.", body: "DES says you must register at NCWorks.gov to get benefits, and if you do not register or keep the account active, your benefits may be delayed or denied. NCWorks is separate from DES, so your MyNCUIBenefits login does not cover it. If 90 days pass without logging in to NCWorks, log in again to reactivate it." },
       { headline: "Document weekly job search.", body: "NC DES audits work search records. Keep written records with date, employer, position, and method for every week claimed." },
       { headline: "Read the NC UI Benefits Guide.", body: "North Carolina's claimant guide is one of the clearer state handbooks, it covers filing, weekly certification, and work search requirements." }
     ],
@@ -2437,7 +2443,7 @@ export const states: StateData[] = [
       "You have wages in at least two base period quarters totaling at least 1.5 times your highest quarter",
       "You are able and available for full-time North Dakota work",
       "You complete weekly work search activities and report through Job Service ND",
-      "You register on jobsnd.com, required for benefits"
+      "You post an online resume on jobsnd.com within 10 days of filing, unless you are returning to the employer that laid you off"
     ],
     howToFile: [
       "Visit jobsnd.com to file online",
@@ -2454,7 +2460,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping Job Service ND registration, JSND blocks payments until your jobsnd.com profile is active",
+      "Skipping your jobsnd.com resume, you must post one within 10 days of filing and keep it active, or JSND puts a stop on your claim",
       "Filing late, North Dakota doesn't backdate beyond the Sunday of your file week",
       "Not reporting oil-field, agricultural, or seasonal earnings",
       "Missing weekly certifications on jobsnd.com"
@@ -2475,12 +2481,12 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Report oil-field and agricultural earnings.", body: "North Dakota's UI fund cross-references oil-industry and agricultural employer reports. Underreporting triggers fraud investigations." },
-      { headline: "Register on jobsnd.com immediately.", body: "Job Service ND blocks benefits until your jobsnd.com profile is complete. Do it the same day you file your claim." },
+      { headline: "Report oil-field and agricultural earnings.", body: "Report all gross earnings for each week you work, including oil-field, farm and seasonal jobs. Unreported wages can lead to an overpayment you have to pay back." },
+      { headline: "Post your jobsnd.com resume within 10 days.", body: "Job Service ND puts a stop on your claim if you don't have an active online resume within 10 days of filing, unless you are returning to the employer that laid you off. Resumes expire after 90 days, so update yours to keep payments flowing." },
       { headline: "File during off-peak hours.", body: "North Dakota's jobsnd.com has occasional outages during peak filing periods. Early morning filings complete most reliably." },
       { headline: "Keep employer separation paperwork.", body: "If you worked seasonal oil-field jobs, Job Service North Dakota may request specific shutdown or layoff paperwork, keep it from the start." }
     ],
-    metaDescription: "North Dakota: $800/week max, 26 weeks. 1-week unpaid wait. File jobsnd.com same week. Complete your profile first or benefits are held."
+    metaDescription: "North Dakota: $800/week max, 26 weeks. 1-week unpaid wait. File at jobsnd.com the week you separate, no backdating. Post a resume within 10 days."
   },
   {
     name: "Ohio",
@@ -2492,7 +2498,7 @@ export const states: StateData[] = [
     waitingWeek: true,
     filingUrl: "https://unemployment.ohio.gov/",
     filingPhone: "1-877-644-6562",
-    handbookUrl: "https://www.odjfs.state.oh.us/forms/num/JFS22758/pdf/",
+    handbookUrl: "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/EBS/Programs%20Rules%20and%20Resources/OUIO/Active_Work_Search_And_Reemployment_Activities.pdf",
     stateJobsUrl: "https://careers.ohio.gov/",
     minEarnings: "You must have worked at least 20 weeks and earned an average of at least $365 per week during your base period (2027 figure).",
     eligibility: [
@@ -2517,7 +2523,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping OhioMeansJobs registration, ODJFS blocks payments until your profile is active",
+      "Skipping your OhioMeansJobs.com tasks, ODJFS denies benefits if you have not uploaded a searchable resume by week 4 or finished the Career Profile survey by week 8",
       "Missing weekly certifications on unemployment.ohio.gov",
       "Not reporting partial or 1099 earnings",
       "Filing late, Ohio doesn't backdate beyond your file week"
@@ -2539,11 +2545,11 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Claim your dependents.", body: "Ohio's 2027 max is $786/week with one or two dependents and $874 with three or more, well above the $648 base. Don't miss listing every dependent at filing." },
-      { headline: "Register on OhioMeansJobs the same day.", body: "ODJFS blocks benefits until your OhioMeansJobs profile is active. The two systems aren't automatically linked." },
+      { headline: "Finish your OhioMeansJobs.com tasks early.", body: "ODJFS creates your OhioMeansJobs.com account automatically when you apply and sends you login details. You must upload a complete, searchable resume by week 4 and finish the Career Profile survey by week 8, or benefits are denied until you do." },
       { headline: "Document the 20-weeks-worked threshold.", body: "Ohio's eligibility requires at least 20 weeks of work in the base period. Have pay stubs ready in case ODJFS asks for verification." },
       { headline: "Watch your unemployment.ohio.gov inbox.", body: "Ohio sends fact-finding questionnaires through the portal, often with short deadlines. Missing one suspends your claim." }
     ],
-    metaDescription: "Ohio: $648/week base (up to $874 with dependents), 26 weeks. 1-week wait. File unemployment.ohio.gov same week. Register OhioMeansJobs or benefits are blocked."
+    metaDescription: "Ohio: $648/week base (up to $874 with dependents), 26 weeks. 1-week wait. File at unemployment.ohio.gov the week you separate. Upload your OhioMeansJobs resume by week 4."
   },
   {
     name: "Oklahoma",
@@ -2557,10 +2563,10 @@ export const states: StateData[] = [
     filingUrl: "https://claimantportal.oesc.ok.gov/",
     filingPhone: "1-405-525-1500",
     handbookUrl: "https://www.oklahoma.gov/content/dam/ok/en/oesc/documents/forms/OES-339.pdf",
-    minEarnings: "You must have earned at least $1,500 in your base period.",
+    minEarnings: "You must have earned at least $1,500 in your base period, and your total base period wages must be at least one and a half times the wages in your highest quarter.",
     eligibility: [
       "You separated from your Oklahoma job through no fault of your own",
-      "You earned at least $1,500 in base period wages",
+      "You earned at least $1,500 in base period wages, totaling at least one and a half times your highest quarter",
       "You are able and available for full-time Oklahoma work",
       "You complete weekly work search activities and report through OESC",
       "You register a job seeker account on EmployOklahoma and upload and publish your resume, required for benefits"
@@ -2603,7 +2609,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "Plan for 16 weeks max.", body: "Oklahoma's duration is shorter than the national norm. Treat week one with urgency, there's no extension if work doesn't materialize." },
       { headline: "Publish your resume on EmployOklahoma immediately.", body: "OESC requires a job seeker account on employoklahoma.gov with a published resume. Failing to publish it stops benefits from being issued, so do it the same day you file." },
-      { headline: "Report oil-field and ag earnings.", body: "Oklahoma's UI fund cross-references oil-industry and agricultural employer reports. Underreporting triggers fraud reviews." },
+      { headline: "Report oil-field and ag earnings.", body: "Report all gross earnings for each week you work, including oil-field, farm and seasonal jobs. Unreported wages can lead to an overpayment you have to pay back." },
       { headline: "Read OES-339 (the official handbook).", body: "Oklahoma's claimant handbook explains the partial-earnings deduction and base period rules in plain language." }
     ]
   },
@@ -2611,6 +2617,7 @@ export const states: StateData[] = [
     name: "Oregon",
     slug: "oregon",
     abbreviation: "OR",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 902,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2633,13 +2640,13 @@ export const states: StateData[] = [
     filingPhone: "1-877-345-3484",
     handbookUrl: "https://unemployment.oregon.gov/uploads/docs/UIPUB350-EN.pdf",
     stateJobsUrl: "https://www.oregon.gov/jobs/pages/index.aspx",
-    minEarnings: "You must have earned at least $1,000 in your base period.",
+    minEarnings: "You must have earned at least $1,000 in your base year, with total base year wages of at least one and a half times your highest quarter. If you do not meet that test, you can qualify by working at least 500 hours in the base year.",
     eligibility: [
       "You separated from your Oregon job through no fault of your own",
-      "You earned at least $1,000 in base period wages",
+      "You earned at least $1,000 in base year wages and at least one and a half times your highest quarter, or worked at least 500 hours in the base year",
       "You are able and available for full-time Oregon work",
       "You complete weekly work search activities and report through Frances Online",
-      "You register on iMatchSkills, required for benefits"
+      "You register in iMatchSkills within 14 days of filing your claim, or in your home state's job system if you live outside Oregon"
     ],
     howToFile: [
       "Visit unemployment.oregon.gov to file online",
@@ -2656,10 +2663,10 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping iMatchSkills registration, Oregon Employment Department blocks payments without it",
+      "Skipping iMatchSkills registration, OED requires you to complete it within 14 days of filing your claim to receive benefits",
       "Missing weekly certifications in Frances Online",
       "Not reporting partial or 1099 earnings",
-      "Filing late, Oregon doesn't backdate beyond your file week"
+      "Filing late, an Oregon claim starts the Sunday of the week you file, and OED only backdates it if you had documented contact with the department in the earlier week"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -2677,8 +2684,8 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Use Frances Online, Oregon's new UI portal.", body: "Oregon migrated from the old UI Pub system to Frances Online. Bookmark unemployment.oregon.gov as your single source of truth." },
-      { headline: "Register on iMatchSkills.", body: "Oregon Employment Department blocks payments until your iMatchSkills profile is active. The two systems aren't automatically linked." },
+      { headline: "Use Frances Online for your claim.", body: "Oregon unemployment claims are filed and managed in Frances Online at frances.oregon.gov. Bookmark unemployment.oregon.gov for official updates." },
+      { headline: "Finish your iMatchSkills registration within 14 days.", body: "Filing your claim creates a partial iMatchSkills registration, but you must complete it and attend an orientation with WorkSource Oregon staff. OED requires this within 14 days of filing to receive benefits." },
       { headline: "Document weekly job search.", body: "Oregon audits work search records. Keep a written log with date, employer, position, and method for every week claimed." },
       { headline: "Watch your Frances Online inbox.", body: "Oregon sends fact-finding requests through Frances Online, often with short deadlines. Check the portal weekly." }
     ]
@@ -2702,7 +2709,7 @@ export const states: StateData[] = [
       "You earned at least $116 per week for 18 or more credit weeks",
       "Your total base period wages are at least $2,718, with 37%+ outside your highest quarter",
       "You are able and available for full-time Pennsylvania work",
-      "You register with PA CareerLink, required for benefits"
+      "You register with PA CareerLink, including a Keystone ID and a resume, within 30 days of filing, unless you are exempt"
     ],
     howToFile: [
       "Visit uc.pa.gov to file online",
@@ -2720,7 +2727,7 @@ export const states: StateData[] = [
     ],
     commonMistakes: [
       "Missing a weekly claim: Pennsylvania claims are filed every week and are due by 11:59 PM Saturday",
-      "Skipping PA CareerLink registration, UC blocks payments until you're registered",
+      "Skipping PA CareerLink registration, if you have not registered with a resume within 30 days of filing you can be disqualified until you do",
       "Not reporting any earnings, including 1099 or temp work",
       "Letting your Keystone ID password expire, locked accounts cost days at exactly the wrong time"
     ],
@@ -2728,7 +2735,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in Pennsylvania?",
-        answer: "Pennsylvania pays up to $605 per week with dependents."
+        answer: "Pennsylvania's maximum weekly benefit rate is $605, plus a dependents allowance of $5 a week for one dependent or $8 for two or more. A trust fund benefit reduction, shown on your Notice of Financial Determination, can lower what is actually paid."
       },
       {
         question: "How long can I receive benefits?",
@@ -2742,7 +2749,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "File your weekly claim every week.", body: "Pennsylvania UC uses weekly claims. File during the week (Sunday through Saturday) right after the week you were unemployed, by 11:59 PM Saturday." },
       { headline: "Save your Keystone ID password.", body: "Pennsylvania uses Keystone ID across multiple state services. Account lockouts cost days, don't let your password expire mid-claim." },
-      { headline: "Register on PA CareerLink immediately.", body: "PA UC blocks benefits until your CareerLink profile is active. Do it the same day you file your claim." },
+      { headline: "Register on PA CareerLink right away.", body: "Pennsylvania requires you to register on PA CareerLink, with a Keystone ID and a resume, within 30 days of filing unless you are exempt. Miss it and you can be disqualified until you register, so do it the week you file." },
       { headline: "Track 18 credit weeks.", body: "Pennsylvania's eligibility requires 18 credit weeks of qualifying wages. Have pay stubs or W-2s ready in case UC requests verification." }
     ]
   },
@@ -2757,7 +2764,7 @@ export const states: StateData[] = [
     metaDescription: "Rhode Island: $777/week max before dependents, up to $971 with five. 26 weeks, 1-week wait. File at dlt.ri.gov the week you separate.",
     filingUrl: "https://dlt.ri.gov/individuals/unemployment-insurance",
     filingPhone: "1-401-415-6772",
-    handbookUrl: "https://dlt.ri.gov/sites/g/files/xkgbur571/files/documents/pdf/ui/UIGuide.pdf",
+    handbookUrl: "https://dlt.ri.gov/sites/g/files/xkgbur571/files/2025-11/FINAL%20UI%20Benefit%20Rights%20-%20Nov.%202025.pdf",
     stateJobsUrl: "https://www.ri.gov/employment/",
     minEarnings: "You must have earned at least $19,200 in your base period, or at least $3,200 in one quarter with total base period wages of at least 1.5 times your highest quarter and at least $6,400 overall.",
     eligibility: [
@@ -2765,7 +2772,7 @@ export const states: StateData[] = [
       "You earned at least $19,200 in base period wages, or $3,200 in one quarter plus the alternative wage tests",
       "You are able and available for full-time Rhode Island work",
       "You complete weekly work search activities and report through DLT",
-      "You register on EmployRI"
+      "You are registered with reemployment services, which DLT does for you when you file if you live or commute to work in Rhode Island"
     ],
     howToFile: [
       "Visit dlt.ri.gov to file online",
@@ -2785,7 +2792,7 @@ export const states: StateData[] = [
       "Filing late, Rhode Island's seven-day waiting period starts on the Sunday of the week you file, so file the day you separate",
       "Not claiming the dependency allowance, RI adds significant amounts per dependent",
       "Missing weekly certifications on dlt.ri.gov",
-      "Skipping EmployRI registration"
+      "Missing a RESEA appointment, if DLT selects you, attending keeps your benefits uninterrupted"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -2805,14 +2812,15 @@ export const states: StateData[] = [
     tips: [
       { headline: "Serve the waiting week early: file immediately.", body: "Rhode Island has a seven-day waiting period that begins on the Sunday of the week you file. Filing the day you separate starts it sooner." },
       { headline: "Claim every dependent.", body: "Rhode Island's max with dependents is $971/week. Without them, you cap at $777. Don't skip listing every dependent at filing." },
-      { headline: "Register on EmployRI the same day.", body: "DLT blocks benefits until your EmployRI profile is complete. The two systems aren't automatically linked." },
-      { headline: "Read the RI UI Guide.", body: "Rhode Island's claimant handbook explains the dependency allowance rules and partial-earnings formulas, most first-time questions are covered." }
+      { headline: "Watch for a RESEA appointment.", body: "DLT registers Rhode Island residents and commuters with reemployment services automatically when you file. If you are selected for a Reemployment Services and Eligibility Assessment appointment, attend it so your benefits continue uninterrupted." },
+      { headline: "Read DLT's Benefit Rights guide.", body: "Rhode Island's Benefit Rights and Responsibilities guide covers who qualifies for a dependency allowance, how part-time earnings affect your benefit, and what you must do each week." }
     ]
   },
   {
     name: "South Carolina",
     slug: "south-carolina",
     abbreviation: "SC",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 350,
     maxWeeks: 20,
     waitingWeek: true,
@@ -2821,10 +2829,10 @@ export const states: StateData[] = [
     filingPhone: "1-866-831-1724",
     handbookUrl: "https://dew.sc.gov/claimant-handbook",
     stateJobsUrl: "https://careers.sc.gov/",
-    minEarnings: "You must have earned at least $4,455 in your base period.",
+    minEarnings: "You must have earned at least $1,092 in your highest base period quarter and at least $4,455 in total base period wages, with wages in at least two quarters and total wages of at least 1.5 times your highest quarter.",
     eligibility: [
       "You separated from your South Carolina job through no fault of your own",
-      "You earned at least $4,455 in base period wages",
+      "You earned at least $1,092 in your highest base period quarter and at least $4,455 in total base period wages",
       "You are able and available for full-time South Carolina work",
       "You complete weekly work search activities through SC Works Online Services",
       "You serve a one-week unpaid waiting period before benefits begin"
@@ -2844,7 +2852,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping SC Works Online Services registration, DEW blocks payments until you're registered",
+      "Skipping SC Works Online Services registration, DEW only releases payment once you certify and complete your two weekly work searches in SCWOS",
       "Missing weekly certifications on dew.sc.gov",
       "Falling short of the SC-required weekly work search activities",
       "Not reporting partial or 1099 earnings"
@@ -2866,7 +2874,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Plan for 20 weeks max.", body: "South Carolina's duration is shorter than the national norm. Apply aggressively from week one, there's no extension if work doesn't materialize." },
-      { headline: "Register on SC Works Online Services.", body: "DEW blocks benefits until your SC Works profile is active. The two systems aren't automatically linked." },
+      { headline: "Register on SC Works Online Services.", body: "Create your SCWOS account at jobs.scworks.org right after you file. It is a separate account from MyBenefits, and DEW only releases each payment after you certify and log two work searches in SCWOS that week." },
       { headline: "Document weekly job search.", body: "SC DEW audits work search records. Keep a written log with date, employer, position, and method for every week claimed." },
       { headline: "Watch the dew.sc.gov inbox.", body: "South Carolina sends fact-finding requests through the DEW portal, often with short deadlines. Check it weekly to avoid suspended payments." }
     ]
@@ -2907,7 +2915,7 @@ export const states: StateData[] = [
     commonMistakes: [
       "Missing weekly certifications on dlr.sd.gov",
       "Not reporting agricultural or seasonal earnings",
-      "Filing late, South Dakota doesn't backdate beyond your file week"
+      "Filing late, a South Dakota claim starts the Sunday of the week you file unless you can show good cause for an earlier date"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -2935,6 +2943,7 @@ export const states: StateData[] = [
     name: "Tennessee",
     slug: "tennessee",
     abbreviation: "TN",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 325,
     maxWeeks: 12,
     waitingWeek: true,
@@ -2948,7 +2957,7 @@ export const states: StateData[] = [
       "You earned an average of at least $780.01 in each of your two highest base period quarters",
       "You are able and available for full-time Tennessee work",
       "You complete weekly work search activities and report through Jobs4TN",
-      "You serve a one-week unpaid waiting period before paid benefits begin"
+      "You serve a one-week waiting week, which Tennessee pays back as a double payment once you are eligible for four consecutive weeks"
     ],
     howToFile: [
       "Visit jobs4tn.gov to file online",
@@ -2967,7 +2976,7 @@ export const states: StateData[] = [
     commonMistakes: [
       "Plan for 12 weeks max, Tennessee has one of the shortest durations in the country",
       "Missing weekly certifications on jobs4tn.gov",
-      "Skipping Jobs4TN registration, required for benefits",
+      "Logging fewer than 4 work search activities a week, Tennessee has you report 4 on every Jobs4TN weekly certification",
       "Not reporting partial-week earnings"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
@@ -2987,7 +2996,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Plan finances for 12 weeks max.", body: "Tennessee ties Florida and North Carolina for shortest duration. Treat week one urgently, your runway is 12 weeks unless the state unemployment rate rises." },
-      { headline: "Register on Jobs4TN the same day.", body: "Tennessee blocks benefits until your Jobs4TN profile is complete. It's a separate step from filing." },
+      { headline: "Answer Jobs4TN questionnaires within 7 days.", body: "Your Tennessee claim lives in your Jobs4TN.gov Unemployment Claimant e-Services account. Fact-finding questionnaires show up there right after you file and are due by the date shown, usually within 7 days of filing." },
       { headline: "Document weekly job search.", body: "Tennessee audits work search. Keep a written log with date, employer, position, and method of contact for every week claimed." },
       { headline: "Watch your jobs4tn.gov inbox.", body: "Tennessee sends fact-finding requests through Jobs4TN, often with short deadlines. Missing one suspends your claim." }
     ]
@@ -3007,10 +3016,10 @@ export const states: StateData[] = [
     minEarnings: "You must have wages in at least two base period quarters and total base period wages of at least 37 times your weekly benefit amount.",
     eligibility: [
       "You separated from your Texas job through no fault of your own",
-      "You have wages in at least two base period quarters totaling at least 37 times your weekly benefit amount and at least $2,500",
+      "You have wages in at least two base period quarters totaling at least 37 times your weekly benefit amount",
       "You are physically able and available for full-time Texas work",
       "You complete weekly work search activities and report through TWC",
-      "You register on WorkInTexas.com, required for benefits"
+      "You register for work search on WorkInTexas.com within three business days of applying"
     ],
     howToFile: [
       "Visit twc.texas.gov and select 'Apply for Benefits'",
@@ -3029,7 +3038,7 @@ export const states: StateData[] = [
     commonMistakes: [
       "Filing late, TWC cannot pay benefits for weeks before your claim date",
       "Not submitting payment requests every two weeks, Texas uses biweekly, not weekly, certification",
-      "Skipping WorkInTexas.com registration, TWC requires it before paying benefits",
+      "Skipping WorkInTexas.com registration, TWC requires it within three business days of applying",
       "Not reporting earnings from part-time or gig work",
       "Ignoring TWC correspondence, respond to all requests promptly"
     ],
@@ -3041,7 +3050,7 @@ export const states: StateData[] = [
       },
       {
         question: "How long can I receive unemployment benefits in Texas?",
-        answer: "You can receive benefits for up to 26 weeks. Texas has a waiting week, the first payable week of your claim is held back and not paid."
+        answer: "You can receive benefits for up to 26 weeks. Texas has a waiting week. TWC holds the payment for your first payable week until you have been paid two times your weekly benefit amount and you either return to full-time work or use up your benefits. If you go back to full-time work, ask for it with Request Your Waiting Week in Unemployment Benefits Services or by calling Tele-Serv at 800-558-8321."
       },
       {
         question: "Can I file for unemployment online in Texas?",
@@ -3057,9 +3066,9 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Submit payment requests every two weeks.", body: "Texas uses biweekly certification. First-time claimants who try to certify weekly often miss the actual deadline and lose payments." },
-      { headline: "Register on WorkInTexas.com immediately.", body: "TWC blocks benefits until your WorkInTexas profile is active. Do it the same day you apply for benefits." },
-      { headline: "Respond to every TWC letter.", body: "TWC frequently mails fact-finding requests with short deadlines. Missing one suspends your claim until you respond." },
+      { headline: "Submit payment requests every two weeks.", body: "Texas uses biweekly payment requests on your assigned filing day, and late requests can delay your payments. If you miss your filing day, TWC says to request payment Thursday through Saturday of the same week." },
+      { headline: "Register on WorkInTexas.com within three business days.", body: "TWC requires work search registration on WorkInTexas.com within three business days of applying, and it is a separate step from your benefits application. Use your Social Security number so TWC can verify it." },
+      { headline: "Respond to every TWC letter.", body: "TWC requires you to respond to every contact request by the date given. Not responding can affect your benefits or create an overpayment. Check your mail and your Electronic Correspondence mailbox often." },
       { headline: "Read the TWC handbook.", body: "Texas's UI handbook explains the work search log requirements and partial-earnings rules clearly, most questions are answered there." }
     ]
   },
@@ -3098,16 +3107,16 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping jobs.utah.gov registration, Utah DWS blocks benefits without it",
+      "Skipping the Register for Work step on jobs.utah.gov, Utah says not registering within 10 working days of applying can lead to a denial of benefits",
       "Missing weekly certifications on jobs.utah.gov",
       "Not reporting partial or 1099 earnings",
-      "Filing late, Utah doesn't backdate beyond your file week"
+      "Filing late, a Utah claim starts the Sunday of the week you file, and an earlier week is allowed only if you can show good cause"
     ],
     processingTime: "Claims typically take 1-3 weeks to process.",
     faq: [
       {
         question: "How much will I receive in Utah?",
-        answer: "Utah pays up to $806 per week. Note: Utah has a one-week waiting period before benefits begin."
+        answer: "Utah pays up to $806 per week for new claims effective January 1 through December 31, 2026. Note: Utah has a one-week waiting period before benefits begin."
       },
       {
         question: "How long can I receive benefits?",
@@ -3190,7 +3199,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "No waiting week, so file the day you separate.", body: "Vermont has no hold back week. Your claim is effective the week you file, and if you wait you cannot go back to the date you first became unemployed." },
-      { headline: "Register on Vermont JobLink the same day.", body: "VT DOL blocks benefits until your Vermont JobLink profile is active. The two systems aren't automatically linked." },
+      { headline: "Register on Vermont JobLink the same day.", body: "VT DOL requires every claimant to register for work in Vermont JobLink. It is a separate account from your claim login, so set it up the same day you file. If you live outside Vermont, register with your own state's job service and send proof to the VT Claims Center within 10 days." },
       { headline: "Report seasonal earnings.", body: "Vermont's UI fund cross-references maple, ski-industry, and tourism employer reports. Underreporting triggers fraud investigations." },
       { headline: "Use labor.vermont.gov on desktop.", body: "Vermont's UI portal works best on a full browser. Mobile sessions have been known to drop mid-application." }
     ]
@@ -3230,10 +3239,10 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping Virginia Workforce Connection registration, VEC blocks payments without it",
+      "Skipping Virginia Workforce Connection registration, VEC requires it within 10 days of filing and you can be denied benefits without it",
       "Missing weekly certifications on vec.virginia.gov",
       "Not reporting partial or 1099 earnings",
-      "Filing late, VEC doesn't backdate beyond your file week"
+      "Filing late, a Virginia claim starts the Sunday of the week you file, and VEC only allows an earlier date in narrow cases such as VEC's own error or misleading information"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -3251,7 +3260,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Register on Virginia Workforce Connection.", body: "VEC blocks benefits until your VWC profile is active. The two systems aren't automatically linked, register the same day you file." },
+      { headline: "Register on Virginia Workforce Connection.", body: "VEC requires you to fully register at vawc.virginia.gov within 10 days of filing your initial claim, or you can be denied benefits. Do it the same day you file so the deadline never sneaks up on you." },
       { headline: "Document weekly job search.", body: "VEC audits work search records randomly. Keep a written log with date, employer, position, and method for every week claimed." },
       { headline: "Read the VEC Claimant Handbook.", body: "Virginia's claimant handbook explains the partial-earnings deduction and base period rules in plain language." },
       { headline: "Watch your VEC inbox.", body: "Virginia sends fact-finding requests through the VEC portal, often with short deadlines. Check it weekly to avoid suspended payments." }
@@ -3261,6 +3270,7 @@ export const states: StateData[] = [
     name: "Washington",
     slug: "washington",
     abbreviation: "WA",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 1208,
     maxWeeks: 26,
     waitingWeek: true,
@@ -3299,7 +3309,7 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Filing late, Washington doesn't backdate beyond your file week",
+      "Filing late, a Washington claim normally starts the Sunday of the week you file; ESD only backdates for good cause like illness or injury, and you must file the first week that reason ends",
       "Missing weekly certifications on esd.wa.gov",
       "Falling short of 3 required weekly job search activities",
       "Not reporting partial-week earnings"
@@ -3308,7 +3318,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in unemployment benefits in Washington?",
-        answer: "Washington pays up to $1,208 per week, the highest maximum in the nation."
+        answer: "Washington pays up to $1,208 per week, the highest base weekly maximum of any state. Massachusetts can pay slightly more to claimants who qualify for its dependent allowance."
       },
       {
         question: "How long can I receive unemployment benefits in Washington?",
@@ -3323,13 +3333,14 @@ export const states: StateData[] = [
       { headline: "Track your 680-hour eligibility.", body: "Washington uses hours, not just dollars, to qualify. Have pay stubs ready in case ESD requests verification of your hours worked." },
       { headline: "Hit 3 weekly job search activities.", body: "Washington requires 3 documented activities. Falling short disqualifies the entire week, not just reduces it." },
       { headline: "Use SecureAccess Washington consistently.", body: "Washington uses SAW across multiple state services. Use the same login for ESD as for other state systems to avoid duplicate accounts." },
-      { headline: "Maximum is highest in the nation.", body: "Washington pays up to $1,208/week for 26 weeks = $31,408 max. Get every weekly payment by certifying on time and reporting accurately." }
+      { headline: "One of the highest maximums in the nation.", body: "Washington pays up to $1,208/week for 26 weeks = $31,408 max. Get every weekly payment by certifying on time and reporting accurately." }
     ]
   },
   {
     name: "West Virginia",
     slug: "west-virginia",
     abbreviation: "WV",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 662,
     maxWeeks: 26,
     waitingWeek: true,
@@ -3360,10 +3371,10 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping WorkForce WV registration, UI is blocked until your profile is active",
+      "Skipping WorkForce WV job services registration, it is mandatory and must be done within 6 weeks of filing (online filers complete it as part of the application)",
       "Missing weekly certifications on workforcewv.org",
       "Not reporting mining or seasonal industry earnings",
-      "Filing late, WorkForce WV doesn't backdate beyond your file week"
+      "Filing late, a West Virginia claim takes effect the Sunday of the week you file, so weeks before you file are not covered"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -3381,7 +3392,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Register on workforcewv.org the same day.", body: "WorkForce WV blocks benefits until your profile is complete. Do it the same day you file your claim." },
+      { headline: "Complete your job services registration.", body: "WorkForce WV requires job services registration within 6 weeks of filing. If you file online it is part of the application, so finish every step before you log off rather than leaving it for later." },
       { headline: "Report mining and energy industry earnings.", body: "West Virginia's UI fund cross-references mining and oil/gas employer reports. Underreporting triggers fraud investigations." },
       { headline: "Document weekly job search.", body: "WorkForce WV audits work search records. Keep a written log with date, employer, position, and contact method for every week claimed." },
       { headline: "File during off-peak hours.", body: "West Virginia's portal has occasional outages during peak filing periods. Early morning sessions are most reliable." }
@@ -3391,6 +3402,7 @@ export const states: StateData[] = [
     name: "Wisconsin",
     slug: "wisconsin",
     abbreviation: "WI",
+    lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 370,
     maxWeeks: 26,
     waitingWeek: true,
@@ -3421,10 +3433,10 @@ export const states: StateData[] = [
       "Banking information for direct deposit"
     ],
     commonMistakes: [
-      "Skipping Job Center of Wisconsin registration, DWD blocks payments without it",
+      "Skipping Job Center of Wisconsin registration, Wisconsin law makes you ineligible for any week you are not registered unless DWD waives it",
       "Missing weekly certifications on dwd.wisconsin.gov",
       "Not reporting partial or 1099 earnings",
-      "Filing late, DWD doesn't backdate beyond your file week"
+      "Filing late, Wisconsin only covers a week if you file during that week or within 7 days after it ends; DWD backdates further only for exceptional circumstances like department error or an employer telling you not to file"
     ],
     processingTime: "Claims typically take 2-3 weeks to process.",
     faq: [
@@ -3442,7 +3454,7 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Register on Job Center of Wisconsin.", body: "DWD blocks benefits until your Job Center profile is active. Do it the same day you file your claim." },
+      { headline: "Register for work right away.", body: "Wisconsin law says you are only eligible for weeks when you have completed DWD's work registration, unless DWD waives it (for example, a layoff with a recall expected within 8 weeks). Do it the same day you file your claim." },
       { headline: "Read UCB-10 (Wisconsin's official handbook).", body: "Wisconsin's claimant handbook explains the partial-earnings deduction formula and base period rules clearly, most first-time questions are answered there." },
       { headline: "Document weekly job search.", body: "Wisconsin DWD audits work search records randomly. Keep a written log with date, employer, position, and contact method for every week claimed." },
       { headline: "Watch your DWD inbox.", body: "Wisconsin sends fact-finding requests through the portal, often with short deadlines. Check it weekly to avoid suspended payments." }
@@ -3455,7 +3467,7 @@ export const states: StateData[] = [
     lastReviewedAt: "2026-12-28",
     maxWeeklyBenefit: 671,
     maxWeeks: 26,
-    waitingWeek: true,
+    waitingWeek: false,
     filingUrl: "https://dws.wyo.gov/dws-division/unemployment-insurance/claimants/filing-for-ui/",
     filingPhone: "1-307-473-3789",
     handbookUrl: "https://dws.wyo.gov/dws-division/unemployment-insurance/claimants/",
@@ -3505,7 +3517,7 @@ export const states: StateData[] = [
     ],
     tips: [
       { headline: "Register on HireWYO.", body: "HireWYO (hire.wyo.gov) is Wyoming's job matching system, and DWS uses it for your work registration. Set it up the same day you file your claim." },
-      { headline: "Report oil-field and ranch earnings.", body: "Wyoming's UI fund cross-references oil-industry, mining, and ranching employer reports. Underreporting triggers fraud investigations." },
+      { headline: "Report every dollar you earn.", body: "Wyoming DWS requires you to report all hours and gross earnings, including part-time, oil-field, ranch and seasonal work, for the week you did the work, not the week you were paid. Reporting wages incorrectly can lead to an overpayment or a fraud investigation." },
       { headline: "Read the Wyoming Claimant Guidebook.", body: "Wyoming's official handbook explains the base period rules and partial-earnings formulas in plain language, most first-time questions are answered there." },
       { headline: "Document weekly job search.", body: "Wyoming DWS audits work search records. Keep a written log with date, employer, position, and contact method for every week claimed." }
     ]

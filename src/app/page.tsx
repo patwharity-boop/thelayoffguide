@@ -8,6 +8,7 @@ import {
   lowestWeekly,
   maxWeeks,
   minWeeks,
+  noWaitingWeekList,
   usd,
 } from "@/lib/stateStats";
 
@@ -133,11 +134,11 @@ export default function HomePage() {
           </p>
           <p>
             Filing systems differ too. Some states pay from your first eligible
-            week (Connecticut, Iowa, New Jersey, New York). Most require a
-            one-week unpaid waiting period. Some require weekly certification,
-            others biweekly. Some force you to register on a separate workforce
-            portal before they&apos;ll release benefits, and they don&apos;t
-            tell you about it until your first payment doesn&apos;t arrive.
+            week ({noWaitingWeekList}). Most require a one-week unpaid waiting
+            period. Some require weekly certification, others biweekly. Many
+            also require you to register on a separate state job site within
+            a few days of filing, and missing that deadline can delay or deny
+            your benefits.
           </p>
           <p>
             Each of our 50 state guides covers the eligibility thresholds,

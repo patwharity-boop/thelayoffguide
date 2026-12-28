@@ -8,7 +8,12 @@ import {
   SITE_URL,
 } from "@/data/site";
 import { buildPageMetadata } from "@/lib/metadata";
-import { DATA_YEAR, shorterDurationSummary } from "@/lib/stateStats";
+import {
+  DATA_YEAR,
+  noWaitingWeekList,
+  noWaitingWeekStates,
+  shorterDurationSummary,
+} from "@/lib/stateStats";
 
 export const metadata = buildPageMetadata({
   title:
@@ -120,9 +125,9 @@ export default function TimelinePage() {
                 first real payment.
               </p>
               <p>
-                Seven states have no waiting week (Connecticut, Iowa,
-                Maryland, Michigan, Nevada, New Jersey, Rhode Island).
-                In those states, paid benefits begin the first eligible week.
+                {noWaitingWeekStates.length} states have no waiting week (
+                {noWaitingWeekList}). In those states, paid benefits begin
+                the first eligible week.
               </p>
             </>
           }
