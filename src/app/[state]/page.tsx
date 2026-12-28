@@ -91,6 +91,41 @@ export default async function StatePage({
         </p>
       </header>
 
+      {state.serviceAlert && (
+        <section
+          role="alert"
+          className="border-2 border-amber-600 bg-amber-50 rounded-lg p-6 mb-10"
+        >
+          <h2 className="text-xl font-bold text-gray-900 mb-2">
+            {state.serviceAlert.headline}
+          </h2>
+          <p className="text-base text-gray-900 mb-4">
+            {state.serviceAlert.summary}
+          </p>
+          <h3 className="text-base font-bold text-gray-900 mb-2">
+            What you can do right now
+          </h3>
+          <ul className="list-disc pl-6 space-y-2 text-base text-gray-900 mb-4">
+            {state.serviceAlert.workarounds.map((w, i) => (
+              <li key={i}>{w}</li>
+            ))}
+          </ul>
+          <p className="text-sm text-gray-800">
+            Source:{" "}
+            <a
+              href={state.serviceAlert.sourceUrl}
+              className="underline font-semibold text-blue-800"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {state.serviceAlert.sourceLabel}
+            </a>
+            . Checked {formatAlertDate(state.serviceAlert.checkedAt)}. This
+            changes quickly, so check the agency page before you call or file.
+          </p>
+        </section>
+      )}
+
       {/* Quick Facts Card */}
       <section className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-10">
         <h2 className="text-lg font-bold text-blue-900 mb-4">
@@ -671,4 +706,14 @@ export default async function StatePage({
       </nav>
     </div>
   );
+}
+
+function formatAlertDate(iso: string) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
 }
