@@ -8,11 +8,11 @@ import {
   SITE_URL,
 } from "@/data/site";
 import { buildPageMetadata } from "@/lib/metadata";
-import { shorterDurationSummary } from "@/lib/stateStats";
+import { DATA_YEAR, shorterDurationSummary } from "@/lib/stateStats";
 
 export const metadata = buildPageMetadata({
   title:
-    "How Long Does Unemployment Take? Realistic Timeline by Week (2026)",
+    `How Long Does Unemployment Take? Realistic Timeline by Week (${DATA_YEAR})`,
   description:
     "What actually happens between filing and your first unemployment payment. Realistic week-by-week timeline (file, waiting week, first cert, first payment, weeks 4-8, wind-down) with the gap between statutory promises and lived reality.",
   path: "/timeline",
