@@ -124,7 +124,7 @@ export const states: StateData[] = [
     slug: "alaska",
     abbreviation: "AK",
     lastReviewedAt: "2026-12-28",
-    maxWeeklyBenefit: 370,
+    maxWeeklyBenefit: 470,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://my.alaska.gov/",
@@ -188,7 +188,7 @@ export const states: StateData[] = [
       { headline: "Keep your address current with DOLWD.", body: "Alaska mails monetary determinations and appeal deadlines, missing one letter can cost you the right to appeal a denial." },
       { headline: "Read the Alaska UI Handbook before calling.", body: "It explains the union hiring hall and seasonal industry rules that are unique to Alaska and confuse most first-time claimants." }
     ],
-    metaDescription: "Alaska: $370/week max, 26 weeks, 1-week wait. File at my.alaska.gov the week you separate. Fishing crew wages may not count toward your base period claim."
+    metaDescription: "Alaska: $470/week max for claims filed since Jan 3 2027, 26 weeks, 1-week wait. File at my.alaska.gov the week you separate. Fishing crew wages may not count toward your base period claim."
   },
   {
     name: "Arizona",
@@ -782,10 +782,10 @@ export const states: StateData[] = [
     slug: "hawaii",
     abbreviation: "HI",
     lastReviewedAt: "2026-12-28",
-    maxWeeklyBenefit: 868,
+    maxWeeklyBenefit: 905,
     maxWeeks: 26,
     waitingWeek: true,
-    metaDescription: "Hawaii: $868/week max, 26 weeks, 1-week wait. File huiclaims.hawaii.gov the week you separate. HireNet Hawaii registration required or payments are held.",
+    metaDescription: "Hawaii: $905/week max, 26 weeks, 1-week wait. File huiclaims.hawaii.gov the week you separate. HireNet Hawaii registration required or payments are held.",
     filingUrl: "https://huiclaims.hawaii.gov/",
     filingPhone: "1-808-762-5752",
     handbookUrl: "https://labor.hawaii.gov/ui/files/2026/01/DLIR-UI-Claimant-Handbook-Rev1.26-with-BABEL.pdf",
@@ -1549,10 +1549,10 @@ export const states: StateData[] = [
     slug: "michigan",
     abbreviation: "MI",
     lastReviewedAt: "2026-12-28",
-    maxWeeklyBenefit: 530,
+    maxWeeklyBenefit: 614,
     maxWeeks: 26,
     waitingWeek: false,
-    metaDescription: "Michigan: $530/week max, 26 weeks, no waiting week -- benefits start immediately. File in MiUI at Michigan.gov/UIA the week you separate. Dependent allowance available.",
+    metaDescription: "Michigan: $614/week max, 26 weeks, no waiting week -- benefits start immediately. File in MiUI at Michigan.gov/UIA the week you separate. Dependent allowance available.",
     filingUrl: "https://www.michigan.gov/leo/bureaus-agencies/uia",
     filingPhone: "1-866-500-0017",
     handbookUrl: "https://www.michigan.gov/-/media/Project/Websites/leo/Documents/UIA/Claimant-Forms/UIA-1901.pdf",
@@ -1589,7 +1589,7 @@ export const states: StateData[] = [
     faq: [
       {
         question: "How much will I receive in Michigan?",
-        answer: "Michigan pays up to $530 per week, rising to $614 for claims starting January 1, 2027."
+        answer: "Michigan pays up to $614 per week for claims filed on or after January 1, 2027. Claims filed in 2026 stay at the $530 maximum. Annual cost-of-living indexing begins in 2028."
       },
       {
         question: "How long can I receive benefits in Michigan?",
@@ -2072,7 +2072,7 @@ export const states: StateData[] = [
     slug: "new-jersey",
     abbreviation: "NJ",
     lastReviewedAt: "2026-12-28",
-    maxWeeklyBenefit: 905,
+    maxWeeklyBenefit: 937,
     maxWeeks: 26,
     waitingWeek: false,
     beyondBaseline: {
@@ -2087,10 +2087,10 @@ export const states: StateData[] = [
     filingPhone: "North NJ: 1-201-601-4100 | Central NJ: 1-732-761-2020 | South NJ: 1-856-507-2340",
     handbookUrl: "https://nj.gov/labor/myunemployment/assets/pdfs/PR-94.pdf",
     stateJobsUrl: "https://www.nj.gov/csc/jobs/",
-    minEarnings: "You must have earned at least $310 per week for 20 or more weeks in covered employment during your base year, or a total of at least $15,500.",
+    minEarnings: "You must have earned at least $319 per week for 20 or more weeks in covered employment during your base year, or a total of at least $16,000 (2027 figures).",
     eligibility: [
       "You separated from your New Jersey job through no fault of your own",
-      "You earned at least $310 per week for 20 or more weeks during your base year, or $15,500 total",
+      "You earned at least $319 per week for 20 or more weeks during your base year, or $16,000 total",
       "You are able and immediately available for full-time work",
       "You complete weekly work search and report it to NJ DOL",
       "You register on the New Jersey Career Connections portal"
@@ -2417,18 +2417,18 @@ export const states: StateData[] = [
     slug: "ohio",
     abbreviation: "OH",
     lastReviewedAt: "2026-12-28",
-    maxWeeklyBenefit: 600,
+    maxWeeklyBenefit: 648,
     maxWeeks: 26,
     waitingWeek: true,
     filingUrl: "https://unemployment.ohio.gov/",
     filingPhone: "1-877-644-6562",
     handbookUrl: "https://www.odjfs.state.oh.us/forms/num/JFS22758/pdf/",
     stateJobsUrl: "https://careers.ohio.gov/",
-    minEarnings: "You must have worked at least 20 weeks and earned an average of at least $352 per week during your base period.",
+    minEarnings: "You must have worked at least 20 weeks and earned an average of at least $365 per week during your base period (2027 figure).",
     eligibility: [
       "You separated from your Ohio job through no fault of your own",
       "You worked at least 20 weeks during your base period",
-      "You averaged at least $352 per week in base period earnings",
+      "You averaged at least $365 per week in base period earnings",
       "You are able and available for full-time Ohio work",
       "You complete weekly work search activities through OhioMeansJobs"
     ],
@@ -2468,22 +2468,22 @@ export const states: StateData[] = [
       }
     ],
     tips: [
-      { headline: "Claim your dependents.", body: "Ohio's max with dependents is $842/week, significantly above the $600 base. Don't miss listing every dependent at filing." },
+      { headline: "Claim your dependents.", body: "Ohio's 2027 max is $786/week with one or two dependents and $874 with three or more, well above the $648 base. Don't miss listing every dependent at filing." },
       { headline: "Register on OhioMeansJobs the same day.", body: "ODJFS blocks benefits until your OhioMeansJobs profile is active. The two systems aren't automatically linked." },
       { headline: "Document the 20-weeks-worked threshold.", body: "Ohio's eligibility requires at least 20 weeks of work in the base period. Have pay stubs ready in case ODJFS asks for verification." },
       { headline: "Watch your unemployment.ohio.gov inbox.", body: "Ohio sends fact-finding questionnaires through the portal, often with short deadlines. Missing one suspends your claim." }
     ],
-    metaDescription: "Ohio: $600/week base ($842 with dependents), 26 weeks. 1-week wait. File unemployment.ohio.gov same week. Register OhioMeansJobs or benefits are blocked."
+    metaDescription: "Ohio: $648/week base (up to $874 with dependents), 26 weeks. 1-week wait. File unemployment.ohio.gov same week. Register OhioMeansJobs or benefits are blocked."
   },
   {
     name: "Oklahoma",
     slug: "oklahoma",
     abbreviation: "OK",
     lastReviewedAt: "2026-12-28",
-    maxWeeklyBenefit: 649,
+    maxWeeklyBenefit: 703,
     maxWeeks: 16,
     waitingWeek: true,
-    metaDescription: "Oklahoma unemployment: up to $649/week, 16 weeks max, 1-week wait. File at claimantportal.oesc.ok.gov the week you're laid off.",
+    metaDescription: "Oklahoma unemployment: up to $703/week in 2027, 16 weeks max, 1-week wait. File at claimantportal.oesc.ok.gov the week you're laid off.",
     filingUrl: "https://claimantportal.oesc.ok.gov/",
     filingPhone: "1-405-525-1500",
     handbookUrl: "https://www.oklahoma.gov/content/dam/ok/en/oesc/documents/forms/OES-339.pdf",
