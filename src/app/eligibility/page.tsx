@@ -10,10 +10,11 @@ import {
   SITE_URL,
 } from "@/data/site";
 import { buildPageMetadata } from "@/lib/metadata";
+import { DATA_YEAR } from "@/lib/stateStats";
 
 export const metadata = buildPageMetadata({
   title:
-    "Do I Qualify for Unemployment? Eligibility Rules in Every State (2026)",
+    `Do I Qualify for Unemployment? Eligibility Rules in Every State (${DATA_YEAR})`,
   description:
     "Take a 1-minute eligibility quiz and find out whether you likely qualify for unemployment in your state. Plain-English explanation of base periods, monetary eligibility, fired-vs-laid-off rules, and the good-cause exceptions every state recognizes.",
   path: "/eligibility",
