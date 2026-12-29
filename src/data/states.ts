@@ -427,8 +427,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "Set up direct deposit before your first payment.", body: "EDD's default is the Money Network debit card, which can take 7-10 days to arrive. Direct deposit shaves a week off your first payment timeline." },
       { headline: "Certify every two weeks, not every week.", body: "California is one of the few states that uses biweekly certification. Many first-time claimants miss this and lose payments." },
-      { headline: "Use UI Online from a desktop browser.", body: "The mobile EDD experience is unstable, long forms time out and lose your work. A laptop session is the safest way to certify." },
-      { headline: "Respond to every EDD letter immediately.", body: "EDD frequently mails 'request for additional information' notices with 10-day deadlines. Missing one suspends your claim until the response is processed." }
+      { headline: "Respond to every EDD letter immediately.", body: "Answer by the deadline printed on the notice. A late or missing answer can delay your payments or mean the agency decides your claim without your side of the story." }
     ],
     metaDescription: "California EDD: $450/week max, 26 weeks, 1-week wait. File edd.ca.gov the week you're laid off. Many first denials are reversible. File an appeal if rejected."
   },
@@ -507,10 +506,10 @@ export const states: StateData[] = [
     name: "Connecticut",
     slug: "connecticut",
     abbreviation: "CT",
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
     serviceAlert: {
       headline: "ReEmployCT is offline after a cyberattack",
-      checkedAt: "2026-12-28",
+      checkedAt: "2026-12-29",
       summary: "The Connecticut Department of Labor shut down ReEmployCT on December 13, 2026 during a cyberattack. It is not accepting new claims or weekly certifications online, and CTDOL has not announced a date for it to come back. CTDOL says eligible filers are receiving benefits for the days the system was down.",
       workarounds: [
         "If you already have a claim, you can file your weekly certification by phone through the CTDOL Consumer Contact Center. You can also file by phone if you paused a claim and did not work during the paused weeks.",
@@ -582,7 +581,6 @@ export const states: StateData[] = [
       { headline: "Report severance honestly.", body: "Connecticut treats severance as disqualifying income for the weeks it covers. Reporting it correctly prevents an overpayment that you'll be forced to repay later." },
       { headline: "No waiting week, file immediately.", body: "Connecticut pays from your first eligible week, unlike most states. A delayed filing is pure money lost." },
       { headline: "Make sure you're registered on CTHires.", body: "When you file and agree to share your information, CTDOL registers you on CTHires.com automatically and sends a welcome email. If you don't get that email, register on CTHires.com yourself, since CTDOL can deny benefits until you are registered. Adding your resume there is strongly encouraged." },
-      { headline: "Use a desktop browser for ReEmployCT.", body: "Connecticut files through ReEmployCT at reemployct.dol.ct.gov. Mobile sessions can time out mid-application, so a desktop browser is more reliable." }
     ],
     metaDescription: "Connecticut: $721/week max (frozen through Oct 2028), 26 weeks, no waiting week. File ReEmployCT at reemployct.dol.ct.gov the week you separate."
   },
@@ -802,7 +800,6 @@ export const states: StateData[] = [
     tips: [
       { headline: "Plan finances around 14 weeks of benefits.", body: "Georgia's duration is shorter than most states. Stretch the runway by minimizing fixed costs immediately, not in week 10." },
       { headline: "Keep the MyUI Claimant Portal as your single source of truth.", body: "GDOL communicates almost exclusively through the portal, check it daily, not weekly, to avoid missing requests." },
-      { headline: "File during off-peak hours.", body: "GDOL's online system has had outages during peak filing periods. Early morning or late evening filings are most reliable." }
     ],
     metaDescription: "Georgia: $365/week max, 14 weeks, no waiting week. File GDOL the week you're laid off. Register with WorkSource Georgia and log 3 work search activities a week."
   },
@@ -1093,8 +1090,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "File 'vouchers,' not 'certifications.'", body: "Indiana's Uplink portal calls weekly claim filings 'vouchers.' Looking for the 'certify' button leaves first-time claimants stuck." },
       { headline: "Document each weekly job contact.", body: "Indiana DWD audits work search records randomly. Keep a written log with date, employer, position, and contact method for every week claimed." },
-      { headline: "Use the Uplink portal on a desktop.", body: "Indiana's Uplink works best on a full browser. Mobile users sometimes lose voucher progress mid-submission." },
-      { headline: "Watch for DWD requests for information.", body: "Indiana mails or emails wage and separation verification requests with short turnaround windows. Missing one suspends your claim." }
+      { headline: "Watch for DWD requests for information.", body: "Answer by the deadline printed on the notice. A late or missing answer can delay your payments or mean the agency decides your claim without your side of the story." }
     ]
   },
   {
@@ -1181,20 +1177,20 @@ export const states: StateData[] = [
     slug: "kansas",
     abbreviation: "KS",
     serviceAlert: {
-      headline: "Kansas unemployment system is offline after a cyberattack",
-      checkedAt: "2026-12-28",
-      summary: "The Kansas Department of Labor disabled public access to its unemployment system on December 8, 2026 after an AI-driven cyberattack, and has no date yet for restoring the full website. KDOL resumed paying benefits on December 21 and says you will not lose benefits you are otherwise eligible for because the system was offline.",
+      headline: "Kansas unemployment system is offline after a cyberattack: new claims by phone",
+      checkedAt: "2026-12-29",
+      summary: "The Kansas Department of Labor disabled public access to its unemployment system on December 8, 2026 after an AI-driven cyberattack, and has no date yet for bringing it back online. KDOL resumed paying benefits on December 21, started taking new claims by phone on December 28, and says you will not lose benefits you are otherwise eligible for because the system was offline.",
       workarounds: [
         "If you were already claiming before December 8, file your weekly certifications through the alternative option on dol.ks.gov. It is for weekly certifications only, not new claims.",
-        "New claims: as of December 22, KDOL was working toward taking new claims by phone through the UI Contact Center starting December 23, and said that date could change. Check dol.ks.gov for the current status before you call.",
+        "File a new claim by phone with the KDOL UI Contact Center at 785-575-1460 or toll-free 1-800-292-6333, 8 a.m. to 4 p.m. on business days (Thursdays until 3:15 p.m.).",
         "When you file a new claim, ask for it to be backdated. The governor's December 21 executive order lets KDOL accept backdated claims beyond the usual two-week limit.",
         "Keep doing and recording your weekly work search. KDOL will accept late responses to information requests, and appeals can still be filed by mail or fax.",
         "If you filed a Kansas claim between July 1, 2018 and December 9, 2026, your personal information may have been accessed. KDOL is mailing letters to people who may be affected.",
       ],
-      sourceUrl: "https://content.govdelivery.com/accounts/KSOG/bulletins/4376347",
-      sourceLabel: "KDOL update, December 22, 2026",
+      sourceUrl: "https://www.dol.ks.gov/unemployment/latest-updates",
+      sourceLabel: "KDOL Unemployment Latest Updates",
     },
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
     maxWeeklyBenefit: 663,
     maxWeeks: 16,
     waitingWeek: true,
@@ -1390,15 +1386,15 @@ export const states: StateData[] = [
     name: "Maine",
     slug: "maine",
     abbreviation: "ME",
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
     serviceAlert: {
       headline: "ReEmployME is offline after a cyberattack: file by phone",
-      checkedAt: "2026-12-28",
+      checkedAt: "2026-12-29",
       summary: "The Maine Department of Labor took ReEmployME offline after a cybersecurity incident that was part of a nationwide attack on state unemployment systems. There is no timeline for it to come back. Until it does, you cannot use your account, file online, or use the automated phone line.",
       workarounds: [
         "File a new claim or your weekly certification by phone at 1-800-593-7660 (TTY: Maine Relay 711). Hours: Monday and Tuesday 8 a.m. to 3 p.m., Wednesday through Friday 8 a.m. to 12:30 p.m. Closed Friday, January 1.",
         "Once you are waiting for a representative, stay on the line; MDOL says your call will be answered even after the phones close. Waits are shortest from 10 a.m. to noon and 1 to 3 p.m.",
-        "In-person help is available at the Augusta, Bangor, Lewiston, Portland and Presque Isle CareerCenters on Monday, December 28 and every Thursday, 9 a.m. to 1 p.m.",
+        "In-person help is available on Thursdays, 9 a.m. to 1 p.m., at the Augusta, Bangor, Lewiston, Portland and Presque Isle CareerCenters.",
         "MDOL says you will not lose benefits for eligible weeks because of the outage, regardless of when you submit your claim.",
       ],
       sourceUrl: "https://www.maine.gov/labor/reemployme/",
@@ -1476,7 +1472,7 @@ export const states: StateData[] = [
     abbreviation: "MD",
     serviceAlert: {
       headline: "BEACON is offline after a cyberattack: new claims are paused",
-      checkedAt: "2026-12-28",
+      checkedAt: "2026-12-29",
       summary: "Maryland took its BEACON unemployment portal offline in response to a cybersecurity incident. Staff cannot accept new claims right now. The Maryland Department of Labor says it is working on another way for new claimants to apply, will help people file backdated claims once new filing resumes, and that Marylanders will receive all the benefits they qualify for.",
       workarounds: [
         "If you already have a claim, file your weekly certification online at unemployment.maryland.gov, Monday through Friday, 7 a.m. to 7 p.m.",
@@ -1488,7 +1484,7 @@ export const states: StateData[] = [
       sourceUrl: "https://beacon.labor.maryland.gov/",
       sourceLabel: "Maryland BEACON portal notice",
     },
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
     maxWeeklyBenefit: 430,
     maxWeeks: 26,
     waitingWeek: false,
@@ -1543,7 +1539,6 @@ export const states: StateData[] = [
     tips: [
       { headline: "Use BEACON for everything.", body: "Maryland consolidated UI into the BEACON portal, claims, certifications, work search, messages. Bookmark it as your single source of truth." },
       { headline: "Register on Maryland Workforce Exchange.", body: "Maryland requires you to register on the Maryland Workforce Exchange, upload or create a resume, and document your job search there every week before you complete your weekly certification. Your MWE login is separate from your BEACON login." },
-      { headline: "Use BEACON on desktop, not mobile.", body: "BEACON's mobile experience drops sessions occasionally. Filing weekly claims on a desktop browser is more reliable." },
       { headline: "Watch your BEACON inbox daily.", body: "Maryland sends critical questionnaires and determinations through BEACON, not always by mail. Missing one delays your payments." }
     ]
   },
@@ -1614,7 +1609,6 @@ export const states: StateData[] = [
     tips: [
       { headline: "Claim every dependent.", body: "Massachusetts adds $25 per week for each dependent child, paid on top of your weekly benefit. Spouses don't count. With several children this is real money, so don't skip it." },
       { headline: "Massachusetts pays one of the highest maximums in the nation.", body: "$1,154/week for up to 30 weeks, which is up to $34,620. The maximum resets every year for benefit years starting on or after the first Sunday in October. Get every weekly payment by certifying on time and reporting accurately." },
-      { headline: "Use UI Online on a desktop browser.", body: "Massachusetts's UI Online has had mobile reliability issues. Desktop is more stable for filing weekly certifications." },
       { headline: "Read the 'Guide to Benefits' before filing.", body: "Massachusetts publishes a thorough claimant guide that explains the dependency allowance and partial-earnings rules in plain language." }
     ]
   },
@@ -1677,7 +1671,7 @@ export const states: StateData[] = [
     tips: [
       { headline: "Certify every week, not every two weeks.", body: "Michigan replaced MiWAM with MiUI on November 9, 2026, and MiUI uses a weekly certification schedule. If you were used to the old two-week cycle, certify for every available week so you do not get a late-certification notice." },
       { headline: "Register with Michigan Works! the same day you file.", body: "Create your job seeker profile on Pure Michigan Talent Connect with your MILogin account, then meet with Michigan Works! staff, in person or virtually, so they can verify it and send the verification to UIA. Both steps must be done at least one business day before you certify for the first time, and skipping the meeting could keep you from being paid." },
-      { headline: "Respond to UIA fact-finding requests.", body: "Michigan's UIA frequently mails fact-finding questionnaires with 10-day deadlines. Missing one suspends your claim." },
+      { headline: "Respond to UIA fact-finding requests.", body: "Answer by the deadline printed on the notice. A late or missing answer can delay your payments or mean the agency decides your claim without your side of the story." },
       { headline: "Existing claims moved over to MiUI.", body: "Your claim history was transferred from MiWAM, so you do not need to file a new claim. Log in to MiUI from Michigan.gov/UIA with your MILogin account." }
     ]
   },
@@ -1747,7 +1741,7 @@ export const states: StateData[] = [
     abbreviation: "MS",
     serviceAlert: {
       headline: "Mississippi's unemployment system is offline after a cyberattack: file by phone",
-      checkedAt: "2026-12-28",
+      checkedAt: "2026-12-29",
       summary: "The Mississippi Department of Employment Security took its unemployment system offline after a coordinated cyberattack that hit unemployment systems across the country. The MDES website and its online services, including MSWorks and ReEmployMS, are down, and MDES has no timeline for bringing them back. Payments may be delayed, but MDES says your benefits will not be penalized because of the outage.",
       workarounds: [
         "File a new claim or your weekly certification by phone with MDES Unemployment Insurance Support at 601-493-9427 during normal business hours. Expect longer waits, and note the line is closed January 1.",
@@ -1758,7 +1752,7 @@ export const states: StateData[] = [
       sourceUrl: "https://www.mdes.ms.gov/important-update",
       sourceLabel: "MDES Unemployment System Incident update",
     },
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
     maxWeeklyBenefit: 235,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2152,7 +2146,6 @@ export const states: StateData[] = [
       { headline: "Register on NH JobMatch in your first two weeks.", body: "Your initial claim counts as your work registration for the first 2 weeks only. From the third week, NHES pays no benefits unless you have an active registration on the NH job match system, so set it up right after you file." },
       { headline: "Document weekly job search.", body: "NHES audits work search records. Keep a written log with date, employer, position, and method of contact for every week claimed." },
       { headline: "Read the NH UC Rights and Obligations book.", body: "New Hampshire's claimant handbook explains state-specific rules around partial earnings and severance, most first-time questions are answered there." },
-      { headline: "Use nhes.nh.gov on desktop.", body: "New Hampshire's UI portal works best on a full browser. Mobile users have reported lost work mid-application." }
     ]
   },
   {
@@ -2495,7 +2488,6 @@ export const states: StateData[] = [
     tips: [
       { headline: "Report oil-field and agricultural earnings.", body: "Report all gross earnings for each week you work, including oil-field, farm and seasonal jobs. Unreported wages can lead to an overpayment you have to pay back." },
       { headline: "Post your jobsnd.com resume within 10 days.", body: "Job Service ND puts a stop on your claim if you don't have an active online resume within 10 days of filing, unless you are returning to the employer that laid you off. Resumes expire after 90 days, so update yours to keep payments flowing." },
-      { headline: "File during off-peak hours.", body: "North Dakota's jobsnd.com has occasional outages during peak filing periods. Early morning filings complete most reliably." },
       { headline: "Keep employer separation paperwork.", body: "If you worked seasonal oil-field jobs, Job Service North Dakota may request specific shutdown or layoff paperwork, keep it from the start." }
     ],
     metaDescription: "North Dakota: $800/week max, 26 weeks. 1-week unpaid wait. File at jobsnd.com the week you separate, no backdating. Post a resume within 10 days."
@@ -2559,7 +2551,7 @@ export const states: StateData[] = [
       { headline: "Claim your dependents.", body: "Ohio's 2027 max is $786/week with one or two dependents and $874 with three or more, well above the $648 base. Don't miss listing every dependent at filing." },
       { headline: "Finish your OhioMeansJobs.com tasks early.", body: "ODJFS creates your OhioMeansJobs.com account automatically when you apply and sends you login details. You must upload a complete, searchable resume by week 4 and finish the Career Profile survey by week 8, or benefits are denied until you do." },
       { headline: "Document the 20-weeks-worked threshold.", body: "Ohio's eligibility requires at least 20 weeks of work in the base period. Have pay stubs ready in case ODJFS asks for verification." },
-      { headline: "Watch your unemployment.ohio.gov inbox.", body: "Ohio sends fact-finding questionnaires through the portal, often with short deadlines. Missing one suspends your claim." }
+      { headline: "Watch your unemployment.ohio.gov inbox.", body: "Answer by the deadline printed on the notice. A late or missing answer can delay your payments or mean the agency decides your claim without your side of the story." }
     ],
     metaDescription: "Ohio: $648/week base (up to $874 with dependents), 26 weeks. 1-week wait. File at unemployment.ohio.gov the week you separate. Upload your OhioMeansJobs resume by week 4."
   },
@@ -2947,7 +2939,6 @@ export const states: StateData[] = [
     tips: [
       { headline: "SDWORKS registration is automatic.", body: "South Dakota claimants are registered with SDWORKS, the state job database, when the claim is filed. Log in and keep your profile current so employers can find you." },
       { headline: "Report agricultural earnings.", body: "South Dakota's UI fund cross-references farm and ranch employer reports. Underreporting triggers fraud investigations." },
-      { headline: "Use dlr.sd.gov on desktop.", body: "South Dakota's UI portal works most reliably on a full browser. Mobile sessions have been known to drop mid-application." },
       { headline: "Read the official claimant handbook.", body: "South Dakota's claimant handbook explains the partial-earnings deduction and base period rules clearly." }
     ]
   },
@@ -2963,10 +2954,10 @@ export const states: StateData[] = [
     filingPhone: "1-844-224-5818",
     handbookUrl: "https://www.jobs4tn.gov/admin/gsipub/htmlarea/uploads/UIBenefitRightsInformation.pdf",
     stateJobsUrl: "https://www.tn.gov/careers.html",
-    minEarnings: "You must have wages averaging at least $780.01 in each of your two highest base period quarters.",
+    minEarnings: "You must have earned an average of at least $780.01 in each of 2 base period quarters. Your wages outside your highest quarter must be at least $900 or 6 times your weekly benefit amount, whichever is less, and your total base period wages must be more than 40 times your weekly benefit amount.",
     eligibility: [
       "You separated from your Tennessee job through no fault of your own",
-      "You earned an average of at least $780.01 in each of your two highest base period quarters",
+      "You earned an average of at least $780.01 in each of 2 base period quarters, and your total base period wages are more than 40 times your weekly benefit amount",
       "You are able and available for full-time Tennessee work",
       "You complete weekly work search activities and report through Jobs4TN",
       "You serve a one-week waiting week, which Tennessee pays back as a double payment once you are eligible for four consecutive weeks"
@@ -3010,14 +3001,26 @@ export const states: StateData[] = [
       { headline: "Plan finances for 12 weeks max.", body: "Tennessee ties Florida and North Carolina for shortest duration. Treat week one urgently, your runway is 12 weeks unless the state unemployment rate rises." },
       { headline: "Answer Jobs4TN questionnaires within 7 days.", body: "Your Tennessee claim lives in your Jobs4TN.gov Unemployment Claimant e-Services account. Fact-finding questionnaires show up there right after you file and are due by the date shown, usually within 7 days of filing." },
       { headline: "Document weekly job search.", body: "Tennessee audits work search. Keep a written log with date, employer, position, and method of contact for every week claimed." },
-      { headline: "Watch your jobs4tn.gov inbox.", body: "Tennessee sends fact-finding requests through Jobs4TN, often with short deadlines. Missing one suspends your claim." }
     ]
   },
   {
     name: "Texas",
     slug: "texas",
     abbreviation: "TX",
-    lastReviewedAt: "2026-12-28",
+    serviceAlert: {
+      headline: "Texas online unemployment system is down: use Tele-Serv by phone",
+      checkedAt: "2026-12-29",
+      summary: "The Texas Workforce Commission is performing emergency maintenance, and its online Unemployment Benefits Services (UBS) system is down, along with several employer and tax systems. TWC says access will be restored as quickly as possible but has not given a date.",
+      workarounds: [
+        "Request your benefit payments, check your claim and check payment status by phone with Tele-Serv at 800-558-8321.",
+        "If you cannot apply online, TWC says to call a Tele-Center at 800-939-6631 during regular business hours.",
+        "TWC is giving extra time to claimants and employers who have had a deadline since December 4, and will say what to do next once its systems are back online.",
+        "Watch your mail. Since December 10, TWC has been mailing paper notices with deadlines to people who normally get electronic correspondence.",
+      ],
+      sourceUrl: "https://www.twc.texas.gov/services/apply-benefits",
+      sourceLabel: "TWC Apply for Unemployment Benefits page notice",
+    },
+    lastReviewedAt: "2026-12-29",
     maxWeeklyBenefit: 619,
     maxWeeks: 26,
     waitingWeek: true,
@@ -3142,7 +3145,6 @@ export const states: StateData[] = [
     tips: [
       { headline: "Use jobs.utah.gov for everything.", body: "Utah DWS consolidated UI and workforce services into a single portal. Bookmark it for filing, certifying, and tracking work search." },
       { headline: "Document weekly job search.", body: "Utah audits work search records. Keep a written log with date, employer, position, and contact method for every week claimed." },
-      { headline: "File during off-peak hours.", body: "Utah's portal has occasional outages during peak filing periods. Early morning or late evening sessions are most reliable." },
       { headline: "Read the Utah Claimant Guide.", body: "Utah's claimant handbook explains the partial-earnings deduction formula in plain language, important if you're working part-time while claiming." }
     ]
   },
@@ -3213,7 +3215,6 @@ export const states: StateData[] = [
       { headline: "No waiting week, so file the day you separate.", body: "Vermont has no hold back week. Your claim is effective the week you file, and if you wait you cannot go back to the date you first became unemployed." },
       { headline: "Register on Vermont JobLink the same day.", body: "VT DOL requires every claimant to register for work in Vermont JobLink. It is a separate account from your claim login, so set it up the same day you file. If you live outside Vermont, register with your own state's job service and send proof to the VT Claims Center within 10 days." },
       { headline: "Report seasonal earnings.", body: "Vermont's UI fund cross-references maple, ski-industry, and tourism employer reports. Underreporting triggers fraud investigations." },
-      { headline: "Use labor.vermont.gov on desktop.", body: "Vermont's UI portal works best on a full browser. Mobile sessions have been known to drop mid-application." }
     ]
   },
   {
@@ -3407,7 +3408,6 @@ export const states: StateData[] = [
       { headline: "Complete your job services registration.", body: "WorkForce WV requires job services registration within 6 weeks of filing. If you file online it is part of the application, so finish every step before you log off rather than leaving it for later." },
       { headline: "Report mining and energy industry earnings.", body: "West Virginia's UI fund cross-references mining and oil/gas employer reports. Underreporting triggers fraud investigations." },
       { headline: "Document weekly job search.", body: "WorkForce WV audits work search records. Keep a written log with date, employer, position, and contact method for every week claimed." },
-      { headline: "File during off-peak hours.", body: "West Virginia's portal has occasional outages during peak filing periods. Early morning sessions are most reliable." }
     ]
   },
   {
