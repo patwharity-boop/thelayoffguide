@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { states } from "@/data/states";
 
-const TITLE = "Unemployment System Down After the Cyberattack? How to Get Paid in Your State";
+const TITLE = "Unemployment Website Down? How to Get Paid During a Cyberattack or Outage";
 const DESC =
-  "Several state unemployment systems went offline after the December 2026 cyberattacks. State-by-state phone numbers and workarounds, backdating, scam warnings, and what to do about identity theft and 1099-Gs.";
+  "What to do when your state unemployment system goes down: phone workarounds, backdating, work search, scams, identity theft and 1099-Gs. Plus live status for states hit by the December 2026 cyberattacks.";
 const URL = "https://www.thelayoffguide.com/blog/unemployment-cyberattack-2026";
 const IMG = "https://images.unsplash.com/photo-1450101499163-c8848c66ca85";
 
@@ -20,6 +20,8 @@ export const metadata: Metadata = {
     "ReEmployME outage",
     "Mississippi unemployment down",
     "TWC UBS down",
+    "unemployment website not working",
+    "unemployment system outage",
   ],
   alternates: { canonical: URL },
   openGraph: { title: TITLE, description: DESC, type: "article", images: [`${IMG}?w=1200&q=80`] },
@@ -106,6 +108,12 @@ export default function UnemploymentCyberattackPage() {
           This list updates from the same data as our state pages. When an agency says its system is back, we take the state off.
         </p>
 
+        {down.length === 0 && (
+          <p className="border-2 border-green-600 bg-green-50 rounded-lg p-5 text-gray-900">
+            As of our last check, every state affected by the December 2026 cyberattacks has said its system is back. If you are still
+            having trouble, use the steps below and call your state&apos;s unemployment line.
+          </p>
+        )}
         <div className="space-y-6 not-prose">
           {down.map((s) => {
             const al = s.serviceAlert!;
@@ -195,6 +203,35 @@ export default function UnemploymentCyberattackPage() {
           late than after. Our guide to{" "}
           <Link href="/blog/negotiate-with-creditors-after-layoff" className={a}>negotiating with creditors</Link> walks through the calls to make.
         </p>
+
+        <h2 className={h2}>If there is no way to file at all</h2>
+        <p>
+          Sometimes an agency has no phone or paper option yet, as Connecticut and Maryland did for new claims during this outage. You
+          cannot file what the agency will not accept, but you can make sure the gap is not held against you later:
+        </p>
+        <ul className="list-disc list-outside ml-6 space-y-2">
+          <li>Take a screenshot each time the site fails, with the date and time showing. Keep your call log too.</li>
+          <li>Keep checking the agency&apos;s own website for its outage page. That is where reopening dates and special instructions appear first.</li>
+          <li>The day filing reopens, file, and ask for your claim to be backdated to the date you first tried. Bring up the outage and your screenshots.</li>
+          <li>
+            If you are later denied for filing late or missing a week, appeal. Your screenshots and call log are your evidence. Our guide to{" "}
+            <Link href="/blog/appeal-unemployment-denial" className={a}>appealing an unemployment denial</Link> explains how, and appeal deadlines are short, so do not wait.
+          </li>
+        </ul>
+
+        <h2 className={h2}>Be ready for the next outage</h2>
+        <p>
+          State systems go down for cyberattacks, overloads and maintenance. If you are claiming now, a few minutes of prep makes the next one
+          much less stressful:
+        </p>
+        <ul className="list-disc list-outside ml-6 space-y-2">
+          <li>Write down your state&apos;s unemployment phone number and your claim or confirmation numbers somewhere that is not the state website. Your <Link href="/" className={a}>state&apos;s page here</Link> has the phone number.</li>
+          <li>Screenshot or print the confirmation each time you file a weekly certification.</li>
+          <li>Keep your own work search log in a notebook or spreadsheet, not only inside the state portal.</li>
+          <li>Keep paper or PDF copies of every determination letter you get.</li>
+          <li>Bookmark the official site from your state&apos;s page instead of searching for it each week. Lookalike sites and scam ads show up in search results.</li>
+          <li>If you can, keep a small cushion for a payment that shows up a week or two late.</li>
+        </ul>
 
         <h2 className={h2}>If your state is not on this list</h2>
         <p>
