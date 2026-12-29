@@ -247,12 +247,6 @@ const sections = [
     icon: "🎯",
     resources: [
       {
-        name: "Google Interview Warmup",
-        url: "https://grow.google/interview-warmup",
-        description:
-          "A free AI tool from Google that listens to your practice answers and gives feedback on pacing and content. No signup, no credit card, just open it and start practicing.",
-      },
-      {
         name: "Pramp, Free Mock Interviews",
         url: "https://www.pramp.com/",
         description:
