@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/blog/gaming-layoffs-unemployment`, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${baseUrl}/blog/freight-logistics-layoffs-unemployment`, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${baseUrl}/blog/ai-layoffs-2026`, changeFrequency: "monthly" as const, priority: 0.8 },
+    { url: `${baseUrl}/blog/upwork-while-on-unemployment`, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${baseUrl}/blog/get-paid-to-retrain`, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${baseUrl}/blog/unemployment-cyberattack-2026`, changeFrequency: "daily" as const, priority: 0.9 },
     { url: `${baseUrl}/blog/warn-act-guide`, changeFrequency: "monthly" as const, priority: 0.8 },

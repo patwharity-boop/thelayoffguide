@@ -2286,7 +2286,7 @@ export const states: StateData[] = [
     name: "New York",
     slug: "new-york",
     abbreviation: "NY",
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
     maxWeeklyBenefit: 869,
     maxWeeks: 26,
     waitingWeek: true,
@@ -2308,10 +2308,10 @@ export const states: StateData[] = [
     filingPhone: "1-888-209-8124",
     handbookUrl: "https://dol.ny.gov/services/ui/P800-doc",
     stateJobsUrl: "https://statejobs.ny.gov/public/vacancytable.cfm",
-    minEarnings: "You must have earned at least $3,400 in your highest quarter and total wages of at least 1.5 times your highest quarter.",
+    minEarnings: "You must have earned at least $3,500 in your highest quarter (for claims filed in 2026) and total wages of at least 1.5 times your highest quarter.",
     eligibility: [
       "You separated from your New York job through no fault of your own",
-      "You earned at least $3,400 in your highest base period quarter",
+      "You earned at least $3,500 in your highest base period quarter (2026 claims)",
       "Your total base period wages equal at least 1.5 times your highest quarter",
       "You are ready, willing, and able to work, NY's specific availability standard",
       "You complete 3 weekly work search activities and document them"
