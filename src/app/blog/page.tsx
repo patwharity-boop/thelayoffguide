@@ -95,6 +95,7 @@ export default function BlogPage() {
         </h2>
         <div className="space-y-6">
           {[
+            { slug: "get-paid-to-retrain", title: "Get Paid to Retrain: Keep Your Unemployment and Get Your Training Paid For", description: "Federal law lets you keep collecting unemployment in approved training, and WIOA can pay tuition with no income test for laid-off workers. Deadlines, Workforce Pell, and states that add extra weeks.", date: "2026-12-29" },
             { slug: "unemployment-cyberattack-2026", title: "Unemployment Website Down? How to Get Paid During a Cyberattack or Outage", description: "What to do when your state unemployment system goes down: phone workarounds, backdating, scams and identity theft steps, plus live status for states hit by the December 2026 cyberattacks.", date: "2026-12-29" },
             { slug: "gaming-layoffs-unemployment", title: "Laid Off from a Game Studio? Unemployment for Game Devs (2026)", description: "Xbox and game studio cuts in 2026 left thousands figuring out UI. Employee vs contractor, which state applies, severance rules, and what Washington state Xbox workers need to file.", date: "2026-08-31" },
             { slug: "freight-logistics-layoffs-unemployment", title: "Laid Off from Freight or Trucking? How to File for Unemployment", description: "If you drove a truck, worked a warehouse dock, or dispatched loads, whether you can get UI depends almost entirely on one thing: W-2 or 1099. The honest breakdown.", date: "2026-08-31" },
